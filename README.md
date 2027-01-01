@@ -26,11 +26,11 @@ Krenuli smo od [izvorne vožnje Pregradom](https://apps.pregrada.info/tour/). Ve
 
 **Probne vožnje i dorade.** Fićom i Fergusonom isprobali smo skretanja i zaustavljanje pred zaprekama. Kad smo uočili da trava prekriva stazu do stuba, popravili smo prilaz i dodali [automatsku provjeru](docs/tehnika.md#kako-provjeriti-ono-što-se-vidi) koja će upozoriti ako se problem ponovi.
 
-**Kako cijeli grad stane na mobitel?** U Lepoglavi vozimo oko 288 metara. Puna karta [Pregrade](https://apps.pregrada.info/tour/) ima **153 km cesta i 3 244 obrisa građevina**. Za najmanje **690** od tih obrisa izradili smo zaseban model ili posebno razradili pročelje. Za mnoge druge kuće igra prema tlocrtu gradi zidove i krov te raspoređuje prozore prema zajedničkim pravilima. Udaljene zgrade prikazuje jednostavnije.
+**Vožnja na mobitelu.** Na kućama uz cestu vidite i sitne detalje poput okvira prozora. Udaljene kuće igra prikazuje jednostavnije. Tako [štedi memoriju](docs/tehnika.md#veće-karte-na-mobitelu) i smanjuje rizik da mobitel usred vožnje ugasi igru.
 
-**Zašto štedimo memoriju?** Ako igra zauzme previše memorije, iPhone je može prisilno ugasiti bez upozorenja. Igra nestane s ekrana usred vožnje, a Safari ponovno učita stranicu ili prikaže poruku o pogrešci. U našem pokusu sustav je ugasio testnu stranicu kad je zauzela oko **1,6 GB na iPhoneu 14 Pro Max** i **2 GB na iPhoneu 15 Pro**. Zato za svaku novu ulicu treba provjeriti potrošnju pri učitavanju i u vožnji. [Kako smo mjerili granice i smanjili potrošnju u Pregradi](docs/tehnika.md#veće-karte-na-mobitelu).
+## Fićo s lepoglavskom čipkom
 
-**Fićo s lepoglavskom čipkom.** Uzorak na poklopcu, vratima i krovu nadahnut je lokalnom čipkom. Na pločici **LP 1399-AD** je godina [prvog pisanog spomena Lepoglave](https://www.lepoglava.hr/povijest-lepoglave/).
+Poklopac, vrata i krov Fiće ukrasili smo uzorkom nadahnutim lepoglavskom čipkom. Broj **1399** na pločici **LP 1399-AD** označava godinu [prvog pisanog spomena Lepoglave](https://www.lepoglava.hr/povijest-lepoglave/).
 
 [![Čipka na krovu, vratima i poklopcu te pločica na prednjem braniku](docs/slike/fico.webp)](https://apps.pregrada.info/lepoglava/?pogled=foto-fico&vrijeme=sunce&sat=14:00&oblaci=10)
 

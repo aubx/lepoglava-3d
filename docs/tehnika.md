@@ -16,9 +16,13 @@ Iz [Pregrade](https://apps.pregrada.info/tour/) preuzeli smo optimizacije za ve�
 
 Na punoj karti 1. siječnja 2027. izbrojili smo **181 dionicu ukupne duljine 153,2 km**. Dionice nose 152 različita naziva, a na karti se mogu odabrati 63 polazišta. Jedna ulica može imati nekoliko dionica, a neki nazivi označavaju prilaze ili naselja.
 
-- **3 244 obrisa građevina** na cijeloj karti uključuju kuće, gospodarske zgrade i druge objekte. Svaki obris prikazuje tlocrt jednog objekta ili njegova dijela.
-- Samo u jednom skupu podataka za južni dio karte izbrojili smo **696 kuća, 455 gospodarskih zgrada, 234 šupe i 3 hale**. Ostali dijelovi grada nemaju jednaku podjelu po namjeni, pa za cijelu Pregradu nemamo pouzdan broj kuća.
-- Za **348 građevina** iz tog skupa posebno su opisani detalji pročelja. Tamo smo zabilježili 1 013 prozora, 248 vrata i 143 balkona. Uz južne ceste zabilježeno je i 221 mjesto za prometne znakove, ogledala i pokazivače brzine te 11 nadstrešnica na autobusnim stajalištima.
+Na karti su **3 244 obrisa građevina**. Obris je tlocrt kuće, gospodarske zgrade, drugog objekta ili samo jednog dijela zgrade.
+
+**Koliko je modela detaljno izrađeno?** Za najmanje **690 obrisa** postoji zaseban model ili pojedinačno razrađeno pročelje. Na popisu detaljnih modela u gradskom dijelu pronašli smo 342 obrisa s karte. Na jugu smo za još 348 građevina zabilježili detalje pročelja, uključujući 1 013 prozora, 248 vrata i 143 balkona. Ostala područja vode drukčije popise pa iz ukupnog broja obrisa ne možemo izračunati koliko je tipskih modela na cijeloj karti.
+
+**Primjer s južnih cesta.** U jednom skupu od 1 388 građevina ima 696 kuća, 455 gospodarskih zgrada, 234 šupe i 3 hale. Od tih **696 kuća**, za **217** je posebno zabilježen raspored detalja na pročelju. Za preostalih **479** takvog zapisa nema. Igra se služi zajedničkim pravilima za raspored otvora, a oblik krova, boja i drugi detalji mogu se razlikovati od kuće do kuće.
+
+Uz južne ceste zabilježeno je i 221 mjesto za prometne znakove, ogledala i pokazivače brzine te 11 nadstrešnica na autobusnim stajalištima.
 
 Uz zadane postavke na iPhoneu igra izostavlja dio sporednih cesta. Tako ostaje **167 dionica, 135,3 km cesta i 2 802 obrisa građevina**. Pregrada je podijeljena na šest područja. Igra detaljno priprema područje u kojem počinje vožnja i njegov neposredni okoliš. Dalje od polazišta zadržava ceste, teren i jednostavnije oblike zgrada i drveća. Lepoglava zasad stane u [jedno područje](../engine/areas.js).
 
@@ -32,7 +36,20 @@ Uz zadane postavke na iPhoneu igra izostavlja dio sporednih cesta. Tako ostaje *
 | Božić | 1 422 MB | 613 MB |
 | Štedljivi prikaz | 1 134 MB | 505 MB |
 
-**Na stvarnom iPhoneu 15 Pro** provjeravali smo koliko još memorije stranica može zauzeti prije nego što je sustav zatvori. U ljetnoj vožnji ta je rezerva porasla sa 144 na 752 MB. Brojka od 552 MB iz tablice odnosi se na testno računalo.
+### Koliko memorije Safari dopušta jednoj stranici
+
+Na dva stvarna telefona 30. prosinca 2026. pokrenuli smo praznu testnu stranicu. U jednom pokusu postupno je zauzimala memoriju stranice, a u drugom grafičku memoriju. Zabilježili smo posljednju količinu koju je uspjela zauzeti prije prekida. **Vrijednosti iz dvaju pokusa ne zbrajaju se.**
+
+| Uređaj | Memorija stranice | Grafička memorija |
+| --- | ---: | ---: |
+| iPhone 14 Pro Max | 1 632 MiB | 1 600 MiB |
+| iPhone 15 Pro | 1 968 MiB | 1 952 MiB |
+
+Na iPhoneu 15 Pro zapis sustava pri prekidu rada navodi granicu od **2 048 MiB za jedan proces**. Na iPhoneu 14 Pro Max imamo samo rezultat pokusa. Testna stranica prikazivala je oznaku MB, a memoriju je zauzimala u koracima od 16 MiB.
+
+**Za igru treba ostaviti rezervu.** [Raspoloživa memorija ovisi i o drugim aplikacijama](https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs). Pri učitavanju nove ulice privremeno mogu ostati u memoriji i stari i novi podaci. Zato pri proširenju karte [provjeravamo vršnu potrošnju pri pokretanju i u vožnji](#protokol-za-stvarni-telefon).
+
+U zasebnom pokusu tijekom ljetne vožnje Pregradom na **iPhoneu 15 Pro** mjerili smo koliko još memorije stranica može zauzeti prije prekida. Nakon optimizacija ta je rezerva porasla sa **144 na 752 MiB**. Potrošnju od 552 MB u prvoj tablici izmjerili smo na računalu.
 
 **U simulatoru iPhonea 15 Pro** 1. siječnja 2027. pratili smo memoriju procesa za prikaz stranice i grafiku zajedno. U dva pokretanja sunčane scene zabilježeni su vrhovi od 948 i 851 MiB pri učitavanju te 1 099 i 878 MiB tijekom prvih 15 sekundi vođene vožnje. Ta provjera obuhvaća više vrsta memorije od prosinačke, pa rezultate ne možemo izravno usporediti.
 
@@ -41,9 +58,9 @@ Uz zadane postavke na iPhoneu igra izostavlja dio sporednih cesta. Tako ostaje *
 
 Brojke za kartu dobivene su iz inačice Pregrade `289032d6`. Zbrojili smo razmake između uzastopnih točaka svake dionice iz `availableRoads` do vidljivih zapreka, bez udvostručavanja za povratak. Broj naziva ne uključuje neimenovane dionice. Stariji [vodič Pregrade](https://apps.pregrada.info/tour/pomoc/#obuhvat) navodi 145 km i 163 dionice.
 
-Karta spaja pet skupova obrisa (526 + 369 + 292 + 519 + 1 538). Za namjenu građevina i pojedinačne zapise o pročeljima koristili smo `jugHomeLayer.buildings`, a za prometnu opremu `jug-sign-positions.json` i `jug-sign-shelters.json`. To su podaci za izradu modela. Broj vidljivih detalja ovisi o uređaju i udaljenosti kamere.
+Karta spaja pet skupova obrisa (526 + 369 + 292 + 519 + 1 538). Od 361 oznake iz `detailedIds` u gradskom skupu ostaju 342 nakon što izuzmemo pet otvorenih površina i 14 obrisa prenesenih u područje Sopota. U `jugHomeLayer.buildings` brojili smo građevine s barem jednim detaljem u polju `facade`. Posebne modele iz drugih popisa nismo pribrajali. Za prometnu opremu koristili smo `jug-sign-positions.json` i `jug-sign-shelters.json`. Broj vidljivih detalja ovisi o uređaju i udaljenosti kamere.
 
-Prosinačke vrijednosti potječu iz bilježaka o optimizaciji Pregrade od 25. do 30. prosinca 2026. Za siječanj smo ponovno izračunali vrhove iz uzoraka procesa WebContent i GPU u simulatoru s iOS-om 27.3. Testirana inačica `b86bf420` imala je istu cestovnu mrežu kao `289032d6`.
+Prosinačke vrijednosti potječu iz bilježaka o optimizaciji Pregrade i snimaka rezultata pokusa od 30. prosinca 2026. Modeli telefona navedeni su prema podacima osobe koja je provela pokus. Za siječanj smo ponovno izračunali vrhove iz uzoraka procesa WebContent i GPU u simulatoru s iOS-om 27.3. Testirana inačica `b86bf420` imala je istu cestovnu mrežu kao `289032d6`.
 
 </details>
 

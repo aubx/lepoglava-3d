@@ -35,7 +35,9 @@ U radu 1. siječnja 2027. koristili smo `gpt-6.3-astra` i `gpt-6.2-sol`. U alatu
 
 ## Koliko je potrošeno na prvi prototip Lepoglave
 
-Prema procjeni autora, za prvi prototip Lepoglave (PoC) iskorišteno je **oko 10–20 % tjedne kvote u sklopu pretplate ChatGPT Pro**. Procjena ne uključuje kasnije dorade i proširenja. Iz tog se postotka ne može izračunati trošak u eurima.
+Prema procjeni autora, za prvi prototip Lepoglave (PoC) iskorišteno je **oko 15 % tjedne kvote u sklopu pretplate ChatGPT Pro**. Procjena ne uključuje kasnije dorade i proširenja. Iz tog se postotka ne može izračunati trošak u eurima.
+
+**Potrošnja AI kvote uvelike ovisi o složenosti objekata i razini detalja koje igrač vidi izbliza.** Modeliranje jedne crkve sa zvonikom, lučnim prozorima i ukrašenim pročeljem može potrošiti više kvote od izrade cijele ulice sličnih kuća za koje već imate modele. Svaki dodatni krug usporedbe sa snimkama i ispravljanja detalja povećava potrošnju. Zato za svoje mjesto procijenite koliko objekata treba izraditi od početka, a koliko ih možete prilagoditi iz postojeće igre.
 
 ## Primjer proračuna za jednu probu
 

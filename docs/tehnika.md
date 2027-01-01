@@ -4,7 +4,7 @@
 
 **Ovo su tehničke upute za agenta i programere.** Možete ih prepustiti agentu i nastaviti s [vodičem za početnike](vodic.md). Ako želite isprobati postojeću igru u vlastitoj kopiji, pošaljite mu ovu poruku.
 
-> Pripremi i pokreni igru prema docs/tehnika.md. Instaliraj što nedostaje u radnoj kopiji. Provjeri otvara li se igra, pokreni primjenjive testove i pokaži mi snimku vožnje. Ako nešto zapne, istraži uzrok i ponovi provjeru. Daj mi poveznicu koju mogu otvoriti i reci što još nije provjereno.
+> Pripremi i pokreni igru prema docs/tehnika.md. Instaliraj što nedostaje u radnoj kopiji. Provjeri otvara li se igra, pokreni primjenjive testove i pokaži mi snimku vožnje. Ako nešto zapne, istraži uzrok i ponovi provjeru. Pripremi pregled prema docs/objava.md i reci što još nije provjereno.
 
 [Veće karte na mobitelu](#veće-karte-na-mobitelu) · [Naredbe za lokalnu probu](#lokalno-pokretanje-i-provjere) · [Dodavanje ulice](ulice.md) · [Objava](objava.md)
 
@@ -100,7 +100,7 @@ Pogon je uključen u repozitorij. [Početna stranica](../src/index.php) pokreće
 | [src/](../src/) | Zgrade, ceste, tlo, kamere, oznake i posebnosti Lepoglave |
 | [engine/](../engine/) | Izdvojeni dijelovi Pregrade, uključujući vozila i predloške sučelja |
 | [tests/](../tests/) | Provjere geometrije, vožnje i prikaza |
-| [deployment/](../deployment/) | Skripte održavatelja za postojeći poslužitelj |
+| [deployment/](../deployment/README.md) | Upute za agenta koji priprema igru za odabrani hosting. |
 | [docs/](./) | Objašnjenja, izvori i snimke igre |
 
 U prvoj verziji skripta je pri svakoj izgradnji tražila i zamjenjivala dijelove Pregradina koda. Kad je Pregrada dobila novu traku učitavanja, te su zamjene prestale raditi. Zadržali smo jedan [mjerač učitavanja](../engine/loading-meter.js) i uklonili zamjene teksta iz izgradnje. Sada uređujete datoteke koje igra izravno uvozi. Izmjene u Pregradi ovdje se ne primjenjuju automatski.
@@ -164,7 +164,7 @@ Postavite `width` na 30. Ponovite izgradnju, otvorite [lokalni kadar](http://127
 
 ## Lokalno pokretanje i provjere
 
-Ove naredbe izvršava agent u svojem radnom okruženju. Adresa koja počinje s `127.0.0.1` radi samo na računalu na kojem je igra pokrenuta. Ako agent radi u oblaku, za pregled treba poslati dostupnu poveznicu iz tog alata ili snimke igre.
+Ove naredbe izvršava agent u svojem radnom okruženju. Adresa koja počinje s `127.0.0.1` radi samo na računalu na kojem je igra pokrenuta. Ako agent radi u oblaku, za pregled treba poslati [privatnu poveznicu iz tog alata ili snimke igre](objava.md#kako-zatražiti-probu).
 
 [![Node.js 24 ili noviji](oznake/node.svg)](https://nodejs.org/)
 [![PHP 8.5](oznake/php.svg)](https://www.php.net/)

@@ -6,6 +6,11 @@
 - Ako su dvije lokacije jednako vjerojatne, pokaži ih na karti. Za nedavnu promjenu koju ne prikazuju dostupni izvori objasni koja bi nova fotografija pomogla. Ostale dijelove nastavi samostalno.
 - Prvo pokaži rezultat, poveznicu za probu ili snimke i kratko objasni što radi, što si popravio i što još nije provjereno. Tehničke rezultate navedi zasebno. Ako nemaš pristup telefonu, mjerenju ili izvoru, jasno označi što nedostaje. Poštuj dogovoreni opseg i vidljivost probne verzije.
 
+## Samostalne kopije i hosting
+
+- Razvijaj igru lokalno u korisnikovoj kopiji. Ne pretpostavljaj da postoji hosting. Ne traži pristup izvornom poslužitelju i ne preuzimaj stare skripte za objavu. Za novi hosting slijedi [upute za agenta](deployment/README.md).
+- Slijedi [upute za probu i hosting](docs/objava.md). Lokalnu adresu ponudi samo na računalu na kojem igra radi. U oblaku provjeri podržava li alat privatni pregled. Inače pokaži snimke i predloži kako omogućiti vožnju. Za objavu koristi samo odobreni hosting, adresu i vidljivost.
+
 ## Prije izmjene
 
 - Zabilježi granu, commit i lokalne izmjene. Sačuvaj tuđi rad. Ovaj je repozitorij samostalan. Ostavi Tour, Tour2 i njihov poslužiteljski sadržaj netaknutima.
@@ -29,4 +34,4 @@
 
 - Odaberi [provjere prema zahvatu](docs/tehnika.md#koju-provjeru-pokrenuti). Na Forgeu pokreći samo jednu provjeru ili snimanje odjednom uz `DRIVE_TEST_JOBS=1`, `DRIVE_TEST_ANGLE=gl` i zajedničko zaključavanje. Primjer je `flock /tmp/pregrada-tour-tests/0.lock npm test`.
 - **Memorija i trajanje kadra obvezne su granice.** Usporedi pokretanje i vožnju zasebno na istom fizičkom telefonu prema [protokolu](docs/tehnika.md#protokol-za-stvarni-telefon). Sačuvaj štedljivi prikaz i oporavak nakon gubitka grafičkog konteksta. Ako mjerenja nedostaju ili prelaze granice, izdanje ostaje probno. Emulaciju i simulator prijavi odvojeno.
-- Pregledaj razlike i pokreni `git diff --check`. Navedi provjereni commit, naredbe, rezultate i otvorena pitanja. [Javna probna verzija](docs/objava.md) može biti na drugom commitu od grane `main`. Provjeri oznaku prije i nakon objave. Promjena uputa sama po sebi ne traži objavu igre.
+- Pregledaj razlike i pokreni `git diff --check`. Navedi provjereni commit, naredbe, rezultate i otvorena pitanja. Pri objavi provjeri inačicu na dogovorenoj adresi prije i nakon promjene. Promjena uputa sama po sebi ne traži objavu igre.

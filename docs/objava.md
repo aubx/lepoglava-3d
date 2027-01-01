@@ -1,36 +1,36 @@
-# Od lokalne probe do objave
+# Kako isprobati i objaviti svoju vožnju
 
-[Početak](../README.md) · [Lokalne provjere](tehnika.md#lokalno-pokretanje-i-provjere)
+[Početak](../README.md) · [Prva vožnja](vodic.md) · [Lokalne provjere](tehnika.md#lokalno-pokretanje-i-provjere)
 
-[Javnu vožnju](https://apps.pregrada.info/lepoglava/) možete isprobati odmah. Za svoju verziju agent radi u kopiji [javnog projekta](https://github.com/aubx/lepoglava-3d). Vi birate želite li pokazati probnu vožnju nekolicini ljudi ili je objaviti svima.
+**Na svojem računalu možete voziti bez hostinga.** Ako želite da drugi mogu igrati i kad ugasite računalo, trebate web hosting. To je usluga koja igru drži dostupnom na internetu. Kopija projekta na GitHubu sadrži datoteke za izradu vaše igre.
 
 ## Kako zatražiti probu
 
-> Pripremi privatni pregled igre i provjeri mogu li ga otvoriti na mobitelu. Reci mi tko ima pristup i koliko dugo poveznica vrijedi. Ako alat ne podržava takav pregled, pošalji mi snimke. Provjeri što još nedostaje za objavu, uključujući mjerenja na stvarnom telefonu i dopuštenja za materijale. Zasad ništa ne objavljuj.
+Ako agent radi na vašem računalu, može vam otvoriti igru u pregledniku. Ako radi u oblaku, zatražite privatni pregled. Adresa koja sadrži `localhost` ili `127.0.0.1` vodi na uređaj na kojem je otvarate. Zato tom adresom na mobitelu ne možete pokrenuti igru s računala.
 
-Za javnu objavu agent može pripremiti datoteke, provjeriti postavke i opisati kako vratiti prethodnu verziju. Za samu objavu treba imati odobrenje i pristup odabranom poslužitelju. Lozinke i ključevi ostaju izvan razgovora i projekta. [Što provjeriti prije dijeljenja](../LICENSING.md)
+> Pokreni moju kopiju igre i otvori je na ovom računalu. Ako radiš u oblaku, provjeri nudi li alat privatni pregled koji mogu otvoriti na mobitelu. Reci mi tko mu može pristupiti i do kada. Ako nema takvog pregleda, pokaži mi snimke i predloži kako mogu samostalno voziti. Nemoj ništa javno objaviti.
 
-## Tehničke upute za agenta i održavatelja
+## Gdje smjestiti igru
 
-**Prije rada usporedite dvije oznake.** `git rev-parse HEAD` pokazuje lokalni commit. [Oznaka javne probe](https://apps.pregrada.info/lepoglava/deployment.json) pokazuje što igrači dobivaju. Slanje na GitHub samo po sebi ne objavljuje igru. Grana `main` može sadržavati izmjene koje čekaju provjeru na telefonu.
+**Ako već imate web stranicu**, prvo provjerite može li se igra smjestiti uz nju, primjerice na adresu `https://primjer.hr/voznja/`. Ovu poruku možete poslati onome tko održava stranicu.
 
-1. Napravite granu, primjerice `git switch -c ulica/belostenca`. Zapišite polazišni commit, uređaj i izmjerene vrijednosti. Prije zahvata spremite kadrove koje ćete ponoviti.
-2. Priložite promjene izvornog koda, izvore i rezultate [provjera](tehnika.md). Radne snimke držite izvan Gita. Za dokumentaciju odaberite samo vlastite snimke igre, bez privatnih podataka i metapodataka.
-3. Pregledajte `git diff --staged` i `git diff --staged --check`. Predajte granu na pregled. Za stabilno izdanje potrebna je i [provjera na telefonu](biljeske.md#pravilo-za-stabilno-izdanje).
+> Možemo li na našem hostingu pokrenuti igru koja koristi PHP 8.5 i HTTPS? Treba nam zasebna mapa u kojoj se zahtjevi za igru, uključujući putanju `mobile/`, mogu usmjeriti na jednu PHP skriptu. Možemo li probnu verziju zaštititi prijavom i koliko bi to dodatno koštalo?
 
-## Za održavatelja poslužitelja
+**Ako nemate hosting**, zamolite agenta da provjeri ponude prije nego što išta platite. Dovoljan je običan web hosting koji ispunjava gornje uvjete. Ne morate unajmiti vlastiti virtualni poslužitelj (VPS). Usluga [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) podržava samo statičke stranice, a ovoj igri treba PHP.
 
-**Skripta za objavu odmah mijenja javnu probu.** Koristi trenutačni commit iz bilo koje grane. Zabilježite javnu oznaku i provjerite granu, commit, lokalne izmjene i razliku prema javnoj inačici. Ako mijenjate samo slike dok ostatak koda čeka provjeru, krenite od javnog commita i usporedite obje izgrađene mape. Razlikovati se smiju samo dogovorene slike. Istu izmjenu sačuvajte na `main`.
+> Želim da se moja vožnja može otvoriti na mobitelu i kad mi je računalo ugašeno. Nemam hosting. Usporedi dvije prikladne ponude, provjeri podršku za ovu igru i navedi ukupnu cijenu za prvu godinu i cijenu obnove. Uključi trošak adrese ako se posebno plaća. Preporuči jednostavniju opciju. Nemoj ništa naručiti ni objaviti.
 
-Samo `dist/` sadrži gotovu igru. Poslužite je pod `/lepoglava/` preko PHP usmjerivača [router.php](../src/router.php). Na drugom poslužitelju prvo prilagodite putanje, adresu za dijeljenje i pravila usmjeravanja. Razvojni `npm start` služi lokalnom pregledu.
+## Kako zatražiti objavu
 
-Za postojeći poslužitelj ovlašteni održavatelj iz čistog, provjerenog commita pokreće `bash deployment/deploy.sh`. Privatna konfiguracija izvan Gita daje SSH profil `LEPOGLAVA_SSH_HOST` i punu putanju zajedničke datoteke za zaključavanje `LEPOGLAVA_RELEASE_LOCK`. Host i ključ moraju već biti provjereni. Skripta je prilagođena postojećem Apacheovu poslužitelju i zahtijeva administratorske ovlasti na njemu. Svaku promjenu skripti pregledajte prije pokretanja. Suradnicima za lokalni rad ne trebaju ti podaci.
+Kad odaberete hosting, agentu ili održavatelju omogućite pristup samo svojem projektu preko odabrane usluge. Lozinke i ključeve ne šaljite u razgovoru i ne spremajte ih u repozitorij.
 
-[Postupak objave](../deployment/receive.sh) priprema novu inačicu, prebacuje aktivnu oznaku i provjerava stranicu, datoteke za mobitel, pomoć i vremenske podatke. Ako provjera nakon prebacivanja ne uspije, vraća prethodnu oznaku. Pri svakoj sljedećoj objavi skripta uspoređuje pravila Apachea i obje ulazne PHP datoteke s instaliranima. Ako se razlikuju, objava se prekida. Održavatelj mora zasebno pregledati i uskladiti instalirane datoteke s predlošcima te provjeriti konfiguraciju Apachea. Čuvaju se tekuća i jedna prethodna inačica. Za naknadni povratak ponovno objavite provjereni prethodni commit iz čiste kopije s odgovarajućim ovisnostima. Usporedite [oznaku izdanja](https://apps.pregrada.info/lepoglava/deployment.json) s `git rev-parse HEAD`. Isprobajte vožnju s javne adrese. Promjena samih uputa ne zahtijeva novu objavu igre.
+> Pripremi igru za [moj hosting] na adresi [željena adresa] prema uputama iz deployment/README.md. Prvo postavi probu dostupnu samo uz prijavu. Provjeri da se bez prijave ne može otvoriti. Isprobaj vožnju i pokaži mi rezultat. Reci što još treba provjeriti na mobitelu i kako možemo vratiti prethodnu verziju. Za javnu objavu pričekaj moje odobrenje.
 
-Izvor vremena `LEPOGLAVA_WEATHER_SOURCE` zadano je isključen. Uključite samo provjeren javni izvor. Nakon provjere strukture i vremena [usluga](../src/vrijeme.php) izdvaja samo dopuštena mjerna polja. Nazivi `station`, `centar` i `klet` potječu iz formata Pregrade. Podatke i kalibraciju treba prilagoditi lokalnim mjerenjima. Nemojte joj dati privatni zapis mjerenja.
+[Tehničke upute za agenta](../deployment/README.md) opisuju pripremu igre, provjeru pristupa i povratak na prethodnu verziju. Prije dijeljenja provjerite i [uvjete korištenja materijala](../LICENSING.md).
 
 ## Prije javnog dijeljenja repozitorija
+
+Ako uz poveznicu za igru želite podijeliti i izvorni kod, zamolite agenta da provjeri što sve ulazi u javnu kopiju projekta.
 
 - Pregledajte sve grane, povijest, podatke autora, adrese e-pošte i binarne datoteke. Ponovite provjeru tajni i `npm audit`. Brisanje datoteke iz zadnje inačice ostavlja prijašnje zapise u povijesti.
 - Razmotrite treba li javna kopija sadržavati postavke konkretnog poslužitelja. Za javni primjer dovoljne su zamjenske putanje. Zadržite stvarne postavke i pristupne podatke kod održavatelja.

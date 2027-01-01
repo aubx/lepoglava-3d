@@ -121,8 +121,7 @@ function streetContact() {
   return contact;
 }
 
-// A local strand along the gallery terrace takes the place of the display in
-// Pregrada's square. It is built only when the Christmas setting is selected.
+// Build the gallery terrace lights only when the Christmas setting is selected.
 export function createChristmas(scene) {
   const points = [];
   for (let i = 0; i <= 96; i++) {

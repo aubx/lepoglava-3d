@@ -10,7 +10,7 @@ Agent može pregledati što se nalazi u vašoj kopiji i pripremiti popis izvora 
 
 ## Kod
 
-Izvorni kod projekta, priprema paketa, provjere, konfiguracija i skripte za objavu dostupni su pod licencom [Apache 2.0](LICENSE). Ona se odnosi i na kod projekta u generiranim datotekama `opening.js` i `drive.js`. Biblioteke i ugrađeni podaci imaju vlastite uvjete.
+Izvorni kod projekta, priprema paketa, provjere i konfiguracija dostupni su pod licencom [Apache 2.0](LICENSE). Ona se odnosi i na kod projekta u generiranim datotekama `opening.js` i `drive.js`. Biblioteke i ugrađeni podaci imaju vlastite uvjete.
 
 ## Izvorni materijali Pregrade
 

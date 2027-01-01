@@ -37,6 +37,6 @@ Ako alat podržava više agenata, glavni ih agent može sam organizirati. Za neo
 
 ## Što predati sljedećoj osobi
 
-> Pripremi kratku bilješku za nastavak rada. Uključi poveznicu za probu, oznaku inačice, izvore s datumima, usporedne snimke i rezultate provjera na telefonu. Uz svaki otvoreni problem objasni gdje se vidi i kako ponoviti provjeru. Odvoji procjene od potvrđenih podataka.
+> Pripremi kratku bilješku za nastavak rada. Navedi kako pokrenuti probu i dodaj poveznicu ako postoji. Uključi oznaku inačice, izvore s datumima, usporedne snimke i rezultate provjera na telefonu. Uz svaki otvoreni problem objasni gdje se vidi i kako ponoviti provjeru. Odvoji procjene od potvrđenih podataka.
 
 Tako sljedeća osoba može agentu reći „Nastavi prema bilješkama i najprije popravi prilaz do prve stube.” [Kako pripremiti objavu](objava.md)

@@ -6,9 +6,11 @@
 
 ## Prva poruka agentu
 
-AI agent je pomoćnik koji može raditi na projektu. Odaberite [alat](plan.md#kako-odabrati-ai-model) u kojem može otvarati poveznice, pregledavati slike, mijenjati datoteke i pokretati igru. Kopirajte poruku i zamijenite tekst u uglatim zagradama.
+AI agent je pomoćnik koji može raditi na projektu. Odaberite [alat](plan.md#kako-odabrati-ai-model) u kojem može otvarati poveznice, pregledavati slike, mijenjati datoteke i pokretati igru. Za probu na vlastitom računalu ne trebate hosting. Ako želite poveznicu za druge igrače, pogledajte [gdje smjestiti igru](objava.md#gdje-smjestiti-igru).
 
-> Želim napraviti 3D vožnju kroz [mjesto], od [polazište] do [cilj]. Važno mi je da se vidi [prepoznatljiv detalj]. Kao osnovu uzmi https://github.com/aubx/lepoglava-3d. Pripremi zasebnu kopiju i slijedi upute iz AGENTS.md i docs/vodic.md. Samostalno obavi sav tehnički posao. Prvo mi pokaži prijedlog na karti, dostupne snimke i procjenu troška. Pričekaj moj odabir dionice. Nakon toga izradi i provjeri igru, popravi propuste i daj mi poveznicu za probu. Ne objavljuj je.
+Kopirajte poruku i zamijenite tekst u uglatim zagradama.
+
+> Želim napraviti 3D vožnju kroz [mjesto], od [polazište] do [cilj]. Važno mi je da se vidi [prepoznatljiv detalj]. Kao osnovu uzmi https://github.com/aubx/lepoglava-3d. Pripremi zasebnu kopiju i slijedi upute iz AGENTS.md i docs/vodic.md. Samostalno obavi sav tehnički posao. Prvo mi pokaži prijedlog na karti, dostupne snimke i procjenu troška. Pričekaj moj odabir dionice. Nakon toga izradi i provjeri igru, popravi propuste i pokaži mi probnu vožnju prema docs/objava.md. Bez javne objave.
 
 Za Lepoglavu bi opis mogao glasiti „U Lepoglavi želim voziti od Doma kulture do crkve. Želim prepoznati stubište uz zeleni paketomat i vidjeti zvonik dok izlazim iz zavoja.”
 
@@ -26,7 +28,7 @@ Agent sam pronalazi povezana raskrižja, zavoje i visine. U Lepoglavi su za to p
 
 Nakon odabira agent najprije pokreće izvornu igru, sprema snimke i bilježi početnu potrošnju memorije i glatkoću vožnje. U kopiji zadržava vozila, komande, kamere, zvuk, raslinje i prilagodbe za mobitele. Za vaše mjesto izrađuje teren, cestu i zgrade te mijenja nazive i slike.
 
-> Odabirem dionicu pokraj mlina. Izradi je i provozaj se u oba smjera Fićom i Fergusonom. Pokaži mi gdje mogu preuzeti upravljanje i koliko dalje mogu voziti. Provjeri prati li me karta. Ispravi što ne radi i ponovi vožnju prije nego što mi pošalješ poveznicu.
+> Odabirem dionicu pokraj mlina. Izradi je i provozaj se u oba smjera Fićom i Fergusonom. Pokaži mi gdje mogu preuzeti upravljanje i koliko dalje mogu voziti. Provjeri prati li me karta. Ispravi što ne radi i ponovi vožnju prije nego što mi pokažeš rezultat.
 
 | Fićo kod crkve | Ferguson pred Domom kulture |
 | --- | --- |

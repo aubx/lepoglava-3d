@@ -14,7 +14,7 @@ Za novu ulicu dovoljno je zamijeniti prvu rečenicu, primjerice „Dodaj skretan
 
 > U pripremljenoj kopiji snimi postojeće stanje i zabilježi potrošnju memorije i glatkoću vožnje. Zatim izradi dogovorenu dionicu. Zadrži vozila, komande, raslinje i optimizacije za mobitele. Spoji cestu, nogostupe i prilaze. Uskladi kartu i zapreke. Fićom i Fergusonom prođi spoj u oba smjera, provjeri zaustavljanje i vožnju unatrag. Ispravi probleme i ponovi provjere. Zadrži sadašnju trasu Razgledavanja.
 >
-> Pošalji mi poveznicu za probu, slike iz igre uz snimke ulice iz istog kuta i kratak popis neprovjerenih detalja. Usporedi memoriju i glatkoću prikaza na istom telefonu pri učitavanju i u vožnji. Ako nemaš pristup telefonu, označi što nedostaje. Bez javne objave.
+> Pripremi probu prema docs/objava.md. Pokaži mi slike iz igre uz snimke ulice iz istog kuta i navedi neprovjerene detalje. Usporedi memoriju i glatkoću prikaza na istom telefonu pri učitavanju i u vožnji. Ako nemaš pristup telefonu, označi što nedostaje. Bez javne objave.
 
 Želite li da auto **sam skrene** u novu ulicu, zamijenite zadnju rečenicu prvog odlomka porukom „Uključi skretanje u Razgledavanje. Provjeri polazak s karte, povratak i ručno preuzimanje vožnje.” U sadašnjoj igri odvojak se vidi na karti, ali ga vođeni obilazak zaobilazi.
 

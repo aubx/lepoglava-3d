@@ -25,7 +25,7 @@ test('Temporary rails face outward and leave four metres of asphalt behind them'
   assert.ok(pavingCoordinates(...ends[2]).station>66);
 });
 
-test('Lepoglava uses its own registration and Tour barrier without loading Pregrada roads', async () => {
+test('The local registration and shared barrier work without importing another road network', async () => {
   const engineSource = name=>readFile(new URL('../engine/'+name,import.meta.url),'utf8');
   assert.match(await engineSource('fico.js'),/registration='LP-1399AD'/);
   const roadblocks=await engineSource('roadblocks.js');

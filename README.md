@@ -42,7 +42,7 @@ Vi isprobate vožnju i kažete što treba promijeniti da bi ulica izgledala kao 
 
 [Odaberite alat za rad s AI agentom](docs/plan.md#kako-odabrati-ai-model) i pošaljite mu poruku poput ove. Prilagodite ime mjesta i opis puta.
 
-> Želim 3D vožnju kroz [ime mjesta], od škole do mosta pokraj starog mlina. Uzmi https://github.com/aubx/lepoglava-3d kao polazište. Radi u zasebnoj kopiji i slijedi upute iz AGENTS.md. Pronađi put na karti i pokaži mi što predlažeš za prvu vožnju. Kad odaberem dionicu, izradi je, isprobaj i popravi što ne radi. Pošalji mi poveznicu za probu i slike iz igre uz snimke stvarne ulice. Nemoj ništa javno objaviti.
+> Želim 3D vožnju kroz [ime mjesta], od škole do mosta pokraj starog mlina. Uzmi https://github.com/aubx/lepoglava-3d kao polazište. Radi u zasebnoj kopiji i slijedi upute iz AGENTS.md. Pronađi put na karti i pokaži mi što predlažeš za prvu vožnju. Kad odaberem dionicu, izradi je, isprobaj i popravi što ne radi. Pokaži mi probnu vožnju i slike iz igre uz snimke stvarne ulice. Nemoj ništa javno objaviti.
 
 Kad otvorite probnu vožnju, dovoljno je reći „Most je u stvarnosti uži, a odmah iza njega vidi se mlin.” Agent provjerava primjedbu, popravlja model i pokazuje isti pogled prije i poslije.
 
@@ -52,7 +52,7 @@ Kad otvorite probnu vožnju, dovoljno je reći „Most je u stvarnosti uži, a o
 
 - [Prve skice, izvori i devet usporedbi sa stvarnom ulicom](docs/biljeske.md)
 - [Kako agent pokreće igru, provjerava vožnju i mjeri potrošnju memorije](docs/tehnika.md)
-- [Kako pripremiti igru za objavu](docs/objava.md)
+- [Kako isprobati igru na računalu, odabrati hosting i podijeliti vožnju](docs/objava.md)
 
 **Igra je još u razvoju.** Za neke zgrade i prilaze imali smo samo djelomične snimke pa smo dio detalja procijenili. Još treba provjeriti potrošnju memorije i glatkoću vožnje na slabijem mobitelu.
 

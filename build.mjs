@@ -63,7 +63,7 @@ const workerOptions = {
 const worker = await build({ ...workerOptions, entryPoints: [join(engineDir, 'prepare-worker.js')] });
 const common = {
   ...options,
-  banner: { js: '/*! Lepoglava - Voznja | Pregrada Voznja runtime and third-party credits in credits.txt */' },
+  banner: { js: '/*! Lepoglava - Voznja | Engine attribution and third-party credits in credits.txt */' },
   define: {
     __DRIVE_RESOURCES__: JSON.stringify(catalog),
     __GALLERY_VERSION__: JSON.stringify(galleryVersion),
@@ -88,7 +88,7 @@ for (const { contents } of [...opening.outputFiles, ...drive.outputFiles]) {
 const entry = Object.values(drive.metafile.outputs)[0];
 const forbidden = new Set(['buildings.json', 'hills.json', 'horizon-data.js', 'jug-data.js', 'jug-homes-data.json', 'jug-lanes.js', 'kostel-data.js', 'sopot-data.js']);
 for (const [file, { bytesInOutput }] of Object.entries(entry.inputs)) {
-  if (bytesInOutput && forbidden.has(basename(file))) throw new Error(`Lepoglava build included Pregrada survey data: ${file}`);
+  if (bytesInOutput && forbidden.has(basename(file))) throw new Error(`Lepoglava build included unrelated survey data: ${file}`);
 }
 if (process.argv.includes('--analyze')) {
   // Include workers and the loader, which have separate dependency graphs.

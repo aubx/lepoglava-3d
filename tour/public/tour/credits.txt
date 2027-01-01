@@ -1,0 +1,911 @@
+Pregrada Vožnja — third-party runtime credits
+
+CC0 1.0 assets
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Poly Haven — HDR sky and surface textures
+https://polyhaven.com/license
+
+sky.hdr — Kloofendal 38d Partly Cloudy (Pure Sky), 2K HDR
+Greg Zaal and Jarod Guest
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+sky-light.bin — prefiltered RGB9_E5 environment derived from sky.hdr
+asphalt_02_diff.jpg, asphalt_02_nor_gl.jpg — Asphalt 02, Rob Tuytel
+https://polyhaven.com/a/asphalt_02
+asphalt_04_diff.jpg — Asphalt 04, Sergej Majboroda and Jenelle van Heerden
+https://polyhaven.com/a/asphalt_04
+bark_brown_02_diff.jpg — Bark Brown 02, Rob Tuytel
+https://polyhaven.com/a/bark_brown_02
+clay_roof_tiles_02_diff.jpg, clay_roof_tiles_02_nor_gl.jpg — Clay Roof Tiles 02, Amal Kumar
+https://polyhaven.com/a/clay_roof_tiles_02
+cobblestone_square_diff.jpg — Cobblestone Square, Rob Tuytel
+https://polyhaven.com/a/cobblestone_square
+concrete_pavement_diff.jpg, concrete_pavement_nor_gl.jpg — Concrete Pavement, Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement
+grass_ground_diff.jpg, grass_ground_nor_gl.jpg — Grass Ground, Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+white_plaster_02_diff.jpg — White Plaster 02, Rob Tuytel
+https://polyhaven.com/a/white_plaster_02
+
+Tevy — tree and shrub models
+aspen.glb — https://tevy.dev/models/aspen/v1/lod1.glb
+plane-tree.glb — https://tevy.dev/models/plane-tree/v1/lod1.glb
+horse-chestnut.glb — https://tevy.dev/models/horse-chestnut/v1/lod2.glb
+silver-birch.glb — https://tevy.dev/models/silver-birch/v1/lod1.glb
+norway-spruce.glb — https://tevy.dev/models/norway-spruce/v1/lod1.glb
+young-spruce.glb — https://tevy.dev/models/young-spruce/v1/lod1.glb
+european-beech.glb — https://tevy.dev/models/european-beech/v1/lod1.glb
+hazel-shrub.glb — https://tevy.dev/models/hazel-shrub/v1/lod1.glb
+woodland.webp — crown renders from Tevy's silver birch, aspen, European
+beech, plane tree, horse chestnut and Norway spruce models.
+
+Mint — adapted parked vehicle models
+silver.glb — https://mint.gg/free-3d-models/silver-sedan-car
+hatch.glb — https://mint.gg/free-3d-models/blue-hatchback-car
+suv.glb — https://mint.gg/free-3d-models/black-suv
+van.glb — https://mint.gg/free-3d-models/white-delivery-van
+These vehicles use lossless WebP diffuse maps and share the sedan’s detail textures.
+
+License notices
+
+@dgreenheck/ez-tree 1.1.0 — MIT
+Distributed leaf cutouts: ash.png, aspen.png, oak.png and pine.png.
+https://www.npmjs.com/package/@dgreenheck/ez-tree/v/1.1.0
+
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Three.js 0.188.0 — MIT
+Includes Three.js addons used in the bundle, including KTX2Loader.
+https://github.com/mrdoob/three.js/tree/r188
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+fflate 0.8.4 — MIT
+Synchronous decompression from the Three.js addons.
+https://github.com/101arrowz/fflate
+
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+meshoptimizer 1.3 — MIT
+Meshopt decoder, including its embedded WebAssembly.
+https://github.com/zeux/meshoptimizer/tree/v1.3
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+KTX-Parse 1.1 — MIT
+https://github.com/donmccurdy/KTX-Parse/tree/v1.1.0
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Don McCurdy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+zstddec and the embedded Zstandard decoder — MIT and BSD 3-Clause
+https://github.com/donmccurdy/zstddec
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Don McCurdy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+***
+
+BSD License
+
+For Zstandard software
+
+Copyright (c) 2016-present, Yann Collet, Facebook, Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+ list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+ this list of conditions and the following disclaimer in the documentation
+ and/or other materials provided with the distribution.
+
+ * Neither the name Facebook nor the names of its contributors may be used to
+ endorse or promote products derived from this software without specific
+ prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Basis Universal 1.50 transcoder — Apache License 2.0
+Distributed as basis_transcoder.js and basis_transcoder.wasm.
+Copyright (C) 2019-2024 Binomial LLC. All Rights Reserved.
+https://github.com/BinomialLLC/basis_universal/tree/v1_50_0
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+Zstandard in the Basis Universal transcoder — BSD 3-Clause
+https://github.com/BinomialLLC/basis_universal/blob/v1_50_0/zstd/LICENSE
+
+BSD License
+
+For Zstandard software
+
+Copyright (c) 2016-present, Facebook, Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+ * Neither the name Facebook nor the names of its contributors may be used to
+   endorse or promote products derived from this software without specific
+   prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Emscripten runtime portions — MIT
+https://github.com/emscripten-core/emscripten/blob/main/LICENSE
+
+Copyright (c) 2010-2014 Emscripten authors, see AUTHORS file.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+musl C runtime portions — MIT
+https://github.com/emscripten-core/emscripten/blob/main/system/lib/libc/musl/COPYRIGHT
+
+Copyright © 2005-2020 Rich Felker, et al.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Geodata and local references
+
+Državna geodetska uprava (DGU), Republic of Croatia — INSPIRE building
+footprints from the digital cadastral plan and INSPIRE elevation, tile
+RH_ELEV_106.tif. Retrieved 2026-12-24 and modified for this reconstruction:
+footprints were clipped and converted to local coordinates, and elevation
+was resampled and quantized. DGU data are reused under Otvorena dozvola.
+https://data.gov.hr/ckan/en/dataset/zgrade-iz-digitalnog-katastarskog-plana-inspire
+https://data.gov.hr/ckan/hr/dataset/visine-inspire
+https://data.gov.hr/otvorena-dozvola
+DGU Addresses, National Spatial Data Infrastructure registry entry 447,
+informed street and address identification.
+https://registri.nipp.hr/izvori/447
+DGU Geoportal WMS orthophotos and LiDAR-derived views were study references.
+https://geoportal.dgu.hr/
+
+Ulica grofova Keglevića, the parish buildings and church grounds —
+DGU building outlines, addresses and the 2023–24 orthophoto, with
+Apple Maps Look Around as a visual reference, checked 2026-12-29.
+The models contain no street photographs or map imagery.
+
+Ulica Josipa Štruka and adjoining roads — additional DGU cadastral
+footprints checked 2026-12-26 and converted to local coordinates.
+The 2023–24 DGU orthophoto and Apple Maps Look Around were visual
+references. No street photographs are included in these models.
+Grad Pregrada, business directory for the industrial zone
+https://www.pregrada.hr/index.php/tko-je-u-zoni
+
+DC206, Kostel, Kostelsko and Kostelgrad — checked 2026-12-29.
+Hrvatske ceste, public-road network, Road.206 and RoadLink.2398/2408.
+DGU INSPIRE administrative units, transport networks, elevation,
+addresses and building footprints. The routes and municipal boundary
+were intersected, converted to local coordinates and adjusted to the
+aerial survey. Building footprints and heights were simplified.
+https://registri.nipp.hr/izvori/96
+https://geoportal.dgu.hr/services/atom/au/en.xml
+https://geoportal.dgu.hr/services/inspire/tn/wms?service=WMS&request=GetCapabilities
+https://data.gov.hr/otvorena-dozvola
+The DGU 2023–24 orthophoto, HOK, TK25 and Apple Maps Look Around were
+study references. No street photographs or map tiles are bundled.
+Kostelgrad forest tracks — HPS route 402, DGU mapping and the hiking
+relation and shorter track mapped by © OpenStreetMap contributors,
+Open Database License 1.0. The alignments under tree cover are estimates.
+https://info.hps.hr/putovi/putovi/831
+https://www.openstreetmap.org/relation/22032969
+https://www.openstreetmap.org/way/651106037
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+K-2 and Pl-11, Kostelsko to Gornja Plemenšćina — checked 2027-01-01.
+Grad Pregrada municipal road register, July 2025. DGU cadastral buildings,
+elevation, HOK and orthophotos (2022–23 and 2023–24). Plans and heights
+were simplified and fitted to the local terrain. Chapel study references
+include Grad Pregrada and the heritage record for Sv. Stjepan Kralj.
+https://www.pregrada.hr/sites/default/files/Sv_Stjepan.JPG
+https://heritagemap.eu/hr/lokalitet/kapela-sv-stjepana-kralja
+Kostel side roads — the transmission line at Ciglenjaki (nodes
+2331085337, 2331085280 and 2331085315) and the stream below Vulica
+use data by © OpenStreetMap contributors, Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+D. Miletić, Plemićki grad Kostel, survey drawing and measurements.
+Hrvatski restauratorski zavod and Grad Pregrada, conservation work.
+Grad Pregrada, Biološki bazen project plans and completion photographs.
+https://hrcak.srce.hr/file/1857
+https://www.pregrada.hr/novosti/nastavljeni-radovi-na-obnovi-kostelgrada
+https://www.pregrada.hr/sites/default/files/Opis%20projekta%20Biolo%C5%A1ki%20bazen_compressed.pdf
+
+Ulica grofova Ratkaja, Vrhi Pregradski and Sopot — checked 2026-12-29.
+Hrvatske ceste, public-road network, RoadLink.2982/2984/2990 on ŽC 2151
+and RoadLink.2806 on ŽC 2117. DGU administrative units, roads, building
+outlines, addresses and elevations were converted to local coordinates.
+The fitted roads, settlement transitions and simplified buildings also
+use the DGU 2023–24 orthophoto. Sopotnica follows HOK 1:5000 and the
+visible channel. Heights, grades and covered sections are estimates.
+https://registri.nipp.hr/izvori/96
+https://registri.nipp.hr/izvori/1697
+https://geoportal.dgu.hr/services/atom/au/en.xml
+https://data.gov.hr/otvorena-dozvola
+Settlement sign positions were checked against nodes 12355109487 and
+12355095733 by © OpenStreetMap contributors, Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Grad Pregrada, local road register, project 07/20 for the bus stops and
+footways, school and chapel records. Apple Maps Look Around and the
+chapel photographs on Várak were visual references. The field tones (ten
+metre samples) and the tree positions on the hills were derived from the
+DGU 2023–24 orthophoto under Otvorena dozvola, with crown heights from the
+Meta/WRI canopy survey. The models contain no street photography and no
+scans of the project drawings.
+https://www.pregrada.hr/sites/default/files/Pregrada_PRIJEDLOG%20plana_PJR.pdf#page=68
+https://arhiva2.pregrada.hr/sites/default/files/GLAVNI%20PROJEKT_%C5%BD2151_SOPOT%20STAZE%20I%20BUS_compressed-2.pdf
+https://www.pregrada.hr/osnovno-obrazovanje
+https://www.pregrada.hr/visit/kapela-sv-mihovila-sopot
+https://varak.hu/latnivalo/index/4576-Sopot-Szent-Mihalytemplom/
+
+River Kosteljina — the course was traced on 2026-12-27 from the DGU
+1:5000 Croatian base map (HOK) and the 2023–24 DGU orthophoto on the DGU
+Geoportal, extended upstream on 2026-12-29 and converted to local coordinates. The waterway "Kosteljina",
+© OpenStreetMap contributors, Open Database License 1.0, was a cross-check
+of where the river meets the roads. Apple Maps Look Around was a visual
+reference for the ditch beside Kolarija. Bank widths, depths and planting
+are approximate.
+https://geoportal.dgu.hr/
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Vinagora, LC 22007 up from ŽC 2151 — checked 2027-01-01.
+Hrvatske ceste RoadLink.3427 and DGU elevation and cadastral data
+were adapted to local coordinates. DGU DOF 2023–24, Apple Maps Look
+Around and the sources below provided visual references for the sanctuary,
+fire hall, school, cemetery, chapels and farms. Heights, rear elevations,
+yard details and planting are estimates. The models and signs are original.
+The vertical banners use simplified Croatian, city and county emblems.
+Their arrangement on the church approach is an estimate.
+https://arhiva2.pregrada.hr/grb-i-zastava
+https://zeljko-heimer-fame.from.hr/hrvat/hr-kr.html
+https://registri.nipp.hr/izvori/96
+https://geoportal.dgu.hr/
+https://data.gov.hr/otvorena-dozvola
+https://www.pregrada.hr/visit/zupna-crkva-marije-od-pohoda-vinagora
+https://www.pregrada.hr/novosti/dvd-vinagora-proslavilo-80-obljetnicu-djelovanja
+https://visitzagorje.hr/otkrij/kultura-u-zagorju/crkve/crkva-marije-od-pohoda-vinagora/
+https://ehz.lzmk.hr/Ilustracije/ZAG_2945.jpg
+https://www.antoniosiber.org/vinagora.html
+https://zupa-vinagora.hr/
+https://www.zg-nadbiskupija.hr/print.aspx?id=18727&url=print
+
+ŽC 2096, Bušin, Klenice, Plemenšćina and Vojsak — checked 2026-12-29.
+Hrvatske ceste, public-road network, RoadLink 2676, 2679, 2675, 2674
+and 2677. DGU administrative units, RH_ELEV_106 and building footprints
+for Vrbanec and Plemenšćina. Clipped at the municipal boundary, resampled
+and adapted to local coordinates. DGU DOF 2023–24, HOK 1:5000 and
+Apple Maps Look Around provided survey references.
+https://registri.nipp.hr/izvori/96
+https://geoportal.dgu.hr/services/atom/au/en.xml
+https://geoportal.dgu.hr/
+https://data.gov.hr/otvorena-dozvola
+Creeks, side roads, the power line, wayside cross and shrine include
+data from © OpenStreetMap contributors, Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Grad Pregrada, Glas Pregrade 5/2017, p. 13. Krapinsko-zagorska županija,
+public transport plan, 2025, p. 40. Bregovita Hrvatska and Vina Zdolc,
+winery and tasting-room references.
+https://www.pregrada.hr/sites/default/files/Glas%20Pregrade%20broj%205%2C%20rujan%202017.pdf#page=13
+https://kzz.hr/wp-content/uploads/2025/06/IPZP_JU_KZZ_Finale.pdf#page=40
+https://bregovitahrvatska.hr/vinar/zdolc/
+https://vina-zdolc.hr/
+Sunrise Hill, Bušin 57. Exterior reference for the house and pool yard.
+https://sunrisehill.eu/hr/
+Studenac Market T1375, Gornja Plemenšćina 44/2. Storefront reference
+from MojaStoritev and interior reference from Studenac. The building,
+sign and displays were modelled and drawn for this tour.
+https://www.mojastoritev.si/hr/du%C4%87an/studenac-market-ducan-gornja-plemenscina/object_325622
+https://www.studenac.hr/trgovine/1249/t1375-pregrada
+
+Southern roads and valley settlements — checked 2026-12-29.
+Hrvatske ceste, public-road network, DC 206, DC 507, ŽC 2117, ŽC 2118,
+ŽC 2119, ŽC 2151, LC 22079 and LC 22091. Grad Pregrada municipal road
+inventory, interactive map and public lighting plan. Routes were joined,
+adjusted to the imagery and converted to local coordinates.
+https://registri.nipp.hr/izvori/96
+https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_124_1482.html
+https://pregrada.digitalniprostor.hr/
+https://www.pregrada.hr/node/181
+https://www.pregrada.hr/sites/default/files/Pregrada_PRIJEDLOG%20plana_PJR.pdf#page=64
+
+Državna geodetska uprava (DGU), administrative boundaries, DKP building
+plans and INSPIRE elevation tiles RH_ELEV_106 and RH_ELEV_119, Otvorena
+dozvola. Plans were selected and edited, terrain resampled and graded.
+DGU DOF 2023–24, HOK and Apple Maps Look Around were visual references.
+Road and stream crossings were checked against © OpenStreetMap
+contributors, Open Database License 1.0.
+https://geoportal.dgu.hr/services/atom/au/en.xml
+https://oss.uredjenazemlja.hr/oss/public/atom/atom_feed.xml
+https://data.gov.hr/ckan/hr/dataset/visine-inspire
+https://data.gov.hr/otvorena-dozvola
+https://www.openstreetmap.org/copyright
+
+APPRRR, ARKOD agricultural parcels, 31 December 2024. The boundaries
+were simplified for field shapes. Crop type, planting and season are
+interpretations. Grad Pregrada and Hotel Dvorac Bežanec were additional
+references for the park, castle and birthplace of Janko Leskovar.
+https://www.apprrr.hr/prostorni-podaci-servisi/
+https://www.pregrada.hr/visit/dvorac-bezanec-i-perivoj-dvorca
+https://hotel-dvorac-bezanec.hr/en/povijest-dvorca/
+https://www.pregrada.hr/visit/kurija-janka-leskovara
+
+Jezero Gorica — the shoreline, the island, the footbridge and the walk along
+the south shore were traced on 2026-12-30 from the DGU orthophotos of 2022
+and 2023–24 and the contours of the DGU 1:5000 Croatian base map (HOK) on the
+DGU Geoportal, and converted to local coordinates. OpenStreetMap,
+© OpenStreetMap contributors, Open Database License 1.0, was a cross-check of
+the outline. Photographs by ŠRD Gorica, Grad Pregrada and Srce Zagorja and
+Apple Maps Look Around were visual references for the bridge, the table and
+the trees. The models contain no photographs.
+https://geoportal.dgu.hr/
+http://www.pregrada.hr/visit/jezero-gorica
+http://srd-gorica-pregrada.hr/
+https://srcezagorja.com/en/pregrada/lake-gorica
+https://www.openstreetmap.org/copyright
+
+Meta and World Resources Institute — High Resolution Canopy Height Maps,
+tile 120230312, accessed 2026-12-24, 2026-12-29 and 2027-01-01, CC BY 4.0.
+Canopy measurements were reprojected, aggregated and quantized for woodland
+height, individual grove peaks and coverage along the northern, western and southern
+roads and out to the skyline.
+https://registry.opendata.aws/dataforgood-fb-forests/
+https://creativecommons.org/licenses/by/4.0/
+
+The church of the Assumption of the Blessed Virgin Mary, the square and
+surrounding town were modeled with the aid of local street-level and
+aerial photographic references, including Grad Pregrada's town and Advent
+material. On-screen viewpoint images are renders of the reconstructed scene.
+https://www.pregrada.hr/
+https://www.pregrada.hr/index.php/novosti/upaljena-druga-adventska-svijeca-na-trgu-gospe-kunagorske
+
+Pod Lenartom P-9, houses and gardens. Grad Pregrada road register, DGU
+building outlines, address points, terrain and 2022–24 orthophotos.
+Apple Maps Look Around was a visual reference on 2026-12-30. The
+models and textures contain no reference photographs or map imagery.
+Way 219946187 by © OpenStreetMap contributors, Open Database License
+1.0, was a cross-check for the surface and direction of travel.
+https://pregrada.digitalniprostor.hr/
+https://www.openstreetmap.org/way/219946187
+https://www.openstreetmap.org/copyright
+
+Centre streets and DVD Pregrada fire station, municipal plan and project
+references. Local street captures guided the reconstruction of façades,
+pavements, bus stop and parking. Dimensions and finishes are approximate.
+https://www.pregrada.hr/sites/default/files/Pregrada_PRIJEDLOG%20plana_PJR.pdf#page=65
+https://www.pregrada.hr/novosti/svecano-otvoren-obnovljen-dograden-i-prosiren-vatrogasni-dom-dvd-pregrada
+https://www.pregrada.hr/postupci-javne-nabave/rekonstrukcija-dogradnja-i-nadogradnja-vatrogasnog-doma-i-opremanje
+
+Radićeva frontage and garden references, municipal inventory E20–21
+and Plod. The photographed details are approximations of different years.
+https://interaktiva.pregrada.hr/upu/pdf/KATALOG.pdf
+https://plod.hr/wp-content/uploads/2021/05/IMG-b2f750a2f0de31614c0aac124fe4a910-V.jpg
+
+Site references for the kindergarten, school frontage, Kuna park,
+bus shelter and Lovački dom Kuna at Pod Lenartom 2
+https://www.pregrada.hr/novosti/otvoreni-dogradeni-prostori-djecjeg-vrtica-nasa-radost
+https://dvnasaradost.hr/o-nama/
+https://www.pregrada.hr/rekonstrukcija-djecjeg-igralista-kuna-park-pregrada
+https://www.presecki.hr/promet/hr/novosti/pregrada-privremeno-izmjestanje-prometnog-ureda/
+https://www.pregrada.info/novosti/proslava-70-obljetnice-ld-kuna-pregrada/
+https://s2.wklcdn.com/image_154/4637098/161951651/101441447.700x525.jpg
+
+The modeled festive clothing draws on KUD Pregrada examples and the
+Muzej grada Pregrade exhibition Narodna nošnja i rukotvorine Pregrade
+i okolice. Reference photos and private study material are excluded
+from the distribution.
+https://www.pregrada.hr/novosti/otvorena-izlozba-narodna-nosnja-i-rukotvorine-pregrade-i-okolice-u-muzeju-grada-pregrade
+
+Characters and animation
+
+The optional folklor-1.glb through folklor-8.glb models use adapted Ara 3D Gen
+v0.34 characters with locally modeled clothing. The MakeHuman-derived
+character assets are CC0 1.0, released by Data Collection AB, Joel Palmius
+and Jonas Hauquier. Ara also credits MakeHuman community contributors Margaret
+Toigo, Elvaerwyn, culturalibre, RehmanPolanski, aethelraed, mindfront and wdg
+for CC0 clothing and hair assets.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://raw.githubusercontent.com/olatunde85/3d-gen/main/scripts/ASSETS_LICENSE.txt
+
+The data used in this project was obtained from mocap.cs.cmu.edu. The database
+was created with funding from NSF EIA-0196217.
+Ara retargets motion from the CMU Graphics Lab Motion Capture Database
+using cgspeed's BVH conversion. CMU permits use in commercial products and
+prohibits direct resale of its data, including converted data.
+http://mocap.cs.cmu.edu/
+
+Sound
+
+The Zastava 750 LE engine sound uses recordings of a related Fiat 600.
+motor.wav and drive.wav are filtered, resampled, crossfaded mono loops
+from Fiat 600 MOTOR BACK by Oscar_Patrick on Freesound, CC0 1.0.
+https://freesound.org/people/Oscar_Patrick/sounds/812474/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ignite.wav is a trimmed, faded mono excerpt of Fiat 600 ENGINE START
+by Oscar_Patrick on Freesound, Creative Commons Attribution 4.0.
+https://freesound.org/people/Oscar_Patrick/sounds/812471/
+https://creativecommons.org/licenses/by/4.0/
+
+road.wav, brake.wav, tyre-skid.wav, bump.wav, crunch.wav, scrape.wav and ponoc.mp3 are nonmusical
+effects generated for this project using the OpenAI Sound plugin.
+
+The tractor's diesel engine is synthesised in the browser by the project's
+own code. No recording is used. The tractor model and traktor.svg were
+made for this project.
+
+The greeting contours are adapted from Nunito Bold and ExtraBold.
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

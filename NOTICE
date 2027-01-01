@@ -1,0 +1,11 @@
+Lepoglava Vožnja
+Derived from Pregrada Vožnja, copyright © 2026 Pregrada Vožnja contributors.
+This standalone project includes a subset of the shared engine, interface,
+tests and assets from aubx/apps.pregrada.info (e0c0c4ae) and the Lepoglava
+profile (7d65ba30), adapted for an independent build and release.
+The tour/ directory contains inputs for that build, not a second application.
+Code licensed under the Apache License, Version 2.0. See LICENSE.
+Original Pregrada documentation, artwork and sound effects retain the terms
+described in LICENSING.md. See tour/public/tour/credits.txt for third parties.
+Map data © OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright
+Terrain heights derived from DGU RH_ELEV_106, https://geoportal.dgu.hr/

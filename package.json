@@ -1,0 +1,20 @@
+{
+  "name": "lepoglava-voznja",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build:wasm": "node tour/tools/voznja/wasm/build.mjs",
+    "build": "node lepoglava/build.mjs",
+    "start": "php -S 127.0.0.1:8094 -t lepoglava/dist lepoglava/dist/router.php",
+    "test": "node --test --test-concurrency=1 lepoglava/*.test.mjs",
+    "check": "node lepoglava/check.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "three": "0.188.0"
+  },
+  "type": "module"
+}

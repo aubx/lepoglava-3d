@@ -1,0 +1,32 @@
+/* Keep the tower and the Fićo clear of the meter. Shade the text areas,
+   leaving the church and car in daylight. */
+#loading > picture { opacity: .9 }
+#loading::after {
+  background: linear-gradient(180deg,#071d3640,transparent 28%,transparent 78%,#031826ab),
+    radial-gradient(ellipse at 50% 43%,#071c3270,transparent 49%);
+}
+@media (orientation:portrait) and (min-height:460px) {
+  #loading::after { background: linear-gradient(180deg,#071c3285,transparent 26%,transparent calc(82% - var(--below,0px) * .82),#031826c7 calc(100% - var(--below,0px))) }
+}
+@media (orientation:landscape) {
+  #loading > picture img { object-position: 50% 38% }
+}
+@media (orientation:portrait) and (min-height:460px) {
+  /* Safari extends the canvas beyond the toolbars. Frame the cover within
+     that extra space so the subtitle clears the spire on shorter screens. */
+  .under-bar #loading > picture {
+    top: min(30px,calc(var(--below) * .17));
+    bottom: calc(var(--below) * .5);
+  }
+  #loading:has(#opening-weather[hidden] ~ #opening-progress #progress:not([hidden])) > div > :is(h1,p) {
+    transform: translateY(calc(12px - 31dvh));
+  }
+}
+
+/* The shared stack keeps the meter below the cards. Leave room for
+   two lines of stage text on short phones and under the Safari toolbar. */
+@media (orientation: portrait) and (460px <= height < 820px) {
+  #opening-weather[data-selected] + #opening-progress:has(#progress:not([hidden])) {
+    padding: 10px 14px; row-gap: 6px;
+  }
+}

@@ -26,7 +26,7 @@ Krenuli smo od [izvorne vožnje Pregradom](https://apps.pregrada.info/tour/). Ve
 
 **Probne vožnje i dorade.** Fićom i Fergusonom isprobali smo skretanja i zaustavljanje pred zaprekama. Kad smo uočili da trava prekriva stazu do stuba, popravili smo prilaz i dodali [automatsku provjeru](docs/tehnika.md#kako-provjeriti-ono-što-se-vidi) koja će upozoriti ako se problem ponovi.
 
-**Veće karte na mobitelu.** Dok se vozite prema crkvi, zvonik se vidi izdaleka. Sitne detalje poput prečki na ogradi igra crta tek izbliza. Na iPhoneu igra oslobađa privremenu memoriju nakon izrade ulice, prije nego što učita parkirane automobile. Tako ostaje više prostora za nove ulice. [Kako smo prilagodili igru mobitelima i što smo provjerili u emulaciji iPhonea 14](docs/tehnika.md#veće-karte-na-mobitelu).
+**Zašto je važna memorija mobitela?** U Lepoglavi vozimo oko 288 metara. Puna karta [Pregrade](https://apps.pregrada.info/tour/) obuhvaća **153 km cesta i 3 244 obrisa građevina**. Da bi takva karta stala na mobitel, igra detaljno priprema područje oko polazišta, a udaljene kuće prikazuje jednostavnije. U ljetnoj sceni Pregrade izmjerena potrošnja memorije na testnom računalu s postavkama za mobitel pala je s **1 244 na 552 MB**. [Što smo mjerili i kako igra radi na mobitelu](docs/tehnika.md#veće-karte-na-mobitelu).
 
 **Fićo s lepoglavskom čipkom.** Uzorak na poklopcu, vratima i krovu nadahnut je lokalnom čipkom. Na pločici **LP 1399-AD** je godina [prvog pisanog spomena Lepoglave](https://www.lepoglava.hr/povijest-lepoglave/).
 

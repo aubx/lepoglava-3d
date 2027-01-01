@@ -10,11 +10,44 @@
 
 ## Veće karte na mobitelu
 
-Svaka nova ulica donosi još kuća, prozora, stabala i automobila. Mobitel može ostati bez memorije već dok se grad učitava. Kad vožnja počne, isti se problem može pojaviti pri skretanju, kad u kadar odjednom uđe cijela ulica.
+Iz [Pregrade](https://apps.pregrada.info/tour/) preuzeli smo optimizacije za veće karte. U Lepoglavi se od Doma kulture do prijelaza kod crkve vozimo oko 288 metara. U Pregradi se s trga može krenuti prema Kostelu, Sopotu ili Vinagori. Koliko toga mobitel mora pripremiti za takvu vožnju?
 
-Iz Pregrade smo preuzeli optimizacije za veće karte. U Lepoglavi smo dodatno prilagodili izradu terena i prikaz parkiranih vozila. Današnja dionica stane u [jedno područje](../engine/areas.js). Za veći grad treba ponoviti mjerenja nakon svakog proširenja.
+### Koliko je velika karta Pregrade
 
-### Što smo promijenili
+Na punoj karti 1. siječnja 2027. izbrojili smo **181 dionicu ukupne duljine 153,2 km**. Dionice nose 152 različita naziva, a na karti se mogu odabrati 63 polazišta. Jedna ulica može imati nekoliko dionica, a neki nazivi označavaju prilaze ili naselja.
+
+- **3 244 obrisa građevina** na cijeloj karti uključuju kuće, gospodarske zgrade i druge objekte. Svaki obris prikazuje tlocrt jednog objekta ili njegova dijela.
+- Samo u jednom skupu podataka za južni dio karte izbrojili smo **696 kuća, 455 gospodarskih zgrada, 234 šupe i 3 hale**. Ostali dijelovi grada nemaju jednaku podjelu po namjeni, pa za cijelu Pregradu nemamo pouzdan broj kuća.
+- Za **348 građevina** iz tog skupa posebno su opisani detalji pročelja. Tamo smo zabilježili 1 013 prozora, 248 vrata i 143 balkona. Uz južne ceste zabilježeno je i 221 mjesto za prometne znakove, ogledala i pokazivače brzine te 11 nadstrešnica na autobusnim stajalištima.
+
+Uz zadane postavke na iPhoneu igra izostavlja dio sporednih cesta. Tako ostaje **167 dionica, 135,3 km cesta i 2 802 obrisa građevina**. Pregrada je podijeljena na šest područja. Igra detaljno priprema područje u kojem počinje vožnja i njegov neposredni okoliš. Dalje od polazišta zadržava ceste, teren i jednostavnije oblike zgrada i drveća. Lepoglava zasad stane u [jedno područje](../engine/areas.js).
+
+### Koliko memorije troši Pregrada
+
+**Na testnom računalu potrošnja u ljetnoj vožnji smanjila se za oko 56 %.** Mjerenje smo proveli 30. prosinca 2026. u Chromiumu s postavkama za iPhone. Zbrojili smo memoriju grafičkih spremnika, tekstura, JavaScripta i polja podataka. Najviše smo uštedjeli na grafičkim spremnicima, koji su se smanjili s 533 na 231 MB, i teksturama, s 219 na 69 MB.
+
+| Prikaz Pregrade | Prije optimizacije | Poslije |
+| --- | ---: | ---: |
+| Ljeto | 1 244 MB | 552 MB |
+| Božić | 1 422 MB | 613 MB |
+| Štedljivi prikaz | 1 134 MB | 505 MB |
+
+**Na stvarnom iPhoneu 15 Pro** provjeravali smo koliko još memorije stranica može zauzeti prije nego što je sustav zatvori. U ljetnoj vožnji ta je rezerva porasla sa 144 na 752 MB. Brojka od 552 MB iz tablice odnosi se na testno računalo.
+
+**U simulatoru iPhonea 15 Pro** 1. siječnja 2027. pratili smo memoriju procesa za prikaz stranice i grafiku zajedno. U dva pokretanja sunčane scene zabilježeni su vrhovi od 948 i 851 MiB pri učitavanju te 1 099 i 878 MiB tijekom prvih 15 sekundi vođene vožnje. Ta provjera obuhvaća više vrsta memorije od prosinačke, pa rezultate ne možemo izravno usporediti.
+
+<details>
+<summary>Izvori i način brojanja</summary>
+
+Brojke za kartu dobivene su iz inačice Pregrade `289032d6`. Zbrojili smo razmake između uzastopnih točaka svake dionice iz `availableRoads` do vidljivih zapreka, bez udvostručavanja za povratak. Broj naziva ne uključuje neimenovane dionice. Stariji [vodič Pregrade](https://apps.pregrada.info/tour/pomoc/#obuhvat) navodi 145 km i 163 dionice.
+
+Karta spaja pet skupova obrisa (526 + 369 + 292 + 519 + 1 538). Za namjenu građevina i pojedinačne zapise o pročeljima koristili smo `jugHomeLayer.buildings`, a za prometnu opremu `jug-sign-positions.json` i `jug-sign-shelters.json`. To su podaci za izradu modela. Broj vidljivih detalja ovisi o uređaju i udaljenosti kamere.
+
+Prosinačke vrijednosti potječu iz bilježaka o optimizaciji Pregrade od 25. do 30. prosinca 2026. Za siječanj smo ponovno izračunali vrhove iz uzoraka procesa WebContent i GPU u simulatoru s iOS-om 27.3. Testirana inačica `b86bf420` imala je istu cestovnu mrežu kao `289032d6`.
+
+</details>
+
+### Što smo primijenili u Lepoglavi
 
 - **Manje privremenih kopija.** [Teren](../src/corridor.js) se priprema red po red. Na iPhoneu [igra](../src/world.js) predaje gotove dijelove ulice grafičkom procesoru i oslobađa privremenu memoriju prije obrade parkiranih vozila. Tako se dva zahtjevna posla manje preklapaju.
 - **Manje sitnih spremnika.** U [pokusu zabilježenom u izvornom kodu Pregrade](../engine/lean.js) 40 000 zasebnih spremnika po 500 bajtova zauzelo je u simulatoru iPhonea oko 689 MB, iako su sami podaci imali samo 20 MB. Zato pogon na iPhoneu više modela smješta u zajedničke spremnike. Brojke se odnose samo na taj pokus u simulatoru.
@@ -25,7 +58,7 @@ Iz Pregrade smo preuzeli optimizacije za veće karte. U Lepoglavi smo dodatno pr
 
 ### Što znamo za iPhone 14
 
-U [Chromeovoj emulaciji iPhonea 14](#što-se-može-zaključiti-iz-mjerenja) nakon jedne dorade najviši zabilježeni uzorak pri učitavanju pao je sa 64,7 na 56,3 MiB. U zasebnoj usporedbi nakon uklanjanja suvišnog koda vrh u vožnji porastao je za 0,59 MiB. Mjerili smo samo dio memorije preglednika. **Još nemamo potvrdu kako velika karta radi na stvarnom iPhoneu 14.**
+Potrošnju za **Lepoglavu** mjerili smo zasebno. U [Chromeovoj emulaciji iPhonea 14](#što-se-može-zaključiti-iz-mjerenja) nakon jedne dorade najviši zabilježeni uzorak pri učitavanju pao je sa 64,7 na 56,3 MiB. U zasebnoj usporedbi nakon uklanjanja suvišnog koda vrh u vožnji porastao je za 0,59 MiB. Mjerili smo samo dio memorije preglednika. **Još nemamo potvrdu kako velika karta radi na stvarnom iPhoneu 14.**
 
 Prije proširenja agent bilježi početno stanje. Nakon izmjene uspoređuje istu vožnju pod jednakim uvjetima i dodatno ispituje novu ulicu. Za stabilno izdanje moraju proći [sva četiri mjerenja na istom telefonu](#protokol-za-stvarni-telefon). Ako uređaj ili mjerenje ukupne memorije nisu dostupni, rezultat ostaje probni.
 

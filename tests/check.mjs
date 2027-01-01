@@ -5,10 +5,9 @@ import { chromium, devices } from 'playwright';
 
 const origin = new URL(process.argv[2] ?? 'http://127.0.0.1:8094/lepoglava/');
 const output = process.env.LEPOGLAVA_SHOTS;
-const captureOnly = process.argv.includes('--capture');
-const barriersOnly = process.argv.includes('--barriers');
-const edgesOnly = process.argv.includes('--edges');
-const galleryOnly = process.argv.includes('--gallery');
+const [mode = '--default', extra] = process.argv.slice(3);
+const modes = ['--default','--covers','--belostenca','--barriers','--edges','--gallery','--capture'];
+assert.ok(modes.includes(mode) && extra === undefined, 'Choose one check: ' + modes.join(', '));
 const browser = await chromium.launch({
   executablePath: process.env.LEPOGLAVA_CHROMIUM,
   args: ['--use-gl=angle', `--use-angle=${process.env.DRIVE_TEST_ANGLE || 'gl'}`, '--enable-webgl'],
@@ -47,7 +46,7 @@ async function screenshot(page, name) {
 
 // Pause the initial drive import so even a warm local cache shows the
 // progress indicator. Release it before exercising the real startup path.
-async function checkMeter(page,query) {
+async function checkMeter(page,query,shot) {
   let resume;
   const gate = new Promise(resolve => { resume = resolve; });
   await page.route(/\/drive\.js(?:\?|$)/,async route => {
@@ -56,6 +55,15 @@ async function checkMeter(page,query) {
   },{times:1});
   try {
     await page.goto(new URL(query, origin).href,{waitUntil:'domcontentloaded'});
+    if (!query) {
+      const picker = page.locator('#opening-weather');
+      await picker.waitFor({state:'visible'});
+      const cards = picker.locator('button img');
+      assert.equal(await cards.count(),4);
+      await cards.evaluateAll(images => Promise.all(images.map(img => img.decode())));
+      await screenshot(page,'weather-before');
+      await picker.locator('[data-weather=sun]').click();
+    }
     await page.locator('#loading-eta:not([hidden])').waitFor({state:'visible'});
     const cover = await page.locator('#loading picture img').evaluate(async image => {
       await image.decode();
@@ -77,6 +85,16 @@ async function checkMeter(page,query) {
     });
     assert.ok(meter.clear,'Loading text, bar and remaining time must fit');
     assert.match(meter.message,/^Još /);
+    if (!query) {
+      const gap = await page.evaluate(() => {
+        const rect = id => document.getElementById(id).getBoundingClientRect();
+        const picker = rect('opening-weather');
+        return picker.height ? rect('opening-progress').top - picker.bottom : -Infinity;
+      });
+      assert.ok(gap >= 0, 'Progress must not cover the weather choices');
+      console.log('Weather chooser gap:',gap,'px');
+    }
+    if (shot) await screenshot(page,shot);
   } finally { resume(); }
   await ready(page);
   assert.equal(await page.locator('#loading-eta').isVisible(),false);
@@ -146,9 +164,35 @@ async function checkBarriers(page) {
 try {
   const desktop = await browser.newPage({ viewport: { width: 1100, height: 660 } });
   const desktopErrors = watch(desktop);
-  if (barriersOnly) {
+  if (mode === '--covers') {
+    for (const [width,height] of [[1366,800],[820,1024],[390,844],[390,664]]) {
+      await desktop.setViewportSize({width,height});
+      await checkMeter(desktop,'?vrijeme=sunce&pogled=polaziste',`cover-${width}x${height}`);
+      console.log('Cover, progress meter and startup passed',width,height);
+    }
+    // A weather URL bypasses the chooser. Exercise the real transition too.
+    await checkMeter(desktop,'','weather-selected');
+  } else if (mode === '--belostenca') {
+    // The barrier moves in the exercise. Fix the camera relative to the junction.
+    const {belostenca:road} = await import('../src/route-data.js');
+    const pose = { x:road.x+54*road.dx, z:road.z+54*road.dz,
+      yaw:Math.atan2(-road.dx,-road.dz), vehicle:'fico' };
+    await desktop.setViewportSize({width:1280,height:800});
+    await desktop.addInitScript(p => sessionStorage.setItem('lepoglava.drive.resume',
+      JSON.stringify({...p,at:Date.now()})),pose);
+    await open(desktop,'?vrijeme=sunce');
+    const {lepoglavaX:x,lepoglavaZ:z,lepoglavaYaw:yaw} = await desktop.locator('body').evaluate(b=>({...b.dataset}));
+    assert.ok(Math.hypot(x-pose.x,z-pose.z)<.02 && Math.abs(yaw-pose.yaw)<.002,'Pose at 54 m');
+    await screenshot(desktop,'belostenca-54');
+    await desktop.locator('#points').click();
+    await desktop.locator('#map-search-input').waitFor({state:'visible'});
+    await desktop.evaluate(()=>Promise.all(document.getAnimations().filter(a =>
+      a.effect?.getTiming().iterations !== Infinity).map(a=>a.finished.catch(()=>{}))));
+    await screenshot(desktop,'belostenca-54-map');
+    console.log('Belostenca pose at 54 m verified',x,z,yaw);
+  } else if (mode === '--barriers') {
     await checkBarriers(desktop);
-  } else if (edgesOnly) {
+  } else if (mode === '--edges') {
     await desktop.setViewportSize({width:1024,height:640});
     // A broad green patch in the path or the wall cap is a regression.
     // These are normalized checkpoints in fixed daylight views of the scene.
@@ -195,14 +239,14 @@ try {
     }
     assert.deepEqual(failures,[]);
     console.log('Checked ten fixed daylight views of the stair banks, hedge, landings and paving.');
-  } else if (galleryOnly) {
+  } else if (mode === '--gallery') {
     await desktop.setViewportSize({ width: 900, height: 562 });
     for (const id of ['square', 'gallery', 'belostenca', 'crkva', 'crkva-ulaz', 'fico']) {
       await open(desktop, `?vrijeme=sunce&pogled=${id}`);
       await desktop.addStyleTag({ content: '#hud,.curtain { visibility:hidden!important }' });
       await screenshot(desktop, `view-${id}`);
     }
-  } else if (captureOnly) {
+  } else if (mode === '--capture') {
     await open(desktop, '?vrijeme=sunce&pogled=square');
     await screenshot(desktop, 'lepoglava-approach');
     await open(desktop, '?vrijeme=sunce&pogled=polaziste');
@@ -304,7 +348,7 @@ try {
   }
   assert.deepEqual(desktopErrors, []);
   await desktop.close();
-  if (!captureOnly && !galleryOnly && !edgesOnly && !barriersOnly) {
+  if (mode === '--default') {
     const mobile = await browser.newPage(devices['iPhone 14']);
     const mobileErrors = watch(mobile);
     const parked = new Set();
@@ -332,7 +376,7 @@ try {
     assert.deepEqual(mobileErrors, []);
     await mobile.close();
     console.log('Passed church-bound manual start, the guided stop before the church crossing, both Tour vehicles, and mobile emulated saving-mode touch driving.');
-  } else if (captureOnly) console.log('Captured the starting direction and nine October 2025 viewpoints in desktop standard graphics.');
+  } else if (mode === '--capture') console.log('Captured the starting direction and nine October 2025 viewpoints in desktop standard graphics.');
 } finally {
   await browser.close();
 }

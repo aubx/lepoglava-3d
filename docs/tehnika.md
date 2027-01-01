@@ -58,6 +58,17 @@ Promatrajte iste automobile prije i poslije 22. metra. Jedna slika ne pokazuje s
 
 **Prelet.** U [localFlight](../src/route-data.js) zadani su vrijeme, položaj, smjer, nagib, vidno polje, najmanja širina kadra i bočni nagib. [Kamera](../engine/flight.js) glatko povezuje položaje. Nakon 19 sekundi završava točno u pogledu za vožnju koji ovisi o omjeru zaslona. Test provjerava pet omjera. Uz smanjeno kretanje ili u lakšem prikazu prelet se preskače.
 
+### Naslovnica s Fićom
+
+Tri slike u `src/` prikazuju isti prilaz crkvi u dnevnom svjetlu. Za njih je Fićo posebno postavljen na bližu traku, s prednjom pločicom prema kameri. Za ponavljanje u **privremenoj kopiji** promijenite samo polja pogleda `naslovnica` u [route-data.js](../src/route-data.js) prema tablici. Za `park` unesite objekt s poljima `x`, `z`, `yaw` tim redom, a za `at` i `to` nizove. Visine su u metrima iznad lokalnog tla, kut vozila u radijanima.
+
+| Slika i veličina | Vozilo `park` | Kamera `at` | Cilj `to` | `fov` |
+| --- | --- | --- | --- | ---: |
+| `cover.webp` 1560 × 945 | -96.5, -254.17, -2.36 | [-94.23, 0.89, -249.24] | [-90, 13.85, -299] | 78 |
+| `cover-portrait.webp` 720 × 1400 i `cover-tablet.webp` 900 × 1024 | -94.68, -253.45, 2.88 | [-96.5, 1.15, -250.15] | [-66, 15, -297.1] | 87 |
+
+Postavite `width` na 30. Ponovite izgradnju, otvorite [lokalni kadar](http://127.0.0.1:8094/lepoglava/?vrijeme=sunce&pogled=naslovnica&sat=14:00&oblaci=10), sakrijte komande tipkom **H** i snimite u navedenim veličinama. Prenesite samo tri WebP slike. Zadržite postojeće dimenzije i ne povećavajte veličinu datoteka. Izvorni pogled `naslovnica` ostaje za sličice vremena.
+
 ### Provjera izbliza
 
 - U ručnoj vožnji krenite ravno od Doma kulture i skrenite ulijevo u igri. Kotači prelaze preko rubnjaka, ovjes reagira na promjenu visine, a vozilo zaustavlja niski kameni zid ispod živice. Na suprotnoj strani provjerite ogradu uz stubište. Na otvorenim dijelovima može se prijeći na oba nogostupa. Na otvorenoj površini provjerite možete li prijeći s ceste preko nogostupa na travu i vratiti se. Ponovite vožnju Fićom i Fergusonom. Granicu čine čvrste prepreke i vanjski rub terena. Vođenu vožnju provjerite zasebno do prijelaza kod crkve.
@@ -70,7 +81,9 @@ Promatrajte iste automobile prije i poslije 22. metra. Jedna slika ne pokazuje s
 
 ## Lokalno pokretanje i provjere
 
-Uz Node.js 24 i PHP 8.5 krenite iz korijena repozitorija.
+Uz Node.js 24 i PHP 8.5 krenite iz korijena repozitorija. Za provjeru u pregledniku potreban je WebGL 2. Nakon promjene izvora ponovite `npm run build`. Poslužitelj čita već izgrađenu mapu `dist/`.
+
+Na zajedničkom računalu Forge postavite `DRIVE_TEST_JOBS=1` i `DRIVE_TEST_ANGLE=gl`. Ispred svake naredbe za provjeru stavite `flock /tmp/pregrada-tour-tests/0.lock` kako bi se provjere iz različitih kopija projekta izvršavale jedna po jedna. Za naredbu sa spremanjem slika upišite ga odmah prije riječi `node`.
 
 ```sh
 npm ci
@@ -80,22 +93,35 @@ npm exec -- playwright install chromium
 npm start
 ```
 
-Na zajedničkom računalu Forge postavite `DRIVE_TEST_JOBS=1` i `DRIVE_TEST_ANGLE=gl`. Ispred svake naredbe za provjeru stavite `flock /tmp/pregrada-tour-tests/0.lock` kako bi se provjere iz različitih kopija projekta izvršavale jedna po jedna. Za naredbu sa spremanjem slika upišite ga odmah prije riječi `node`.
+Otvorite [lokalnu vožnju](http://127.0.0.1:8094/lepoglava/). U drugom terminalu iz korijena repozitorija odaberite provjeru.
 
-Otvorite [lokalnu vožnju](http://127.0.0.1:8094/lepoglava/). U drugom terminalu iz korijena repozitorija pokrenite provjere jednu po jednu.
+### Koju provjeru pokrenuti
+
+`npm test` pokreće provjere u Nodeu. [Geometrija i vožnja](../tests/route.test.mjs) obuhvaćaju zavoje, rubnike, prilaze, zaustavljanje, uvodni let i šest fotografskih pogleda. Zasebno se provjeravaju [ovjes i prijelaz na travu](../tests/suspension.test.mjs), [napredak učitavanja](../tests/loading-meter.test.mjs) i [filtriranje vremenskih podataka](../tests/weather.test.mjs). Pad testa potražite po nazivu u izlazu. Za ponavljanje samo ovjesa pokrenite `node --test tests/suspension.test.mjs`.
+
+Za [provjeru u Chromiumu](../tests/check.mjs) poslužitelj mora raditi. Primjer sprema slike izvan projekta. Za svaku novu probu odaberite novu mapu. Zamijenite `--covers` jednom opcijom iz tablice. Više opcija pokrenite u zasebnim naredbama.
 
 ```sh
-node tests/check.mjs http://127.0.0.1:8094/lepoglava/
-node tests/check.mjs http://127.0.0.1:8094/lepoglava/ --barriers
-node tests/check.mjs http://127.0.0.1:8094/lepoglava/ --edges
-LEPOGLAVA_SHOTS="../snimke-lepoglave" node tests/check.mjs http://127.0.0.1:8094/lepoglava/ --capture
+LEPOGLAVA_SHOTS=../snimke-prije node tests/check.mjs http://127.0.0.1:8094/lepoglava/ --covers
 ```
 
-[Provjera u Chromiumu](../tests/check.mjs) obuhvaća učitavanje, ručnu i vođenu vožnju, promjenu vozila i emulaciju dodira. Opcija `--barriers` provjerava zaustavljanje obaju vozila pred svakom zaprekom. Opcija `--edges` u deset kadrova traži manje od 5 % zelenih piksela na odabranim dijelovima opločenja i najmanje 70 % na označenim kosinama. Tako otkriva i suprotnu pogrešku, beton na mjestu travnjaka. Za novi grad odredite vlastite uzorke. Opcijom `--capture` spremite kadrove za pregled prohodnosti i spojeva izbliza.
+| Nakon promjene | Opcija | Što se provjerava i što još treba pogledati |
+| --- | --- | --- |
+| Komandi, vozila ili vođene rute | `--default` ili bez opcije | Ručno kretanje, vođeni dolazak pred prijelaz, oba vozila i preuzimanje dodirom u emulaciji. Na telefonu zasebno izmjerite potrošnju. |
+| Naslovnice ili trake učitavanja | `--covers` | Pri 1366 × 800, 820 × 1024, 390 × 844 i 390 × 664 učitava se samo odgovarajuća slika. Pri 390 × 664 dodatno otvara adresu bez parametara, odabire Ljeto i provjerava razmak između sličica i trake. Na snimkama pogledajte zaklanja li traka auto i je li odrezan zvonik. |
+| Kraja ulice | `--barriers` | Oba vozila prilaze svakoj prečki s 8 m. Preostala udaljenost središta vozila mora biti veća od 1 m i manja od 2,4 m. Zatim ručno provjerite vožnju unatrag. |
+| Odvojka Belostenca | `--belostenca` | Provjerava položaj i smjer Fiće na 54 m. Usporedite snimke ceste i karte iz [vježbe](ulice.md#kako-provjeriti-vožnju). |
+| Stuba, staza, živice ili terena | `--edges` | U deset dnevnih pogleda odabrani dijelovi opločenja moraju imati manje od 5 % zelenih piksela, a kosine najmanje 70 %. Za svaki novi prilaz dodajte vlastite uzorke. |
+| Izgleda ulice | `--capture` | Sprema kadrove igre, uključujući devet pogleda iz [tablice](biljeske.md#dvostruka-provjera-ulice). Usporedite ih s panoramama ručno. |
+| Sličica odredišta | `--gallery` | Sprema šest pogleda bez komandi. Provjerite prikazuje li svaki kadar pravo odredište. |
+
+Uspješna naredba završava izlaznim kodom 0. Snimke pregledajte i kada provjera prođe. Primjerice, automatski test rasporeda ne zna na koju stranu gleda Fićo.
 
 | Prije popravka | Nakon spajanja sa zajedničkim prikazom | Dodirne komande |
 | --- | --- | --- |
 | ![Traka preko sličica](slike/prije.webp) | ![Razmak ispod sličica](slike/sada.webp) | ![Štedljivi prikaz i komande na dnu zaslona](slike/dodir.webp) |
+
+Za ručnu provjeru otvorite [početnu adresu](http://127.0.0.1:8094/lepoglava/) bez parametara u novom privatnom prozoru pri 390 × 664. Parametar `vrijeme=sunce` preskače izbor. Odaberite **Ljeto** i pratite donji rub sličica do početka vožnje.
 
 U emulaciji pri 390 × 664 traka je prekrivala 22 piksela sličica. Sada je razmak 12 piksela. Provjerite i dvoredni opis, okretanje zaslona i ponovni pokušaj učitavanja. Zadani cilj je 60 sličica u sekundi. Igra poštuje spremljene postavke i ograničenje od 30 pri oporavku. Zvuk je uključen, ali preglednik može čekati prvi dodir ili pritisak tipke.
 
@@ -129,9 +155,11 @@ U Chromeu na Macu ponovili smo prethodno mjerenje s emulacijom iPhonea 14. Svaki
 
 ### Protokol za stvarni telefon
 
-1. Zapišite oznaku verzije, uređaj, sustav, preglednik i alat za mjerenje. Spojite telefon na računalo. U profileru sustava odaberite proces prikaza te stranice. Zatvorite ostale kartice i koristite isti način mjerenja u svim prolazima.
+Prvu izmjerenu inačicu sačuvajte s oznakom commita i uvjetima mjerenja. Kad postoji stabilna inačica, koristite je kao osnovu. Za svaku fazu zasebno uzmite veći vrh ukupne memorije i veći 95. percentil trajanja kadra iz dvaju prolaza. Nijedan od ta četiri rezultata ne smije porasti. Nedostaje li usporedivo mjerenje, dođe li do ponovnog učitavanja ili gubitka položaja, odgodite stabilno izdanje. Rezultate emulatora, simulatora i fizičkog telefona vodite odvojeno.
+
+1. Zapišite oznaku verzije, uređaj, sustav, preglednik i alat za mjerenje. Spojite telefon na računalo. Zatvorite ostale kartice. Zapišite točan naziv mjerne veličine u alatu, jedinicu i koje procese obuhvaća. Za ukupnu memoriju koristite najveće istodobno zauzeće koje sustav pripisuje pregledniku s otvorenom igrom, uključujući prikaz stranice i grafiku. Ne zbrajajte odvojene vrhove ni zajedničke međuspremnike dvaput. Ako alat vidi samo JavaScript ili proces prikaza, prijavite taj dio zasebno i označite ukupnu memoriju kao neizmjerenu.
 2. Uključite snimanje memorije i trajanja kadrova prije hladnog pokretanja. Prvu dionicu završite kad vozilo prihvati komande. Zatim odvezite prvih 60 m, cijeli obilazak i povratak. Nakratko prijeđite u drugu aplikaciju i vratite se. Zabilježite gubitak položaja ili ponovno učitavanje.
-3. Isprobajte staru i novu verziju dvaput, drugi put obrnutim redom. Usporedite najveću potrošnju i 95. percentil trajanja kadra za svaku fazu. To je trajanje koje premašuje samo najsporijih 5 % kadrova. Ne mijenjajte vrijeme, vozilo, prikaz ni ograničenje sličica. Ako alat mjeri samo JavaScript, ukupnu memoriju označite kao neizmjerenu.
+3. Isprobajte staru i novu verziju dvaput, drugi put obrnutim redom. Usporedite najveću potrošnju i 95. percentil trajanja kadra za svaku fazu. To je trajanje koje premašuje samo najsporijih 5 % kadrova. Ne mijenjajte vrijeme, vozilo, prikaz ni ograničenje sličica.
 
 | Verzija i uređaj | Uvjeti | Pokretanje · vrh i p95 | Vožnja · vrh i p95 | Povratak |
 | --- | --- | --- | --- | --- |

@@ -4,6 +4,8 @@
 
 Igra je dostupna na [apps.pregrada.info/lepoglava/](https://apps.pregrada.info/lepoglava/). Pristup kodu u privatnom repozitoriju odobrava vlasnik. Suradnik može graditi i ispitivati igru bez pristupa poslužitelju ili izvornom repozitoriju Pregrade.
 
+**Prije rada usporedite dvije oznake.** `git rev-parse HEAD` pokazuje lokalni commit. [Oznaka javne probe](https://apps.pregrada.info/lepoglava/deployment.json) pokazuje što igrači dobivaju. Slanje na GitHub samo po sebi ne objavljuje igru. Grana `main` može sadržavati izmjene koje čekaju provjeru na telefonu.
+
 ## Za osobu koja predaje izmjenu
 
 1. Napravite granu, primjerice `git switch -c ulica/belostenca`. Zapišite polazišni commit, uređaj i izmjerene vrijednosti. Prije zahvata spremite kadrove koje ćete ponoviti.
@@ -11,6 +13,8 @@ Igra je dostupna na [apps.pregrada.info/lepoglava/](https://apps.pregrada.info/l
 3. Pregledajte `git diff --staged` i `git diff --staged --check`. Predajte granu na pregled. Za stabilno izdanje potrebna je i [provjera na telefonu](biljeske.md#pravilo-za-stabilno-izdanje).
 
 ## Za održavatelja poslužitelja
+
+**Skripta za objavu odmah mijenja javnu probu.** Koristi trenutačni commit iz bilo koje grane. Zabilježite javnu oznaku i provjerite granu, commit, lokalne izmjene i razliku prema javnoj inačici. Ako mijenjate samo slike dok ostatak koda čeka provjeru, krenite od javnog commita i usporedite obje izgrađene mape. Razlikovati se smiju samo dogovorene slike. Istu izmjenu sačuvajte na `main`.
 
 Samo `dist/` sadrži gotovu igru. Poslužite je pod `/lepoglava/` preko PHP usmjerivača [router.php](../src/router.php). Na drugom poslužitelju prvo prilagodite putanje, adresu za dijeljenje i pravila usmjeravanja. Razvojni `npm start` služi lokalnom pregledu.
 

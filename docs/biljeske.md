@@ -40,9 +40,21 @@ Na [drugom kraju terase](https://www.google.com/maps/@?api=1&map_action=pano&pan
 
 **Crkva i samostan.** Na povratku od crkve provjerite red grmova, svjetiljke i parkirna mjesta uz kameni zid. Na snimkama se razlikuju vozila i godišnje doba. Raspored parkiranih automobila, širina prilaza uz samostan, njegova skrivena završnica, boje i visine raslinja ostaju procjene.
 
+## Provjera iz tri udaljenosti
+
+U [izvornoj Pregradi](https://apps.pregrada.info/tour/?pogled=square&vrijeme=sunce) pogledajte kako se pri kretanju vide sjene, tekstura kolnika i raslinje. Za položaj, oblik i boju zgrada koristite snimke mjesta koje gradite.
+
+| Odakle gledati | Što usporediti sa snimkom ulice | Zbog čega vratiti na doradu |
+| --- | --- | --- |
+| Iz prilaza, prije zavoja | Nagib, obris krova, položaj zvonika i kuće iza prvog reda | Zgrada zaklanja orijentir koji bi trebao biti vidljiv ili se cijela pojavi tek u zavoju |
+| Iz auta pred zgradom | Širinu pročelja prema susjednim vratima, broj i raspored prozora, položaj prijelaza i rubnjaka | Pogrešan broj otvora, preširok zid, trag guma prelazi s kolnika na rubnik bez skretanja |
+| Od nogostupa do vrata | Oba ruba staze, spoj cijele donje stube s opločenjem, podest, rukohvat i prolaz uz grmlje | Trava presijeca stazu, podest lebdi, prolaz završava u ogradi ili ga zatvara paketomat |
+
+Za oba smjera snimite igru pri 1024 × 640 po suncu i snijegu. Najprije poravnajte tri orijentira izvan detalja koji provjeravate. Ako se ne mogu poravnati, označite kadar kao neusporediv. Za svaki nalaz navedite pogled, vidljivu razliku, izvor i ishod **potvrđeno**, **za doradu** ili **ne vidi se**. Nakon popravka ponovite isti kadar i prođite dionicu u pokretu. Sjena koja se pojavi tek pri kretanju traži doradu.
+
 ## Pravilo za stabilno izdanje
 
-Usuglasite oba snimljena prilaza i kadrove s dnevnom vožnjom iz središta Pregrade pri usporedivim postavkama. Provjerite pune i lakše grafičke postavke, Fiću i Ferguson/IMT 539, promjenu kamere, rub ceste, kretanje dodirnim upravljanjem i oporavak. Izmjerite odvojene vrhove memorije pri prvom pokretanju i u ponovljenoj vožnji na fizičkom slabijem mobitelu. Računalo, WebKit na računalu i emulacija u Chromiumu imaju zasebne rezultate. Za odluku o stabilnom izdanju trebaju i vizualna usporedba i rezultati stvarnog mobitela.
+Razriješite sve nalaze za doradu. Nevidljive dijelove označite kao procjene. Provjerite oba grafička prikaza, Fiću i Fergusona, preuzimanje upravljanja, promjenu kamere, dodirne komande i oporavak nakon prekida. Primijenite [granice za fizički telefon](tehnika.md#protokol-za-stvarni-telefon). Bez tih mjerenja vožnja ostaje probna.
 
 ## Kako snimiti Fiću i usporediti pet mjesta
 

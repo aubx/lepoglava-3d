@@ -1,10 +1,26 @@
-# Lepoglava development
+# Rad na vožnji Lepoglavom
 
-- Build this location from the local engine/ copy of the Tour runtime. Use src/ for the local scene and public template. See docs/tehnika.md for the standalone build. Reuse its user interface, controls, vehicles, models for vegetation and street fixtures, rendering, startup and mobile optimizations. Keep location-specific geometry, surveys, route data and preview settings in this directory. For a shared plant or object, import the existing implementation and set local placement, dimensions and species. Leave the published Tour and Tour2 routes alone during Lepoglava development.
-- Use Pregrada centre as the fidelity target. For every visual progress update show the running scene alongside a dated street-level reference of the same view. Match camera position, direction, height, field of view and frame shape as closely as the evidence supports. Use a provider's original panorama link when its imagery cannot be redistributed. Label any alignment or date that remains uncertain. Keep research photos outside Git and the runtime.
-- Check each stretch in both Apple Maps Look Around and Google Street View. Follow the saved viewpoints in docs/biljeske.md in both directions. Record unavailable angles, capture dates separately from inspection dates, and unresolved differences. Compare the same camera in sun and snow. Show the real street alongside the running game using the provider’s official embed or a direct panorama link. Before-and-after game captures alone do not establish fidelity.
-- Use Astra Persistent for detailed modeling and fidelity review when available. Model recognizable dimensions, full street context, materials, grade, lighting, and nearby features before marking an area complete. Use Sol for routine coding and copying when appropriate.
-- Mobile stability and memory are release requirements. Check startup and driving separately against the previous stable build using comparable settings on the target physical phone. Preserve the lighter profile and context-loss recovery. Record simulator and emulated-browser results separately. Run one check at a time on Forge, with DRIVE_TEST_JOBS=1, DRIVE_TEST_ANGLE=gl and the shared lock. Example: `flock /tmp/pregrada-tour-tests/0.lock node tests/check.mjs http://127.0.0.1:8094/lepoglava/ --edges`.
+## Prije izmjene
 
-- Review every entrance from the pedestrian's approach. Trace both sides of the actual paved route to the lowest riser and every turn. Use a matched overhead view, each doorway up close and a curb-height reverse view. Inspect exposed end caps and inside corners. Check the visible topmost triangles against the turf as well as the wheel index. Run the geometry checks and `node tests/check.mjs <preview-url> --edges`. Keep the original failed views as regression cases.
-- Check parked and guided vehicles against crossings, clear routes past posts and railings, both guide endpoints in manual drive, camera occlusion in reverse, map continuity and shadow transitions in motion. Keep estimates separate from features confirmed by a dated view.
+- Zabilježi granu, commit i lokalne izmjene. Sačuvaj tuđi rad. Ovaj je repozitorij samostalan. Ostavi Tour, Tour2 i njihov poslužiteljski sadržaj netaknutima.
+- Pročitaj [upute za pokretanje](docs/tehnika.md#lokalno-pokretanje-i-provjere). U korijenu koristi Node 24 i PHP 8.5. Za prvu probu pokreni `npm ci`, `npm run build` i `npm start`. Provjeri [lokalnu igru](http://127.0.0.1:8094/lepoglava/). Nakon izmjene izvora ponovi izgradnju. Mapa `dist/` nastaje automatski.
+- Za vidljivu izmjenu prije rada snimi postojeću igru. Prije provjera i objave pokaži na jednoj slici označene kadrove prije i poslije uz isti uređaj, kut, vrijeme i grafiku. Za pripremu prijedloga izgradi samo ono što je potrebno za snimanje. Za ostale izmjene usporedi ponašanje uz jednake ulaze.
+
+## Što uređivati
+
+- U `src/` su lokalna geometrija, trasa, materijali i stranica. U `engine/` su vozila, način vožnje, sučelje, kamere i optimizacije. Prije izrade objekta potraži postojeći model. Za raslinje i uličnu opremu prilagodi vrstu, mjerilo i položaj.
+- Za [novu ulicu](docs/ulice.md) iz naziva polazišta i cilja pronađi trasu na karti. Za plan i provjeru prepoznatljivih građevina koristi aktualni GPT Astra u načinu Persistent kad je dostupan. Za ponavljajuće poslove možeš koristiti Sol prema [planu rada](docs/plan.md). Zapiši izvore, odluke i nepoznanice izvan razgovora.
+
+## Kada prihvatiti prizor
+
+- Za svaku izmjenu ulice u igri provjeri [Google Street View i Apple Look Around](docs/biljeske.md#dvostruka-provjera-ulice) iz oba smjera. Pri svakom prikazu napretka uz igru pokaži isti pogled na ulicu ili službenu poveznicu. Uskladi položaj i visinu kamere, smjer, vidni kut i omjer slike. Zapiši datum snimanja odvojeno od datuma pregleda, nedostupne kutove i procjene. Izvorne fotografije i panorame drži izvan Gita i igre.
+- Primijeni [provjeru iz tri udaljenosti](docs/biljeske.md#provjera-iz-tri-udaljenosti). Ponovi isti kadar po suncu i snijegu. Za svaki nedostatak sačuvaj kadar i dodaj provjeru kojom ga možeš ponovno otkriti.
+- Ulaz pregledaj od nogostupa do vrata, odozgo i iz visine rubnjaka u povratku. Provjeri oba ruba prilaza, cijelu širinu prve stube, unutarnje kutove i završetke zidova. Usporedi najvišu vidljivu plohu s podlogom kotača. Pokreni `--edges` i pregledaj snimke.
+- Pri izmjeni ceste provjeri parkirana vozila uz prijelaze, oba kraja obilaska u ručnoj vožnji, kartu, sjene u kretanju i kameru pri vožnji unatrag. Isprobaj zapreke s oba vozila.
+- Za promjenu naslovnice provjeri položaj auta i zvonika uz traku učitavanja na računalu, tabletu i telefonu. Za sličice vremena zadrži isti položaj kamere i auta u svim godišnjim dobima.
+
+## Provjere i predaja
+
+- Odaberi [provjere prema zahvatu](docs/tehnika.md#koju-provjeru-pokrenuti). Na Forgeu pokreći samo jednu provjeru ili snimanje odjednom uz `DRIVE_TEST_JOBS=1`, `DRIVE_TEST_ANGLE=gl` i zajedničko zaključavanje. Primjer je `flock /tmp/pregrada-tour-tests/0.lock npm test`.
+- **Memorija i trajanje kadra obvezne su granice.** Usporedi pokretanje i vožnju zasebno na istom fizičkom telefonu prema [protokolu](docs/tehnika.md#protokol-za-stvarni-telefon). Sačuvaj štedljivi prikaz i oporavak nakon gubitka grafičkog konteksta. Ako mjerenja nedostaju ili prelaze granice, izdanje ostaje probno. Emulaciju i simulator prijavi odvojeno.
+- Pregledaj razlike i pokreni `git diff --check`. Navedi provjereni commit, naredbe, rezultate i otvorena pitanja. [Javna probna verzija](docs/objava.md) može biti na drugom commitu od grane `main`. Provjeri oznaku prije i nakon objave. Promjena uputa sama po sebi ne traži objavu igre.

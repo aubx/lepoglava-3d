@@ -17,7 +17,7 @@ U radu 1. siječnja 2027. koristili smo `gpt-6.3-astra` i `gpt-6.2-sol`. U alatu
 
 **Prvo tražite procjenu.**
 
-> Usporedi [dionicu A] i [dionicu B]. Za svaku navedi koliko ima posebnih zgrada, raskrižja i ulaza, što preuzimamo iz igre, što ne vidiš na snimkama i koliko će koštati jedna proba s dva pregleda. Razdvoji ljudske sate, AI, vanjske usluge i hosting. Ne troši iznad [iznos] bez odobrenja. Prije izrade pokaži preporuku.
+> Na ruti od [polazište] do [cilj] pronađi dvije moguće dionice za prvu probu. Za svaku navedi koliko ima posebnih zgrada, raskrižja i ulaza, što preuzimamo iz igre, što ne vidiš na snimkama i koliko će koštati jedna proba s dva pregleda. Razdvoji ljudske sate, AI, vanjske usluge i hosting. Ne troši iznad [iznos] bez odobrenja. Prije izrade pokaži preporuku.
 
 ## Primjer proračuna za jednu probu
 
@@ -31,10 +31,15 @@ Za Lepoglavu nemamo potvrđen ukupni račun. Sljedeći primjer pokazuje kako vod
 
 Ne zbrajajte cijelu pretplatu i njezin udio. Ako suradnika plaćate po satu, njegov račun ulazi i u plan izdataka. Ako sami provjeravate igru, zabilježite vrijeme zasebno.
 
-Ako se plaća prema tokenima, za svaki model posebno pomnožite broj ulaznih i izlaznih tokena s njihovim cijenama za milijun i podijelite s milijun. Predmemorirani ulaz obračunajte po njegovoj tarifi samo jednom. Dodajte naplaćene alate. Mjesečni hosting vodite zasebno. Nakon prve probe zabilježite stvarni trošak po zgradi i po krugu popravaka, pa tek tada planirajte ostatak ulice.
+<details>
+<summary>Ako se AI plaća prema potrošnji</summary>
+
+Za obračun prema tokenima za svaki model posebno pomnožite broj ulaznih i izlaznih tokena s njihovim cijenama za milijun i podijelite s milijun. Predmemorirani ulaz obračunajte po njegovoj tarifi samo jednom. Dodajte naplaćene alate. Mjesečni hosting vodite zasebno. Nakon prve probe zabilježite stvarni trošak po zgradi i po krugu popravaka, pa tek tada planirajte ostatak ulice.
+
+</details>
 
 ## Što predati sljedećoj osobi
 
-> Predaj oznaku verzije, poveznicu na probu, početnu i završnu točku, izvore s datumima, snimke prije i poslije iz istog kuta, rezultate na istom telefonu i stvarni trošak. Navedi gdje se procjene razlikuju od izvora. Za svaki otvoreni problem napiši kako ga mogu ponoviti i po čemu ću znati da je riješen.
+> Predaj poveznicu na privatni projekt, provjeri pristup novog suradnika i priloži oznaku verzije, poveznicu na probu, početnu i završnu točku, izvore s datumima, snimke prije i poslije iz istog kuta, rezultate na istom telefonu i stvarni trošak. Navedi gdje se procjene razlikuju od izvora. Za svaki otvoreni problem napiši kako ga mogu ponoviti i po čemu ću znati da je riješen.
 
 Primjer dobre prijave glasi „U pogledu `rub-trijem-1` pogledaj donju stubu. Trava se vidi između betona i stube. Snimi isti kut poslije popravka i provjeri najvišu plohu duž cijelog ruba.”

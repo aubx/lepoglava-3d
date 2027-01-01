@@ -35,6 +35,7 @@ Fićo je dobio uzorak nadahnut lepoglavskom čipkom. Zamišljena pločica **LP 1
 | Dodati ulicu ili produljiti postojeću | [Primjer Ulice Ivana Belostenca](docs/ulice.md) |
 | Usporediti igru sa stvarnim mjestom | [Devet pogleda, izvori i otvorena pitanja](docs/biljeske.md) |
 | Pokrenuti projekt, razumjeti kod i mjeriti memoriju | [Tehnička izvedba i provjere](docs/tehnika.md) |
+| Provjeriti promjenu i razumjeti što testovi propuštaju | [Koju provjeru pokrenuti](docs/tehnika.md#koju-provjeru-pokrenuti) |
 | Objaviti izmjenu ili podijeliti izvorni kod | [Objava, dozvole i sigurnost](docs/objava.md) |
 
 **Ovo je probna vožnja.** Dio zgrada i prilaza modeliran je prema procjeni. Za stabilno izdanje treba potvrditi potrošnju memorije i glatkoću vožnje na stvarnom slabijem telefonu.

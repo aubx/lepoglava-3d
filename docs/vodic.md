@@ -16,23 +16,23 @@ Vlasnik vam treba omogućiti pristup privatnom projektu `aubx/lepoglava`. U alat
 
 Na računalu sa zadanim postavkama očekujte prelet od crkve do Fiće. Uz štedljivi prikaz ili smanjeno kretanje možete odmah vidjeti auto. Odaberite **Razgledavanje**, zatim **Preuzmi vožnju**. Prije daljnjeg rada provjerite da auto reagira na komande. Za prijedlog nove rute dovoljno je imenovati početak i cilj. AI pronalazi položaje i predlaže trasu.
 
-## 1. Dogovorite što ostaje iz Pregrade
+## 1. Odaberite dionicu prije izrade
 
-> Pripremi zasebnu probnu vožnju za [mjesto] iz kopije ovog projekta nastalog prema igri Pregrada Vožnja. Pokaži mi prvi kratak odsječak na kojem mogu pokrenuti Fiću i Fergusona, promijeniti kameru i voziti dodirom. Preuzmi cijeli sustav vožnje, sučelje, zvuk, modele raslinja i opreme, učitavanje, štedljivi prikaz i oporavak nakon prekida. Pokaži koje optimizacije za mobitel doista rade. Za novo mjesto izradi zasebnu kartu, teren i zgrade. Usporedi s polazišnom verzijom na [model telefona] i zapiši što si stvarno provjerio.
+Dovoljna su imena mjesta. Ako postoje dva mosta, poveznicom razjasnite na koji mislite. U Lepoglavi su poslužili [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.2077217&mlon=16.0431252#map=19/46.2077217/16.0431252) i [visinski podaci DGU-a](https://geoportal.dgu.hr/cms/podaci-i-servisi/).
 
-Za planiranje, izradu prepoznatljivih zgrada i završni pregled koristite aktualni model GPT Astra uz postavku **Persistent** ako je dostupna. Neka kroz sve korake vodi isti popis izvora, procjena i otvorenih pitanja. Povoljnijim modelima poput Sola dajte odvojene provjere, primjerice položaj prijelaza i prohodnost ulaza. Neka prvo samostalno pregledaju izvore pa vrate poveznicu, opažanje i ono što nisu mogli potvrditi. Glavni agent zatim provjerava neslaganja u igri.
+> Želim vožnju kroz [mjesto] od [polazište] do [cilj] pokraj [orijentir]. Pronađi povezane ulice i prikaži trasu na izvornoj karti. Izračunaj duljinu, provjeri nagibe i označi križanja, prijelaze i krajeve modela. Predloži dvije kratke dionice za prvu probu. Za svaku pokaži dostupne snimke i procijeni vrijeme i trošak. Preporuči jednu i objasni što će igrač prepoznati. Prije izrade pričekaj moj odabir.
+
+Prednost ima mjesto za koje postoje pogledi iz oba smjera. Na kratkoj dionici isprobajte barem jedno skretanje i jedan prilaz. Za planiranje i pregled koristite aktualni GPT Astra u načinu **Persistent** kad je dostupan. [Kako podijeliti posao i izračunati trošak](plan.md)
+
+## 2. Napravite zasebnu probnu vožnju
+
+> Za [mjesto] pripremi zasebnu privatnu kopiju projekta. Izvornu Lepoglavu ostavi netaknutu. Zadrži vozila, način vožnje, kamere, izbornike, zvuk, raslinje, opremu, učitavanje, štedljivi prikaz i oporavak nakon prekida. Zamijeni kartu, teren i zgrade samo na dogovorenoj dionici. Popiši nazive, slike i podatke koji još pripadaju Lepoglavi. Pokaži gdje vođeni obilazak staje i gdje mogu voziti dalje. Predaj mi poveznicu za probu i provjeri pokretanje iz svježe kopije.
+
+Odvezite dionicu u oba smjera. U vođenoj vožnji kotači moraju ostati u traci kroz zavoj. Preuzmite upravljanje i nastavite iza kraja obilaska. Karta mora pratiti vozilo. Tek na stvarnom kraju modela vidljiva zapreka zaustavlja oba vozila.
 
 | Fićo kod crkve | Ferguson pred Domom kulture |
 | --- | --- |
 | ![Fićo kod crkve](slike/crkva.webp) | ![Ferguson pred Domom kulture](slike/traktor.webp) |
-
-## 2. Uzmite trasu s karte
-
-Započnite nazivima ili opisom. Ako u mjestu postoje dva mosta, poveznicom razjasnite na koji mislite. Za Lepoglavu su poslužili [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.2077217&mlon=16.0431252#map=19/46.2077217/16.0431252) i [visinski podaci DGU-a](https://geoportal.dgu.hr/cms/podaci-i-servisi/).
-
-> Od [polazište] do [cilj] pronađi povezane ulice na karti i iz njihovih podataka izračunaj trasu i duljinu. Pokaži mi je preko izvorne karte, označi križanja, prijelaze i krajeve modela te navedi izvor visina. Odredi gdje vođena vožnja sigurno staje i gdje se ručno može nastaviti. Najprije osposobi za vožnju samo kratku dionicu i provjeri potrošnju na istom telefonu prije širenja.
-
-Prihvatite dionicu kad je možete odvesti u oba smjera, kad kotači ostaju na kolniku kroz zavoj i kad karta prati vozilo i nakon kraja vođene vožnje. Na stvarnim krajevima modela stavite vidljive zapreke i provjerite da zaustavljaju oba vozila.
 
 ## 3. Usporedite isto mjesto iz istog kuta
 
@@ -40,7 +40,7 @@ Za svako važno pročelje, raskrižje ili ulaz otvorite Google Street View i App
 
 > Za [tri mjesta] pripremi usporedne kadrove iz igre, Google Street Viewa i Apple Look Arounda. Uskladi kut, širinu kadra i orijentire koliko izvori dopuštaju. Otvori suprotni pogled. U igri ponovi oba kadra po suncu i snijegu. Uz svako odstupanje navedi izvor i označi vidi li se detalj dovoljno dobro za ispravak. Zatraži moju fotografiju samo za novije promjene kojih još nema na panoramama. Predloži laganu izvedbu detalja vidljivih na mobitelu.
 
-Kod Doma kulture nacrt i novija panorama pokazali su drukčiji raspored krakova stubišta. Broj stuba prema panorami ostao je procjena. Dva kuta otkrila su i preširok zid s platnom te kosi spoj prema uvučenoj dvorani. Takve razlike prvo provjerite po obrisima. U [tablici usporednih pogleda](biljeske.md#dvostruka-provjera-ulice) otvorite sva tri prikaza. Dijelite službene poveznice na panorame. Izvorne snimke držite izvan igre i repozitorija. Prije objave provjerite dopuštenja za svaki model, zvuk i sliku te navedite autore.
+**Isprobajte na Domu kulture.** Otvorite [igru](https://apps.pregrada.info/lepoglava/?vrijeme=sunce&pogled=sv-prilaz) i [Street View iz listopada 2025.](https://www.google.com/maps/@?api=1&map_action=pano&pano=5DI_xvRw3tLXIaKG1zx8xA&heading=119&pitch=-2&fov=90) u susjednim prozorima. Pronađite paketomat, podest i kraj zida sa zelenim platnom. Nacrt prikazuje dva jednaka kraka stubišta. Na panorami donji izgleda dulji. U igri smo zato napravili 12 i 6 uspona. Stvarni broj ostaje nepotvrđen. Provjerite i [drugi smjer te Appleov pogled](biljeske.md#dvostruka-provjera-ulice).
 
 | Uskladite pročelje, paketomat i stubište | Potražite oba trijema iza živice |
 | --- | --- |
@@ -64,12 +64,14 @@ Radionica je imala velika vrata, ali do njih se moglo doći samo preko trave. No
 
 Usporedite prethodnu i novu inačicu na istom uređaju, s istom grafikom, vremenom i rutom. Ponovite vožnje obrnutim redoslijedom. Rezultate emulacije vodite zasebno. U Lepoglavi su pojedine izmjene povećale vršnu potrošnju JavaScripta čak i kad je razmak između kadrova bio sličan. Provjera ukupne memorije i trajanja kadrova na fizičkom telefonu ostala je otvorena.
 
-> Odvezi cijelu vođenu rutu i potvrdi da se auto zaustavlja prije [prijelaz ili cilj]. Ponovi je uz ručno preuzimanje, vožnju unatrag i nastavak iza kraja obilaska. Na [telefon] isprobaj dodirne kontrole s oba vozila, prvi ulazak, povratak iz druge aplikacije i ponovni pokušaj učitavanja nakon pogreške. Zabilježi odvojeno vršnu memoriju i trajanje kadrova pri pokretanju i vožnji. Provjeri pojavljuju li se ponovno učitavanje stranice, nestale teksture ili trzaji. Ako mjerenje nedostaje ili je neka granica prijeđena, zadrži oznaku „probni prikaz” i navedi što još treba provjeriti.
+> Odvezi cijelu vođenu rutu i potvrdi da se auto zaustavlja prije [prijelaz ili cilj]. Ponovi je uz ručno preuzimanje, vožnju unatrag i nastavak iza kraja obilaska. Ako imaš pristup uređaju [telefon], isprobaj dodirne kontrole s oba vozila, prvi ulazak, povratak iz druge aplikacije i ponovni pokušaj učitavanja nakon pogreške. Ako nemaš pristup, pošalji mi poveznice na staru i novu inačicu i isti redoslijed koraka za obje. Zabilježi odvojeno vršnu memoriju i trajanje kadrova pri pokretanju i vožnji. Provjeri pojavljuju li se ponovno učitavanje stranice, nestale teksture ili trzaji. Ako mjerenje nedostaje ili je neka granica prijeđena, zadrži oznaku „probni prikaz” i navedi što još treba provjeriti.
 
 | Ljeto | Jesen | Zima |
 | --- | --- | --- |
 | ![Zeleno stablo](slike/ljeto.webp) | ![Isti kadar, žuto lišće](slike/jesen.webp) | ![Isti kadar, snijeg](slike/zima.webp) |
 
 Kad provjeravate godišnje doba, ostavite kameru na istome mjestu. U prvoj su verziji različiti gumbi pokazivali istu sliku. U sljedećoj se promijenila i lokacija, pa se opet nije moglo izravno usporediti vremenske uvjete.
+
+Pogledom možete prepoznati trzaj ili ponovno učitavanje. Za mjerenje ukupne memorije zatražite pomoć osobe koja ima pristup telefonu i [alatu za mjerenje](tehnika.md#protokol-za-stvarni-telefon).
 
 Na kraju pošaljite probnu poveznicu nekome tko poznaje mjesto. Zamolite tu osobu da bez vaših uputa pronađe most, okrene se i vrati na trg. Zapišite gdje je zastala i zašto. To je dobar početak sljedećeg popravka.

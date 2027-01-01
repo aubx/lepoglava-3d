@@ -1,0 +1,40 @@
+# Tko radi što i koliko to košta
+
+[Početak](../README.md) · [Upute za AI](vodic.md) · [Dodavanje ulice](ulice.md)
+
+Za prvu probu odaberite jednu prepoznatljivu zgradu, zavoj i prilaz. Usporedite dvije moguće lokacije po dostupnosti novijih snimaka, složenosti raskrižja i onome što igrač vidi iz auta. U Lepoglavi je na samo 24 m uz Dom kulture trebalo uskladiti visinu galerije, dva stubišta, ogradu i paketomat. Kilometraža sama malo govori o cijeni.
+
+## Podjela posla koja nam je pomogla
+
+| Posao | Tko ga preuzima | Što mora vratiti |
+| --- | --- | --- |
+| Trasa, nejasni izvori, izgled crkve i odluke o kvaliteti | GPT Astra, u načinu Persistent kad je dostupan | Plan, usporedive kadrove, poznate mjere i odvojene procjene |
+| Ponavljajući zahvati i pisanje uputa | GPT Sol uz uzak zadatak | Popis promijenjenih datoteka, naredbu za provjeru i rezultat |
+| Neovisan pregled | Dva odvojena zadatka za Sol | Prvi prati put pješaka. Drugi vozi, provjerava kartu i traži pogreške na mobitelu. |
+| Završna odluka | Astra i osoba koja poznaje ulicu | Provjereni popravci, preostale razlike, mjerenja i odluka o objavi |
+
+U radu 1. siječnja 2027. koristili smo `gpt-6.3-astra` i `gpt-6.2-sol`. U alatu provjerite aktualne inačice, cijene i dostupnost. U trajnoj sesiji zadržite odluke o mjerilu, kameri i potrošnji. U repozitorij spremite i sažetak kako bi posao mogao preuzeti netko tko nema pristup razgovoru.
+
+**Prvo tražite procjenu.**
+
+> Usporedi [dionicu A] i [dionicu B]. Za svaku navedi koliko ima posebnih zgrada, raskrižja i ulaza, što preuzimamo iz igre, što ne vidiš na snimkama i koliko će koštati jedna proba s dva pregleda. Razdvoji ljudske sate, AI, vanjske usluge i hosting. Ne troši iznad [iznos] bez odobrenja. Prije izrade pokaži preporuku.
+
+## Primjer proračuna za jednu probu
+
+Za Lepoglavu nemamo potvrđen ukupni račun. Sljedeći primjer pokazuje kako voditi evidenciju kad pretplata već pokriva sve zadatke. Brojke su izmišljene. Prepišite svoje iznose iz računa i izvješća o potrošnji, uključujući pomoćne agente.
+
+| Što pratite | Primjer izračuna | Kako tumačiti rezultat |
+| --- | --- | --- |
+| Dodatno plaćanje | Nema nadoplate ni plaćenih izvora | 0 € dodatnog troška |
+| Udio pretplate | 30 € mjesečno × 10 % mjesečne potrošnje | 3 € već plaćene pretplate |
+| Vrijeme za provjeru i dorade | 2 sata × 20 € po satu | 40 € vrijednosti rada |
+
+Ne zbrajajte cijelu pretplatu i njezin udio. Ako suradnika plaćate po satu, njegov račun ulazi i u plan izdataka. Ako sami provjeravate igru, zabilježite vrijeme zasebno.
+
+Ako se plaća prema tokenima, za svaki model posebno pomnožite broj ulaznih i izlaznih tokena s njihovim cijenama za milijun i podijelite s milijun. Predmemorirani ulaz obračunajte po njegovoj tarifi samo jednom. Dodajte naplaćene alate. Mjesečni hosting vodite zasebno. Nakon prve probe zabilježite stvarni trošak po zgradi i po krugu popravaka, pa tek tada planirajte ostatak ulice.
+
+## Što predati sljedećoj osobi
+
+> Predaj oznaku verzije, poveznicu na probu, početnu i završnu točku, izvore s datumima, snimke prije i poslije iz istog kuta, rezultate na istom telefonu i stvarni trošak. Navedi gdje se procjene razlikuju od izvora. Za svaki otvoreni problem napiši kako ga mogu ponoviti i po čemu ću znati da je riješen.
+
+Primjer dobre prijave glasi „U pogledu `rub-trijem-1` pogledaj donju stubu. Trava se vidi između betona i stube. Snimi isti kut poslije popravka i provjeri najvišu plohu duž cijelog ruba.”

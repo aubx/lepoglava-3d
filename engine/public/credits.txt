@@ -1,0 +1,146 @@
+Lepoglava Vožnja — third-party runtime credits
+
+CC0 1.0 assets
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Poly Haven — HDR sky and surface textures
+https://polyhaven.com/license
+
+sky_mobile.hdr — Kloofendal 38d Partly Cloudy (Pure Sky), mobile HDR adaptation
+Greg Zaal and Jarod Guest
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+sky-light.bin — prefiltered RGB9_E5 environment derived from sky.hdr
+asphalt_02_diff_mobile.jpg — Asphalt 02, Rob Tuytel
+https://polyhaven.com/a/asphalt_02
+asphalt_04_diff_mobile.jpg — Asphalt 04, Sergej Majboroda and Jenelle van Heerden
+https://polyhaven.com/a/asphalt_04
+bark_brown_02_diff_mobile.jpg — Bark Brown 02, Rob Tuytel
+https://polyhaven.com/a/bark_brown_02
+clay_roof_tiles_02_diff_mobile.jpg — Clay Roof Tiles 02, Amal Kumar
+https://polyhaven.com/a/clay_roof_tiles_02
+concrete_pavement_diff_mobile.jpg — Concrete Pavement, Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement
+grass_ground_diff_mobile.jpg — Grass Ground, Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+white_plaster_02_diff_mobile.jpg — White Plaster 02, Rob Tuytel
+https://polyhaven.com/a/white_plaster_02
+
+Mint — adapted parked vehicle models
+silver.glb — https://mint.gg/free-3d-models/silver-sedan-car
+hatch.glb — https://mint.gg/free-3d-models/blue-hatchback-car
+suv.glb — https://mint.gg/free-3d-models/black-suv
+These vehicles use lossless WebP diffuse maps and share the sedan’s detail textures.
+
+License notices
+
+@dgreenheck/ez-tree 1.1.0 — MIT
+Distributed leaf cutouts: ash.png, aspen.png, oak.png and pine.png.
+https://www.npmjs.com/package/@dgreenheck/ez-tree/v/1.1.0
+
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Three.js 0.188.0 — MIT
+Includes Three.js addons used in the bundle, including KTX2Loader.
+https://github.com/mrdoob/three.js/tree/r188
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+fflate 0.8.4 — MIT
+Synchronous decompression from the Three.js addons.
+https://github.com/101arrowz/fflate
+
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Geodata and local references
+
+Local road axes and building outlines adapted from OpenStreetMap.
+© OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+
+Terrain sampled and quantized from Državna geodetska uprava (DGU),
+Republic of Croatia, INSPIRE elevation, tile RH_ELEV_106.
+https://data.gov.hr/ckan/hr/dataset/visine-inspire
+https://data.gov.hr/otvorena-dozvola
+
+Street views, architectural drawings and local photos were used for visual
+reference. No panoramas or map images are included in the game.
+
+Sound
+
+The Zastava 750 LE engine sound uses recordings of a related Fiat 600.
+motor.wav and drive.wav are filtered, resampled, crossfaded mono loops
+from Fiat 600 MOTOR BACK by Oscar_Patrick on Freesound, CC0 1.0.
+https://freesound.org/people/Oscar_Patrick/sounds/812474/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ignite.wav is a trimmed, faded mono excerpt of Fiat 600 ENGINE START
+by Oscar_Patrick on Freesound, Creative Commons Attribution 4.0.
+https://freesound.org/people/Oscar_Patrick/sounds/812471/
+https://creativecommons.org/licenses/by/4.0/
+
+road.wav, brake.wav, tyre-skid.wav, bump.wav, crunch.wav and scrape.wav are nonmusical
+effects generated for this project using the OpenAI Sound plugin.
+
+The tractor's diesel engine is synthesised in the browser by the project's
+own code. No recording is used. The tractor model and traktor.svg were
+made for this project.

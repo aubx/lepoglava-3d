@@ -38,7 +38,9 @@ Uz zadane postavke na iPhoneu igra izostavlja dio sporednih cesta. Tako ostaje *
 
 ### Koliko memorije Safari dopušta jednoj stranici
 
-Na dva stvarna telefona 30. prosinca 2026. pokrenuli smo praznu testnu stranicu. U jednom pokusu postupno je zauzimala memoriju stranice, a u drugom grafičku memoriju. Zabilježili smo posljednju količinu koju je uspjela zauzeti prije prekida. **Vrijednosti iz dvaju pokusa ne zbrajaju se.**
+Da bi oslobodio memoriju, iOS može bez upozorenja ugasiti proces koji u Safariju prikazuje igru. To se može dogoditi čim stranica prijeđe dopuštenu granicu potrošnje memorije. Safari može ponovno učitati stranicu ili prikazati poruku o pogrešci.
+
+Na dva stvarna telefona 30. prosinca 2026. pokrenuli smo praznu testnu stranicu. U jednom pokusu postupno je zauzimala memoriju stranice, a u drugom grafičku memoriju. Zabilježili smo koliko je memorije stranica uspjela zauzeti prije nego što je sustav ugasio proces. **Vrijednosti iz dvaju pokusa ne zbrajaju se.**
 
 | Uređaj | Memorija stranice | Grafička memorija |
 | --- | ---: | ---: |
@@ -49,7 +51,7 @@ Na iPhoneu 15 Pro zapis sustava pri prekidu rada navodi granicu od **2 048 MiB z
 
 **Za igru treba ostaviti rezervu.** [Raspoloživa memorija ovisi i o drugim aplikacijama](https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs). Pri učitavanju nove ulice privremeno mogu ostati u memoriji i stari i novi podaci. Zato pri proširenju karte [provjeravamo vršnu potrošnju pri pokretanju i u vožnji](#protokol-za-stvarni-telefon).
 
-U zasebnom pokusu tijekom ljetne vožnje Pregradom na **iPhoneu 15 Pro** mjerili smo koliko još memorije stranica može zauzeti prije prekida. Nakon optimizacija ta je rezerva porasla sa **144 na 752 MiB**. Potrošnju od 552 MB u prvoj tablici izmjerili smo na računalu.
+U zasebnom pokusu tijekom ljetne vožnje Pregradom na **iPhoneu 15 Pro** mjerili smo koliko još memorije stranica može zauzeti prije nego što sustav ugasi proces. Nakon optimizacija ta je rezerva porasla sa **144 na 752 MiB**. Potrošnju od 552 MB u prvoj tablici izmjerili smo na računalu.
 
 **U simulatoru iPhonea 15 Pro** 1. siječnja 2027. pratili smo memoriju procesa za prikaz stranice i grafiku zajedno. U dva pokretanja sunčane scene zabilježeni su vrhovi od 948 i 851 MiB pri učitavanju te 1 099 i 878 MiB tijekom prvih 15 sekundi vođene vožnje. Ta provjera obuhvaća više vrsta memorije od prosinačke, pa rezultate ne možemo izravno usporediti.
 

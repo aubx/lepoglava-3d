@@ -28,7 +28,7 @@ Krenuli smo od [izvorne vožnje Pregradom](https://apps.pregrada.info/tour/). Ve
 
 **Kako cijeli grad stane na mobitel?** U Lepoglavi vozimo oko 288 metara. Puna karta [Pregrade](https://apps.pregrada.info/tour/) ima **153 km cesta i 3 244 obrisa građevina**. Za najmanje **690** od tih obrisa izradili smo zaseban model ili posebno razradili pročelje. Za mnoge druge kuće igra prema tlocrtu gradi zidove i krov te raspoređuje prozore prema zajedničkim pravilima. Udaljene zgrade prikazuje jednostavnije.
 
-**Zašto štedimo memoriju?** Kad stranica zauzme previše memorije, vožnja se može prekinuti. U našem pokusu Safari je prekinuo rad testne stranice nakon otprilike **1,6 GB na iPhoneu 14 Pro Max** i **2 GB na iPhoneu 15 Pro**. Zato za svaku novu ulicu treba provjeriti potrošnju pri učitavanju i u vožnji. [Kako smo mjerili granice i smanjili potrošnju u Pregradi](docs/tehnika.md#veće-karte-na-mobitelu).
+**Zašto štedimo memoriju?** Ako igra zauzme previše memorije, iPhone je može prisilno ugasiti bez upozorenja. Igra nestane s ekrana usred vožnje, a Safari ponovno učita stranicu ili prikaže poruku o pogrešci. U našem pokusu sustav je ugasio testnu stranicu kad je zauzela oko **1,6 GB na iPhoneu 14 Pro Max** i **2 GB na iPhoneu 15 Pro**. Zato za svaku novu ulicu treba provjeriti potrošnju pri učitavanju i u vožnji. [Kako smo mjerili granice i smanjili potrošnju u Pregradi](docs/tehnika.md#veće-karte-na-mobitelu).
 
 **Fićo s lepoglavskom čipkom.** Uzorak na poklopcu, vratima i krovu nadahnut je lokalnom čipkom. Na pločici **LP 1399-AD** je godina [prvog pisanog spomena Lepoglave](https://www.lepoglava.hr/povijest-lepoglave/).
 

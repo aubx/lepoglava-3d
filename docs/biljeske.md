@@ -2,6 +2,18 @@
 
 [Početak](../README.md) · [Nova ulica](ulice.md) · [Tehnička izvedba](tehnika.md)
 
+## Kako je nastala ulica
+
+Prvo smo izradili 24 metra ceste ispred Doma kulture. Na lijevoj slici kuće su jednostavni blokovi. Tako smo iz auta mogli procijeniti širinu ceste i udaljenost zgrada od nogostupa. Desno se već vidi kako se s ulice stubama dolazi do glavnog ulaza, a ispod terase ulazi u galeriju.
+
+| Prva proba položaja ceste | Prvi model Doma kulture |
+| --- | --- |
+| ![Jednostavni oblici zgrada uz cestu](slike/model.webp) | ![Prva izvedba pročelja i stuba s privremenim vozilom](slike/prva.webp) |
+
+Iz [vožnje Pregradom](https://apps.pregrada.info/tour/) preuzeli smo vozila, komande, kamere, zvuk, raslinje i prilagodbe za mobitele. Cestu do crkve izgradili smo prema karti i visinskim podacima, a pročelja prema nacrtima i fotografijama.
+
+Jedan se propust vidio tek izbliza. Pred dvama trijemovima staza je postojala u modelu, ali je trava bila viša, pa je izgledalo kao da staza završava prije stuba. Zato [provjera prilaza](../tests/route.test.mjs) danas uspoređuje visine površina na 96 mjesta.
+
 ## Izvori dionice
 
 - Polazište je uz spoj pješačkog prilaza s ulicom (46.2077217° N, 16.0431252° E), a prijelaz je nasuprot crkvi (46.2088423° N, 16.0400268° E). Do sredine prijelaza ima 288,2 m. Vođena vožnja završava 4,6 m ranije, oko 283,6 m od polazišta. Položaj ulice i obrisi zgrada temelje se na [OpenStreetMapu](https://www.openstreetmap.org/?mlat=46.2077217&mlon=16.0431252#map=19/46.2077217/16.0431252). © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).

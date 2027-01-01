@@ -2,7 +2,7 @@
 
 [Početak](../README.md) · [Lokalne provjere](tehnika.md#lokalno-pokretanje-i-provjere)
 
-Igra je dostupna na [apps.pregrada.info/lepoglava/](https://apps.pregrada.info/lepoglava/). Pristup kodu u privatnom repozitoriju odobrava vlasnik. Suradnik može graditi i ispitivati igru bez pristupa poslužitelju ili izvornom repozitoriju Pregrade.
+Igra je dostupna na [apps.pregrada.info/lepoglava/](https://apps.pregrada.info/lepoglava/). [Izvorni kod je javan](https://github.com/aubx/lepoglava-3d). Za lokalnu probu dovoljna je vlastita kopija projekta. Pristup poslužitelju potreban je samo održavatelju koji objavljuje igru.
 
 **Prije rada usporedite dvije oznake.** `git rev-parse HEAD` pokazuje lokalni commit. [Oznaka javne probe](https://apps.pregrada.info/lepoglava/deployment.json) pokazuje što igrači dobivaju. Slanje na GitHub samo po sebi ne objavljuje igru. Grana `main` može sadržavati izmjene koje čekaju provjeru na telefonu.
 

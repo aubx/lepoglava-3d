@@ -1,10 +1,12 @@
 # Kako je izgrađena 3D vožnja Lepoglavom
 
-[Priča o nastanku](../README.md) · [Vodič za početnike](vodic.md) · [Izvori i bilješke o provjerama](biljeske.md)
+[Početak](../README.md) · [Vodič za početnike](vodic.md) · [Izvori i bilješke o provjerama](biljeske.md)
 
 **Prvo pokretanje** · [Naredbe za lokalnu probu](#lokalno-pokretanje-i-provjere) · [Dodavanje ulice](ulice.md) · [Objava](objava.md)
 
 ## Jedan pogon, dva grada
+
+Za 3D prikaz koristimo [Three.js](https://threejs.org/). U [glavnoj petlji](../engine/main.js) `WebGLRenderer` crta svaki kadar, a [world.js](../src/world.js) povezuje ulicu, vozila i rasvjetu. Za rad s kamerama, geometrijom i materijalima korisni su [dokumentacija](https://threejs.org/docs/) i [interaktivni primjeri](https://threejs.org/examples/).
 
 [Postupak izgradnje](../build.mjs) pomoću alata esbuild sastavlja Lepoglavu iz izvornih modula igre [Pregrada Vožnja](../engine/). Zajednički su prikaz u Three.js-u, Fićo i Ferguson (IMT 539), ovjes, mjenjač, zvuk, kamere, izbornici, komande i oporavak nakon gubitka grafičkog konteksta. Traka učitavanja i procjena vremena dijele isti spremnik iz Pregrade. Na niskim zaslonima provjerite prekriva li sličice vremena.
 
@@ -80,6 +82,9 @@ Postavite `width` na 30. Ponovite izgradnju, otvorite [lokalni kadar](http://127
 | ![Pronađena crkva](slike/karta.webp) | ![Zaustavljanje na kraju odvojka](slike/ograda.webp) |
 
 ## Lokalno pokretanje i provjere
+
+[![Node.js 24 ili noviji](oznake/node.svg)](https://nodejs.org/)
+[![PHP 8.5](oznake/php.svg)](https://www.php.net/)
 
 Uz Node.js 24 i PHP 8.5 krenite iz korijena repozitorija. Za provjeru u pregledniku potreban je WebGL 2. Nakon promjene izvora ponovite `npm run build`. Poslužitelj čita već izgrađenu mapu `dist/`.
 

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="22" role="img" aria-label="Three.js">
+  <rect width="92" height="22" rx="4" fill="#223442"/>
+  <path d="M14 4l7 4v7l-7 4-7-4V8zM7 8l7 4 7-4m-7 4v7" fill="none" stroke="#8dedda" stroke-linejoin="round"/>
+  <text x="56" y="15" text-anchor="middle" fill="#fff" font-family="Verdana,sans-serif" font-size="12" font-weight="bold">Three.js</text>
+</svg>

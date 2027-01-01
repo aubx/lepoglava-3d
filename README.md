@@ -36,9 +36,11 @@ Poklopac, vrata i krov Fiće ukrasili smo uzorkom nadahnutim lepoglavskom čipko
 
 ## Želite napraviti vožnju kroz svoje mjesto?
 
-**Ne morate znati programirati ni čitati kod.** Vi opišete kamo želite voziti i po čemu prepoznajete ulicu. AI agent može preuzeti sav tehnički posao. Sam pronalazi trasu, izrađuje 3D modele, piše kod, pokreće igru i popravlja pogreške koje otkrije tijekom probne vožnje.
+**Za razvoj igre koristimo AI agente.** Za početak je dovoljno u poruci na hrvatskom navesti mjesto, polazište i cilj vožnje. Agent pronalazi put na karti i prema snimkama izrađuje 3D modele ulica i zgrada. Zatim piše kod, pokreće igru i ispravlja pogreške.
 
-U [alatu koji agentu omogućuje rad na projektu](docs/plan.md#kako-odabrati-ai-model) možete početi ovom porukom. Promijenite samo ime mjesta i opis puta.
+Vi isprobate vožnju i kažete što treba promijeniti da bi ulica izgledala kao u stvarnosti. **Ne morate znati programirati ni čitati kod.**
+
+[Odaberite alat za rad s AI agentom](docs/plan.md#kako-odabrati-ai-model) i pošaljite mu poruku poput ove. Prilagodite ime mjesta i opis puta.
 
 > Želim 3D vožnju kroz [ime mjesta], od škole do mosta pokraj starog mlina. Uzmi https://github.com/aubx/lepoglava-3d kao polazište. Radi u zasebnoj kopiji i slijedi upute iz AGENTS.md. Pronađi put na karti i pokaži mi što predlažeš za prvu vožnju. Kad odaberem dionicu, izradi je, isprobaj i popravi što ne radi. Pošalji mi poveznicu za probu i slike iz igre uz snimke stvarne ulice. Nemoj ništa javno objaviti.
 

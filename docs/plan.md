@@ -2,9 +2,27 @@
 
 [Početak](../README.md) · [Upute za AI](vodic.md) · [Dodavanje ulice](ulice.md)
 
+## Kako odabrati AI model
+
+**Za početak je dovoljan jedan model, primjerice Claude ili GPT.** Za usporedbu igre sa stvarnom ulicom odaberite model koji može pregledati slike. Za izradu igre provjerite može li u vašem alatu otvoriti projekt, uređivati datoteke i pokrenuti provjere.
+
+Prije nego što platite dodatnu pretplatu, isprobajte model koji već imate. Dajte mu snimku igre i fotografiju istog ulaza iz sličnog kuta.
+
+> Usporedi put od nogostupa do vrata na ove dvije slike. Pokaži gdje počinje prva stuba, gdje završava ograda i može li se proći pokraj nje. Odvoji vidljive razlike od onoga što se iz ovog kuta ne može zaključiti. Zasad ništa ne mijenjaj.
+
+Ako živica skriva donju stubu, koristan odgovor predlaže pogled s druge strane. Broj skrivenih stuba ostaje nepoznat. Za usporedbu modela upotrijebite iste slike i zadatak pa usporedite točnost nalaza, vrijeme i trošak.
+
+Najprije zatražite plan, zatim izradu kratke dionice. Za pregled otvorite novi razgovor i priložite izvorne snimke i rezultat bez zaključaka iz prvog razgovora. Ako imate više modela, povoljnijem možete prepustiti ponavljajuće izmjene.
+
+## Kako procijeniti opseg posla
+
 Za prvu probu odaberite jednu prepoznatljivu zgradu, zavoj i prilaz. Usporedite dvije moguće lokacije po dostupnosti novijih snimaka, složenosti raskrižja i onome što igrač vidi iz auta. U Lepoglavi je na samo 24 m uz Dom kulture trebalo uskladiti visinu galerije, dva stubišta, ogradu i paketomat. Kilometraža sama malo govori o cijeni.
 
-## Podjela posla koja nam je pomogla
+**Prvo tražite procjenu.**
+
+> Na ruti od [polazište] do [cilj] pronađi dvije moguće dionice za prvu probu. Za svaku navedi koliko ima posebnih zgrada, raskrižja i ulaza, što preuzimamo iz igre, što ne vidiš na snimkama i koliko će koštati jedna proba s dva pregleda. Razdvoji ljudske sate, AI, vanjske usluge i hosting. Ne troši iznad [iznos] bez odobrenja. Prije izrade pokaži preporuku.
+
+## Kako smo podijelili posao u Lepoglavi
 
 | Posao | Tko ga preuzima | Što mora vratiti |
 | --- | --- | --- |
@@ -14,10 +32,6 @@ Za prvu probu odaberite jednu prepoznatljivu zgradu, zavoj i prilaz. Usporedite 
 | Završna odluka | Astra i osoba koja poznaje ulicu | Provjereni popravci, preostale razlike, mjerenja i odluka o objavi |
 
 U radu 1. siječnja 2027. koristili smo `gpt-6.3-astra` i `gpt-6.2-sol`. U alatu provjerite aktualne inačice, cijene i dostupnost. U trajnoj sesiji zadržite odluke o mjerilu, kameri i potrošnji. U repozitorij spremite i sažetak kako bi posao mogao preuzeti netko tko nema pristup razgovoru.
-
-**Prvo tražite procjenu.**
-
-> Na ruti od [polazište] do [cilj] pronađi dvije moguće dionice za prvu probu. Za svaku navedi koliko ima posebnih zgrada, raskrižja i ulaza, što preuzimamo iz igre, što ne vidiš na snimkama i koliko će koštati jedna proba s dva pregleda. Razdvoji ljudske sate, AI, vanjske usluge i hosting. Ne troši iznad [iznos] bez odobrenja. Prije izrade pokaži preporuku.
 
 ## Primjer proračuna za jednu probu
 

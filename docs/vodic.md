@@ -22,7 +22,7 @@ Dovoljna su imena mjesta. Ako postoje dva mosta, poveznicom razjasnite na koji m
 
 > Želim vožnju kroz [mjesto] od [polazište] do [cilj] pokraj [orijentir]. Pronađi povezane ulice i prikaži trasu na izvornoj karti. Izračunaj duljinu, provjeri nagibe i označi križanja, prijelaze i krajeve modela. Predloži dvije kratke dionice za prvu probu. Za svaku pokaži dostupne snimke i procijeni vrijeme i trošak. Preporuči jednu i objasni što će igrač prepoznati. Prije izrade pričekaj moj odabir.
 
-Prednost ima mjesto za koje postoje pogledi iz oba smjera. Na kratkoj dionici isprobajte barem jedno skretanje i jedan prilaz. Za planiranje i pregled koristite aktualni GPT Astra u načinu **Persistent** kad je dostupan. [Kako podijeliti posao i izračunati trošak](plan.md)
+Prednost ima mjesto za koje postoje pogledi iz oba smjera. Na kratkoj dionici isprobajte barem jedno skretanje i jedan prilaz. U Lepoglavi smo za planiranje i pregled koristili GPT Astra. Možete krenuti i s Claudeom. [Kako odabrati model, podijeliti posao i izračunati trošak](plan.md#kako-odabrati-ai-model)
 
 ## 2. Napravite zasebnu probnu vožnju
 

@@ -10,7 +10,7 @@ Trebat će vam alat s umjetnom inteligencijom koji može uređivati i pokretati 
 
 ## Prije prve izmjene
 
-Vlasnik vam treba omogućiti pristup privatnom projektu `aubx/lepoglava`. U alatu za rad s kodom odaberite taj repozitorij ili otvorite njegovu lokalnu mapu. Provjerite vidite li `README.md`, `src` i `engine`. Za prvu probu dovoljna je kopija projekta. Pristup produkcijskom poslužitelju nije potreban.
+Vlasnik vam treba omogućiti pristup privatnom projektu [aubx/lepoglava-3d](https://github.com/aubx/lepoglava-3d). U alatu za rad s kodom odaberite taj repozitorij ili otvorite njegovu lokalnu mapu. Provjerite vidite li `README.md`, `src` i `engine`. Za prvu probu dovoljna je kopija projekta. Pristup produkcijskom poslužitelju nije potreban.
 
 > Pročitaj README.md i docs/tehnika.md. Pokreni postojeću Lepoglavu bez izmjena i daj mi poveznicu za probu. Pokaži gdje se bira vozilo, otvara karta i pokreće Razgledavanje. Zabilježi početnu inačicu i rezultate mjerenja.
 

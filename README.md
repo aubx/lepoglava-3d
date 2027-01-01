@@ -1,10 +1,15 @@
 # Vožnja Lepoglavom
 
-**[Zaigrajte u pregledniku](https://apps.pregrada.info/lepoglava/)** · [Kako dodati ulicu](docs/ulice.md) · [Kako napraviti svoje mjesto](docs/vodic.md)
+[![Zaigrajte u pregledniku](docs/oznake/zaigraj.svg)](https://apps.pregrada.info/lepoglava/)
+[![WebGL 2](docs/oznake/webgl.svg)](docs/tehnika.md#lokalno-pokretanje-i-provjere)
+[![Node.js 24 ili noviji](docs/oznake/node.svg)](docs/tehnika.md#lokalno-pokretanje-i-provjere)
+[![PHP 8.5](docs/oznake/php.svg)](docs/tehnika.md#lokalno-pokretanje-i-provjere)
+
+[Kako dodati ulicu](docs/ulice.md) · [Kako napraviti svoje mjesto](docs/vodic.md)
 
 Lepoglava je nastala na temelju [izvorne igre Pregrada Vožnja](https://apps.pregrada.info/tour/). Kamera vas vodi od crkve do zelenog Fiće kod Doma kulture. Za povratak do crkve odaberite **Razgledavanje** ili sami vozite strelicama na tipkovnici ili dodirnim komandama na mobitelu. U postavkama možete prijeći na Ferguson.
 
-![Fićo s motivom lepoglavske čipke ispred Doma kulture i zelenog paketomata](docs/slike/dom.webp)
+![Zeleni Fićo pred Domom kulture, s motivima lepoglavske čipke na prednjem poklopcu, vratima i krovu](docs/slike/dom.webp)
 
 ## Od 24 metra do crkve
 

@@ -33,17 +33,20 @@ Za prvu probu odaberite jednu prepoznatljivu zgradu, zavoj i prilaz. Usporedite 
 
 U radu 1. siječnja 2027. koristili smo `gpt-6.3-astra` i `gpt-6.2-sol`. U alatu provjerite aktualne inačice, cijene i dostupnost. U trajnoj sesiji zadržite odluke o mjerilu, kameri i potrošnji. U repozitorij spremite i sažetak kako bi posao mogao preuzeti netko tko nema pristup razgovoru.
 
+## Koliko je potrošeno na prvi prototip Lepoglave
+
+Prema procjeni autora, za prvi prototip Lepoglave (PoC) iskorišteno je **oko 10–20 % tjedne kvote u sklopu pretplate ChatGPT Pro**. Procjena ne uključuje kasnije dorade i proširenja. Iz tog se postotka ne može izračunati trošak u eurima.
+
 ## Primjer proračuna za jednu probu
 
-Za Lepoglavu nemamo potvrđen ukupni račun. Sljedeći primjer pokazuje kako voditi evidenciju kad pretplata već pokriva sve zadatke. Brojke su izmišljene. Prepišite svoje iznose iz računa i izvješća o potrošnji, uključujući pomoćne agente.
+Za svoju probu zapišite stanje kvote prije i poslije rada, uključujući rad pomoćnih agenata. Posebno pratite stvarne izdatke i vrijeme. Iznosi u tablici služe samo kao primjer.
 
 | Što pratite | Primjer izračuna | Kako tumačiti rezultat |
 | --- | --- | --- |
 | Dodatno plaćanje | Nema nadoplate ni plaćenih izvora | 0 € dodatnog troška |
-| Udio pretplate | 30 € mjesečno × 10 % mjesečne potrošnje | 3 € već plaćene pretplate |
 | Vrijeme za provjeru i dorade | 2 sata × 20 € po satu | 40 € vrijednosti rada |
 
-Ne zbrajajte cijelu pretplatu i njezin udio. Ako suradnika plaćate po satu, njegov račun ulazi i u plan izdataka. Ako sami provjeravate igru, zabilježite vrijeme zasebno.
+Pretplatu zabilježite kao zaseban mjesečni trošak. Ako suradnika plaćate po satu, u izdatke uključite njegov račun. Ako sami provjeravate igru, zabilježite vrijeme zasebno.
 
 <details>
 <summary>Ako se AI plaća prema potrošnji</summary>

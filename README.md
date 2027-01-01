@@ -31,7 +31,7 @@ Fićo je dobio uzorak nadahnut lepoglavskom čipkom. Zamišljena pločica **LP 1
 | Želim… | Krenite odavde |
 | --- | --- |
 | Opisati svoj grad i pregledati rezultat bez programiranja | [Pet koraka i gotove upute za AI](docs/vodic.md) |
-| Odabrati modele, procijeniti trošak i podijeliti posao | [Plan rada i primjer izračuna](docs/plan.md) |
+| Odabrati modele, procijeniti trošak i podijeliti posao | [Plan rada i potrošnja za prvi prototip](docs/plan.md) |
 | Dodati ulicu ili produljiti postojeću | [Primjer Ulice Ivana Belostenca](docs/ulice.md) |
 | Usporediti igru sa stvarnim mjestom | [Devet pogleda, izvori i otvorena pitanja](docs/biljeske.md) |
 | Pokrenuti projekt, razumjeti kod i mjeriti memoriju | [Tehnička izvedba i provjere](docs/tehnika.md) |

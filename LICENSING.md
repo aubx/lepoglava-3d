@@ -2,6 +2,12 @@
 
 Lepoglava je prilagođena iz [Pregrada Vožnje](https://apps.pregrada.info/tour/). Copyright © 2026 Pregrada Vožnja contributors. Polazne inačice i glavne izmjene navedene su u [NOTICE](NOTICE).
 
+## Kako provjeriti što smijete podijeliti
+
+Agent može pregledati što se nalazi u vašoj kopiji i pripremiti popis izvora i uvjeta. Ako za neki materijal nedostaje dopuštenje, agent ga ne može izdati u ime autora.
+
+> Pregledaj materijale u mojoj verziji igre. Izdvoji kod, slike, zvukove, modele i podatke karte. Za svaku skupinu navedi izvor i uvjete uporabe. Pripremi popis autora za objavu. Za sve što ostaje nejasno predloži zamjenu ili označi čije dopuštenje treba zatražiti.
+
 ## Kod
 
 Izvorni kod projekta, priprema paketa, provjere, konfiguracija i skripte za objavu dostupni su pod licencom [Apache 2.0](LICENSE). Ona se odnosi i na kod projekta u generiranim datotekama `opening.js` i `drive.js`. Biblioteke i ugrađeni podaci imaju vlastite uvjete.

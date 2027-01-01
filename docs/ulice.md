@@ -1,22 +1,22 @@
 # Kako dodati ulicu
 
-Recimo da želite nastaviti vožnju tamo gdje vas danas zaustavlja crveno-bijela prečka. **Dovoljno je reći kojom ulicom želite voziti i dokle.** AI će pronaći trasu, pripremiti probnu vožnju i pokazati što je provjerio. Vi birate dionicu i procjenjujete prepoznajete li mjesto.
+**Ulicu možete dodati bez programiranja i čitanja koda.** Recite agentu gdje želite skrenuti i do kojeg mjesta voziti. On pronalazi trasu, izrađuje cestu i zgrade te provjerava može li se proći u oba smjera.
 
 ## 1. Opišite kamo želite stići
 
-U alatu koji može uređivati datoteke i pokrenuti igru otvorite [Lepoglavu](https://github.com/aubx/lepoglava-3d). Ovaj primjer možete poslati kako jest.
+Ovu poruku možete poslati [agentu](plan.md#kako-odabrati-ai-model) bez izmjena.
 
-> Želim u Lepoglavi nastaviti Ulicom Ivana Belostenca od sadašnje zapreke do prvog sljedećeg raskrižja. Za početak želim samo ručnu vožnju. Pročitaj AGENTS.md i docs/ulice.md. Pronađi taj dio na karti i pokaži mi gdje bi završila vožnja. Provjeri Google Street View i Apple Look Around iz oba smjera. Procijeni duljinu, složenost i trošak. Što već imamo u igri, što treba izraditi i što se na snimkama ne vidi? Pričekaj moj odabir prije izrade.
+> Želim u Lepoglavi nastaviti Ulicom Ivana Belostenca od sadašnje zapreke do prvog sljedećeg raskrižja. Za početak želim samo ručnu vožnju. Pripremi kopiju projekta https://github.com/aubx/lepoglava-3d i slijedi AGENTS.md i docs/ulice.md. Na karti mi pokaži gdje bi završila vožnja. Provjeri Google Street View i Apple Look Around iz oba smjera. Procijeni duljinu, složenost i trošak. Što možemo ponovno iskoristiti, a za što nedostaju snimke? Pričekaj moj odabir prije izrade.
 
-Za novu ulicu dovoljno je zamijeniti prvu rečenicu, primjerice „Dodaj skretanje kod škole i nastavi do ulaza u sportski centar.” Ako postoje dva moguća skretanja, tražite da vam AI pokaže oba na karti. Novija fotografija pomaže ako je, primjerice, škola nakon snimanja dobila drugi ulaz.
+Za novu ulicu dovoljno je zamijeniti prvu rečenicu, primjerice „Dodaj skretanje kod škole i nastavi do ulaza u sportski centar.” Ako postoje dva moguća skretanja, agent ih može pokazati na karti. Novija fotografija pomaže ako je, primjerice, škola nakon snimanja dobila drugi ulaz.
 
 ## 2. Zatražite probnu vožnju
 
-> Izradi dogovorenu dionicu u zasebnoj kopiji. Prvo snimi postojeće stanje. Zadrži vozila, komande, raslinje i optimizacije za mobitele. Spoji cestu, nogostupe i prilaze. Uskladi kartu i zapreke. Fićom i Fergusonom prođi spoj u oba smjera, provjeri zaustavljanje i vožnju unatrag. Ispravi probleme i ponovi provjere. Postojeće Razgledavanje ostavi nepromijenjeno.
+> U pripremljenoj kopiji snimi postojeće stanje i zabilježi potrošnju memorije i glatkoću vožnje. Zatim izradi dogovorenu dionicu. Zadrži vozila, komande, raslinje i optimizacije za mobitele. Spoji cestu, nogostupe i prilaze. Uskladi kartu i zapreke. Fićom i Fergusonom prođi spoj u oba smjera, provjeri zaustavljanje i vožnju unatrag. Ispravi probleme i ponovi provjere. Zadrži sadašnju trasu Razgledavanja.
 >
 > Pošalji mi poveznicu za probu, slike iz igre uz snimke ulice iz istog kuta i kratak popis neprovjerenih detalja. Usporedi memoriju i glatkoću prikaza na istom telefonu pri učitavanju i u vožnji. Ako nemaš pristup telefonu, označi što nedostaje. Bez javne objave.
 
-Želite li da auto **sam skrene** u novu ulicu, dodajte „Uključi skretanje u Razgledavanje. Provjeri polazak s karte, povratak i ručno preuzimanje vožnje.” U sadašnjoj igri odvojak se vidi na karti, ali ga vođeni obilazak zaobilazi.
+Želite li da auto **sam skrene** u novu ulicu, zamijenite zadnju rečenicu prvog odlomka porukom „Uključi skretanje u Razgledavanje. Provjeri polazak s karte, povratak i ručno preuzimanje vožnje.” U sadašnjoj igri odvojak se vidi na karti, ali ga vođeni obilazak zaobilazi.
 
 ## 3. Kako prepoznati dobar rezultat
 
@@ -34,7 +34,7 @@ Ako nešto izgleda pogrešno, opišite iz kojeg smjera dolazite i što vidite.
 
 > Kad se vraćam prema glavnoj ulici, desno uz prvu kuću staza završava u travi prije stuba. Pronađi taj ulaz i usporedi ga sa snimkom ulice. Provjeri cijelu širinu prve stube, popravi spoj i pokaži isti kadar iz oba smjera. Dodaj provjeru koja će otkriti ako se trava opet pojavi.
 
-**Za stabilno izdanje** trebaju [mjerenja na istom stvarnom telefonu](tehnika.md#protokol-za-stvarni-telefon). Vršna potrošnja memorije i trajanje kadra (p95) moraju ostati jednaki ili se smanjiti, zasebno pri pokretanju i u vožnji. Ako ijedan rezultat nedostaje ili je lošiji, dionica ostaje probna.
+**Što se događa kad karta naraste?** Agent provjerava može li mobitel učitati dodatne kuće i zadržati glatku vožnju kroz zavoj. Ako se poveća vršna potrošnja memorije ili trajanje kadra pri učitavanju ili u vožnji, agent [prilagođava prikaz i ponavlja mjerenja](tehnika.md#veće-karte-na-mobitelu). Bez uspješnih provjera na istom stvarnom telefonu dionica ostaje probna.
 
 ## Primjer iz igre · pet metara više u Ulici Ivana Belostenca
 
@@ -51,7 +51,9 @@ Za ponavljanje vježbe dovoljan je ovaj zahtjev. Ravnih pet metara služi provje
 
 ---
 
-## Tehničke bilješke za AI i programere
+## Tehničke bilješke za agenta i programere
+
+Ako ste agentu poslali gornji zahtjev, on preuzima sve korake u nastavku. Od njega očekujte usporedne snimke, rezultat vožnje i objašnjenje što je popravio.
 
 ### Kako provjeriti račun
 
@@ -65,7 +67,7 @@ U [route-data.js](../src/route-data.js) vježba mijenja samo `belostenca.length`
 
 ### Kako provjeriti vožnju
 
-Uz [pokrenutu lokalnu igru](tehnika.md#lokalno-pokretanje-i-provjere) AI izvodi sljedeće naredbe prije izmjene. Nakon izmjene ponavlja `npm run build` i iste provjere s novom mapom `../snimke-poslije`. Na Forgeu vrijede [pravila za zaključavanje](tehnika.md#lokalno-pokretanje-i-provjere).
+Uz [pokrenutu lokalnu igru](tehnika.md#lokalno-pokretanje-i-provjere) agent izvodi sljedeće naredbe prije izmjene. Nakon izmjene ponavlja `npm run build` i iste provjere s novom mapom `../snimke-poslije`. Na Forgeu vrijede [pravila za zaključavanje](tehnika.md#lokalno-pokretanje-i-provjere).
 
 ```sh
 node --input-type=module -e "import {roadEnds} from './src/route-data.js'; console.log(roadEnds[2])"
@@ -75,13 +77,13 @@ LEPOGLAVA_SHOTS=../snimke-prije node tests/check.mjs http://127.0.0.1:8094/lepog
 
 - `--belostenca` potvrđuje položaj i smjer Fiće na 54 m. Sprema `belostenca-54.png` i `belostenca-54-map.png`. Pomak prečke vidi se usporedbom snimaka i koordinata.
 - `--barriers` ispituje zaustavljanje oba vozila. Svaki put kreće 8 m prije **trenutačne** prečke. Na odvojku sprema `end-2-fico.png` i `end-2-tractor.png`. Za vožnju unatrag i prolazak cijelim odvojkom treba dodatna proba.
-- Nakon vježbe AI vraća duljinu na 67 m u probnoj kopiji i ponavlja izgradnju.
+- Nakon vježbe agent vraća duljinu na 67 m u probnoj kopiji i ponavlja izgradnju.
 
 ### Što se mijenja za stvarnu ulicu
 
-1. **Trasa.** AI iz [OpenStreetMapa](https://www.openstreetmap.org/way/318440998) i visinskih podataka usklađuje trasu s postojećim koordinatama. Zapis je `[x,z,y]`. Nulta točka glavne trase ostaje kod Doma kulture. Za zavoj postoje `southBend` i `bendSections`, a za glavnu trasu `survey`, `roadPolyline` i `roadStations`.
+1. **Trasa.** Agent iz [OpenStreetMapa](https://www.openstreetmap.org/way/318440998) i visinskih podataka usklađuje trasu s postojećim koordinatama. Zapis je `[x,z,y]`. Nulta točka glavne trase ostaje kod Doma kulture. Za zavoj postoje `southBend` i `bendSections`, a za glavnu trasu `survey`, `roadPolyline` i `roadStations`.
 2. **Teren i kotači.** U [scenery.js](../src/scenery.js) odvojak gradi `gradedPath`, a spoj `strip`. Sadašnja visina ovisi o Z. Za vlastiti nagib ulice ista visina duž osi mora vrijediti za asfalt i kotače. U [corridor.js](../src/corridor.js) uvjet `x < -5.6` u `pavingCoordinates` vrijedi za postojeći krak. Novi treba vlastitu provjeru položaja i tragova u snijegu.
 3. **Rub terena.** Travnjak je širok 170 m. Uz `lawnWest = −85` i odmak od 2,2 m središte vozila može do x = −82,8. Za dulji nastavak prvo se proširuje tlo, zatim `terrainBounds`.
 4. **Prečke i karta.** [Podloga i prepreke](../src/world-street.js), [vidljive prečke](../src/road-ends.js) i [karta](../engine/navigation.js) moraju se slagati. Na spoju se uklanjaju i prečka i sudar. Za novi krak treba uskladiti `availableRoads`, `ends` i po potrebi `destinations`. Za najbližu cestu i okretanje služi zasebni `driveRoads`. Sada sadrži samo glavnu os. U njemu je `width` polovica širine.
 5. **Obilazak i naziv.** [routeFrom](../engine/tour.js) slijedi glavnu os. Za skretanje treba povezati trake u oba smjera, odredište i mjesto zaustavljanja. [streetName](../engine/driving.js) zasad vraća isti naziv i na odvojku.
-6. **Izgled i provjere.** Za [kuće u drugom redu](../src/second-row.js) poznati su obrisi, a skrivena pročelja ostaju procjene. AI uspoređuje prilaze, rubove i sjene iz oba smjera po suncu i snijegu. U [testove trase](../tests/route.test.mjs) dodaje obje strane spoja i prilagođava broj završetaka. U [provjere u pregledniku](../tests/check.mjs) dodaje kadrove i kontrolne točke nove ulice.
+6. **Izgled i provjere.** Za [kuće u drugom redu](../src/second-row.js) poznati su obrisi, a skrivena pročelja ostaju procjene. Agent uspoređuje prilaze, rubove i sjene iz oba smjera po suncu i snijegu. U [testove trase](../tests/route.test.mjs) dodaje obje strane spoja i prilagođava broj završetaka. U [provjere u pregledniku](../tests/check.mjs) dodaje kadrove i kontrolne točke nove ulice.

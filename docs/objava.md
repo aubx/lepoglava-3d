@@ -2,11 +2,17 @@
 
 [Početak](../README.md) · [Lokalne provjere](tehnika.md#lokalno-pokretanje-i-provjere)
 
-Igra je dostupna na [apps.pregrada.info/lepoglava/](https://apps.pregrada.info/lepoglava/). [Izvorni kod je javan](https://github.com/aubx/lepoglava-3d). Za lokalnu probu dovoljna je vlastita kopija projekta. Pristup poslužitelju potreban je samo održavatelju koji objavljuje igru.
+[Javnu vožnju](https://apps.pregrada.info/lepoglava/) možete isprobati odmah. Za svoju verziju agent radi u kopiji [javnog projekta](https://github.com/aubx/lepoglava-3d). Vi birate želite li pokazati probnu vožnju nekolicini ljudi ili je objaviti svima.
+
+## Kako zatražiti probu
+
+> Pripremi privatni pregled igre i provjeri mogu li ga otvoriti na mobitelu. Reci mi tko ima pristup i koliko dugo poveznica vrijedi. Ako alat ne podržava takav pregled, pošalji mi snimke. Provjeri što još nedostaje za objavu, uključujući mjerenja na stvarnom telefonu i dopuštenja za materijale. Zasad ništa ne objavljuj.
+
+Za javnu objavu agent može pripremiti datoteke, provjeriti postavke i opisati kako vratiti prethodnu verziju. Za samu objavu treba imati odobrenje i pristup odabranom poslužitelju. Lozinke i ključevi ostaju izvan razgovora i projekta. [Što provjeriti prije dijeljenja](../LICENSING.md)
+
+## Tehničke upute za agenta i održavatelja
 
 **Prije rada usporedite dvije oznake.** `git rev-parse HEAD` pokazuje lokalni commit. [Oznaka javne probe](https://apps.pregrada.info/lepoglava/deployment.json) pokazuje što igrači dobivaju. Slanje na GitHub samo po sebi ne objavljuje igru. Grana `main` može sadržavati izmjene koje čekaju provjeru na telefonu.
-
-## Za osobu koja predaje izmjenu
 
 1. Napravite granu, primjerice `git switch -c ulica/belostenca`. Zapišite polazišni commit, uređaj i izmjerene vrijednosti. Prije zahvata spremite kadrove koje ćete ponoviti.
 2. Priložite promjene izvornog koda, izvore i rezultate [provjera](tehnika.md). Radne snimke držite izvan Gita. Za dokumentaciju odaberite samo vlastite snimke igre, bez privatnih podataka i metapodataka.

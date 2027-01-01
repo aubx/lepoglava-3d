@@ -2,7 +2,34 @@
 
 [Početak](../README.md) · [Vodič za početnike](vodic.md) · [Izvori i bilješke o provjerama](biljeske.md)
 
-**Prvo pokretanje** · [Naredbe za lokalnu probu](#lokalno-pokretanje-i-provjere) · [Dodavanje ulice](ulice.md) · [Objava](objava.md)
+**Ovo su tehničke upute za agenta i programere.** Možete ih prepustiti agentu i nastaviti s [vodičem za početnike](vodic.md). Ako želite isprobati postojeću igru u vlastitoj kopiji, pošaljite mu ovu poruku.
+
+> Pripremi i pokreni igru prema docs/tehnika.md. Instaliraj što nedostaje u radnoj kopiji. Provjeri otvara li se igra, pokreni primjenjive testove i pokaži mi snimku vožnje. Ako nešto zapne, istraži uzrok i ponovi provjeru. Daj mi poveznicu koju mogu otvoriti i reci što još nije provjereno.
+
+[Veće karte na mobitelu](#veće-karte-na-mobitelu) · [Naredbe za lokalnu probu](#lokalno-pokretanje-i-provjere) · [Dodavanje ulice](ulice.md) · [Objava](objava.md)
+
+## Veće karte na mobitelu
+
+Svaka nova ulica donosi još kuća, prozora, stabala i automobila. Mobitel može ostati bez memorije već dok se grad učitava. Kad vožnja počne, isti se problem može pojaviti pri skretanju, kad u kadar odjednom uđe cijela ulica.
+
+Iz Pregrade smo preuzeli optimizacije za veće karte. U Lepoglavi smo dodatno prilagodili izradu terena i prikaz parkiranih vozila. Današnja dionica stane u [jedno područje](../engine/areas.js). Za veći grad treba ponoviti mjerenja nakon svakog proširenja.
+
+### Što smo promijenili
+
+- **Manje privremenih kopija.** [Teren](../src/corridor.js) se priprema red po red. Na iPhoneu [igra](../src/world.js) predaje gotove dijelove ulice grafičkom procesoru i oslobađa privremenu memoriju prije obrade parkiranih vozila. Tako se dva zahtjevna posla manje preklapaju.
+- **Manje sitnih spremnika.** U [pokusu zabilježenom u izvornom kodu Pregrade](../engine/lean.js) 40 000 zasebnih spremnika po 500 bajtova zauzelo je u simulatoru iPhonea oko 689 MB, iako su sami podaci imali samo 20 MB. Zato pogon na iPhoneu više modela smješta u zajedničke spremnike. Brojke se odnose samo na taj pokus u simulatoru.
+- **Više detalja u blizini.** [Prikaz prema udaljenosti](../engine/visibility.js) zadržava obrise krovova i pročelja dok postupno izostavlja sitne dijelove. Na iPhoneu igra može [sažeti podatke za udaljene dijelove grada](../engine/far.js) ako to preglednik podržava. Dok im se vozilo približava, igra priprema podatke za prikaz. Kad ostanu dovoljno daleko iza vozila, oslobađa grafičku memoriju.
+- **Manje teksture.** Na iPhoneu [ograničenje za teksture](../engine/main.js) koje pogon prilagođava iznosi 384 piksela po duljoj stranici, a u štedljivom prikazu 256. Smanjivanje prije učitavanja u grafičku memoriju štedi prostor i tijekom pripreme prizora.
+- **Ponovna uporaba modela.** Na mobitelu [parkirani automobili](../src/fleet.js) dijele jedan model u više boja. Na računalu u punom prikazu dostupna su tri modela. Fićo i Ferguson ostaju dostupni za vožnju.
+- **Prilagodba u pokretu.** Pri automatskoj razlučivosti u uobičajenom prikazu [pogon](../engine/frame-budget.js) može smanjiti razlučivost 3D prizora i količinu detalja kad vožnja uspori. Karta, natpisi i komande ostaju oštri. Na iPhoneu pogon čeka dva uzastopna razdoblja usporavanja prije smanjenja i 12 sekundi stabilnog rada prije povećanja razlučivosti.
+
+### Što znamo za iPhone 14
+
+U [Chromeovoj emulaciji iPhonea 14](#što-se-može-zaključiti-iz-mjerenja) nakon jedne dorade najviši zabilježeni uzorak pri učitavanju pao je sa 64,7 na 56,3 MiB. U zasebnoj usporedbi nakon uklanjanja suvišnog koda vrh u vožnji porastao je za 0,59 MiB. Mjerili smo samo dio memorije preglednika. **Još nemamo potvrdu kako velika karta radi na stvarnom iPhoneu 14.**
+
+Prije proširenja agent bilježi početno stanje. Nakon izmjene uspoređuje istu vožnju pod jednakim uvjetima i dodatno ispituje novu ulicu. Za stabilno izdanje moraju proći [sva četiri mjerenja na istom telefonu](#protokol-za-stvarni-telefon). Ako uređaj ili mjerenje ukupne memorije nisu dostupni, rezultat ostaje probni.
+
+> Provjeri proširenu kartu na slabijem mobitelu, po mogućnosti na iPhoneu 14. Usporedi pokretanje i istu vožnju prije i poslije izmjene. Skreni u novu ulicu, okreni se, vrati se do polazišta i ponovi vožnju nakon povratka iz druge aplikacije. Provjeri zastajkivanje, nestajanje zgrada i ponovno učitavanje. Ako je potrošnja veća ili prikaz sporiji, pronađi uzrok, popravi ga i ponovi mjerenje. Odvoji rezultate emulacije od stvarnog uređaja.
 
 ## Jedan pogon, dva grada
 
@@ -31,6 +58,8 @@ Uklonili smo objekte koji pripadaju samo Pregradi, primjerice kunagorsku cestu i
 Naredba `node build.mjs --analyze` prikazuje veličinu paketa i 20 najvećih doprinosa. Za svaku JavaScript datoteku u korijenu mapa `src/` i `engine/` koja ne pridonosi igri, učitavanju ni pozadinskom radniku ispisuje upozorenje. Prije uklanjanja provjerite koristi li se u testu ili se učitava zasebno. Izgradnja će se prekinuti ako u paket uđu poznate datoteke pregradskog terena poput `hills.json`. Poslužite samo izgrađenu mapu `dist/`.
 
 ## Od karte do kotača
+
+Agent iz opisa puta sam pronalazi izvore, računa položaje i usklađuje visine. Sljedeći koraci opisuju kako se to radi u kodu.
 
 **1. Pripremite podatke.** Povežite [prvu](https://www.openstreetmap.org/way/88201522) i [drugu dionicu](https://www.openstreetmap.org/way/1456267696) do [prijelaza pred crkvom](https://www.openstreetmap.org/node/2188642770). © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). U [podacima rute](../src/route-data.js) već su pripremljene trojke `[x, z, y]`. Za drugi grad pretvorite koordinate karte i visinskog rastera u isti metrički sustav, oduzmite ishodište i zakrenite ravninu prema početnom pravcu. U Lepoglavi je nula kod Doma kulture, os X pokazuje prema njegovu pročelju, a Y je relativna visina.
 
@@ -82,6 +111,8 @@ Postavite `width` na 30. Ponovite izgradnju, otvorite [lokalni kadar](http://127
 | ![Pronađena crkva](slike/karta.webp) | ![Zaustavljanje na kraju odvojka](slike/ograda.webp) |
 
 ## Lokalno pokretanje i provjere
+
+Ove naredbe izvršava agent u svojem radnom okruženju. Adresa koja počinje s `127.0.0.1` radi samo na računalu na kojem je igra pokrenuta. Ako agent radi u oblaku, za pregled treba poslati dostupnu poveznicu iz tog alata ili snimke igre.
 
 [![Node.js 24 ili noviji](oznake/node.svg)](https://nodejs.org/)
 [![PHP 8.5](oznake/php.svg)](https://www.php.net/)
@@ -159,6 +190,8 @@ U Chromeu na Macu ponovili smo prethodno mjerenje s emulacijom iPhonea 14. Svaki
 
 
 ### Protokol za stvarni telefon
+
+Agent priprema obje inačice, ponovljivu vožnju i usporedbu. Za mjerenje mu trebaju pristup telefonu i odgovarajući alat. Ako ih nema, osoba koja ima opremu može prikupiti mjerenja prema uputama u nastavku i predati ih agentu na analizu.
 
 Prvu izmjerenu inačicu sačuvajte s oznakom commita i uvjetima mjerenja. Kad postoji stabilna inačica, koristite je kao osnovu. Za svaku fazu zasebno uzmite veći vrh ukupne memorije i veći 95. percentil trajanja kadra iz dvaju prolaza. Nijedan od ta četiri rezultata ne smije porasti. Nedostaje li usporedivo mjerenje, dođe li do ponovnog učitavanja ili gubitka položaja, odgodite stabilno izdanje. Rezultate emulatora, simulatora i fizičkog telefona vodite odvojeno.
 

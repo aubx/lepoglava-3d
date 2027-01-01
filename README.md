@@ -26,23 +26,29 @@ Krenuli smo od [izvorne vožnje Pregradom](https://apps.pregrada.info/tour/). Ve
 
 **Probne vožnje i dorade.** Fićom i Fergusonom isprobali smo skretanja i zaustavljanje pred zaprekama. Kad smo uočili da trava prekriva stazu do stuba, popravili smo prilaz i dodali [automatsku provjeru](docs/tehnika.md#kako-provjeriti-ono-što-se-vidi) koja će upozoriti ako se problem ponovi.
 
+**Veće karte na mobitelu.** Dok se vozite prema crkvi, zvonik se vidi izdaleka. Sitne detalje poput prečki na ogradi igra crta tek izbliza. Na iPhoneu igra oslobađa privremenu memoriju nakon izrade ulice, prije nego što učita parkirane automobile. Tako ostaje više prostora za nove ulice. [Kako smo prilagodili igru mobitelima i što smo provjerili u emulaciji iPhonea 14](docs/tehnika.md#veće-karte-na-mobitelu).
+
 **Fićo s lepoglavskom čipkom.** Uzorak na poklopcu, vratima i krovu nadahnut je lokalnom čipkom. Na pločici **LP 1399-AD** je godina [prvog pisanog spomena Lepoglave](https://www.lepoglava.hr/povijest-lepoglave/).
 
 [![Čipka na krovu, vratima i poklopcu te pločica na prednjem braniku](docs/slike/fico.webp)](https://apps.pregrada.info/lepoglava/?pogled=foto-fico&vrijeme=sunce&sat=14:00&oblaci=10)
 
 ## Želite napraviti vožnju kroz svoje mjesto?
 
-Za početak je dovoljno opisati put, primjerice „Od škole do mosta, pokraj starog mlina.” U [vodiču za početnike](docs/vodic.md) pronaći ćete gotove upute za AI koji može pronaći trasu, izraditi ulicu i pokrenuti probnu vožnju.
+**Ne morate znati programirati ni čitati kod.** Vi opišete kamo želite voziti i po čemu prepoznajete ulicu. AI agent može preuzeti sav tehnički posao. Sam pronalazi trasu, izrađuje 3D modele, piše kod, pokreće igru i popravlja pogreške koje otkrije tijekom probne vožnje.
 
-| Želim… | Krenite odavde |
-| --- | --- |
-| Vidjeti prve modele ulice | [Od prve skice do prepoznatljive ulice](docs/biljeske.md#kako-je-nastala-ulica) |
-| Odabrati modele, procijeniti trošak i podijeliti posao | [Plan rada i potrošnja za prvi prototip](docs/plan.md) |
-| Dodati ulicu ili produljiti postojeću | [Primjer Ulice Ivana Belostenca](docs/ulice.md) |
-| Usporediti igru sa stvarnim mjestom | [Devet pogleda, izvori i otvorena pitanja](docs/biljeske.md) |
-| Pokrenuti projekt, razumjeti kod i mjeriti memoriju | [Tehnička izvedba i provjere](docs/tehnika.md) |
-| Provjeriti promjenu i razumjeti što testovi propuštaju | [Koju provjeru pokrenuti](docs/tehnika.md#koju-provjeru-pokrenuti) |
-| Objaviti izmjenu ili podijeliti izvorni kod | [Objava, dozvole i sigurnost](docs/objava.md) |
+U [alatu koji agentu omogućuje rad na projektu](docs/plan.md#kako-odabrati-ai-model) možete početi ovom porukom. Promijenite samo ime mjesta i opis puta.
+
+> Želim 3D vožnju kroz [ime mjesta], od škole do mosta pokraj starog mlina. Uzmi https://github.com/aubx/lepoglava-3d kao polazište. Radi u zasebnoj kopiji i slijedi upute iz AGENTS.md. Pronađi put na karti i pokaži mi što predlažeš za prvu vožnju. Kad odaberem dionicu, izradi je, isprobaj i popravi što ne radi. Pošalji mi poveznicu za probu i slike iz igre uz snimke stvarne ulice. Nemoj ništa javno objaviti.
+
+Kad otvorite probnu vožnju, dovoljno je reći „Most je u stvarnosti uži, a odmah iza njega vidi se mlin.” Agent provjerava primjedbu, popravlja model i pokazuje isti pogled prije i poslije.
+
+**[Od prve poruke do probne vožnje](docs/vodic.md)** · [Kako dodati ulicu](docs/ulice.md) · [Koji alat odabrati i koliko smo potrošili](docs/plan.md)
+
+### Ako vas zanima kako igra radi
+
+- [Prve skice, izvori i devet usporedbi sa stvarnom ulicom](docs/biljeske.md)
+- [Kako agent pokreće igru, provjerava vožnju i mjeri potrošnju memorije](docs/tehnika.md)
+- [Kako pripremiti igru za objavu](docs/objava.md)
 
 **Igra je još u razvoju.** Za neke zgrade i prilaze imali smo samo djelomične snimke pa smo dio detalja procijenili. Još treba provjeriti potrošnju memorije i glatkoću vožnje na slabijem mobitelu.
 

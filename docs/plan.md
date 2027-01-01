@@ -4,11 +4,11 @@
 
 ## Kako odabrati AI model
 
-Za početak je dovoljan jedan model, primjerice Claude ili GPT. Isprobajte onaj koji već imate. Provjerite može li u vašem alatu pregledati slike, uređivati datoteke i pokrenuti igru.
+Za početak je dovoljan **jedan agent**. Možete koristiti GPT ili Claude u alatu koji omogućuje rad na projektu. Model analizira slike i predlaže rješenja. Agent s pristupom datotekama i pregledniku može i primijeniti izmjene, pokrenuti igru te provjeriti rezultat. Ne morate znati programirati ni sami organizirati više agenata.
 
-Dajte mu snimku igre i fotografiju istog ulaza iz sličnog kuta.
+Prije nego što potrošite vrijeme na cijelu ulicu, iskušajte agenta na jednom ulazu.
 
-> Usporedi put od nogostupa do vrata na ove dvije slike. Gdje počinje prva stuba? Gdje završava ograda? Može li se proći pokraj nje? Pokaži razlike i reci što se iz ovog kuta ne vidi.
+> Otvori https://github.com/aubx/lepoglava-3d i pokreni igru u vlastitoj kopiji. Pronađi u projektnim bilješkama pogled na Dom kulture i odgovarajuću snimku ulice. Pokaži mi isti prizor iz igre i poveznicu na panoramu. Gdje počinje prva stuba i može li se proći uz paketomat? Reci što se iz tog kuta ne vidi. Ako nemaš pristup nekom izvoru, navedi kojem.
 
 Ako živica skriva donju stubu, dobar odgovor predložit će pogled s druge strane. Ako model navede točan broj skrivenih stuba, pitajte ga na čemu temelji tu tvrdnju.
 
@@ -24,17 +24,19 @@ Prije izrade cijele ulice odaberite kratku dionicu s detaljima kakvih će biti i
 
 > Na putu od [polazište] do [cilj] predloži dvije dionice za prvu probu. Za svaku navedi koje modele možemo preuzeti iz igre, što treba izraditi i za što nedostaju snimke. Preporuči jednu dionicu i objasni zašto. Navedi koje bi usluge trebalo dodatno platiti. Prije izrade pričekaj moj odabir.
 
-Provjerite koliko vam je kvote ostalo prije početka rada i ponovno nakon zadnjeg popravka. Ako plaćate po potrošnji, u izvješću o naplati pogledajte koliko je stajala ta proba. Za procjenu sljedeće dionice usporedite koliko novih zgrada, ulaza i raskrižja treba modelirati.
+Za stvarnu potrošnju mjerodavan je podatak na vašem računu. Ako ga agent ne vidi, možete usporediti preostalu kvotu prije i poslije prve dionice. Za procjenu sljedeće neka agent usporedi koliko će novih zgrada, ulaza i raskrižja morati izraditi.
 
 ## Kako smo podijelili posao u Lepoglavi
 
-- **GPT Astra** (`gpt-6.3-astra`) koristili smo za planiranje trase, usporedbu izvora i modeliranje crkve. Ako je dostupan način rada **Persistent**, u istom razgovoru zadržite odluke o mjerilu, kameri i ograničenjima mobitela.
+- **GPT Astra** (`gpt-6.3-astra`) koristili smo za planiranje trase, usporedbu izvora i modeliranje crkve. Ako je dostupan način **Persistent**, agent može nastaviti rad u istom razgovoru. Odluke o mjerilu, kameri i ograničenjima mobitela treba spremiti i u projekt.
 - **GPT Sol** (`gpt-6.2-sol`) koristili smo za ponavljajuće izmjene, pisanje uputa i pregled pojedinih problema, primjerice može li pješak od parkirališta doći do vrata.
 
-Ako koristite samo jedan model, za pregled otvorite novi razgovor. Priložite izvorne fotografije i snimke igre iz istog kuta. Pustite model da sam pronađe razlike prije nego što mu pokažete ranije zaključke.
+Ako alat podržava više agenata, glavni ih agent može sam organizirati. Za neovisnu provjeru možete mu poslati kratku poruku.
+
+> Zaduži drugog agenta da usporedi igru sa stvarnom ulicom, a da mu prije toga ne kažeš koje si pogreške pronašao. Provjeri njegove primjedbe, ispravi potvrđene pogreške i pokaži mi iste kadrove nakon popravaka.
 
 ## Što predati sljedećoj osobi
 
-Podijelite poveznice na projekt i probnu vožnju. Uz oznaku verzije spremite izvore s datumima, usporedne snimke, [rezultate provjera na telefonu](tehnika.md#protokol-za-stvarni-telefon) i popis onoga što još treba provjeriti. Za svaki problem navedite gdje se vidi i kako provjeriti popravak.
+> Pripremi kratku bilješku za nastavak rada. Uključi poveznicu za probu, oznaku inačice, izvore s datumima, usporedne snimke i rezultate provjera na telefonu. Uz svaki otvoreni problem objasni gdje se vidi i kako ponoviti provjeru. Odvoji procjene od potvrđenih podataka.
 
-> U pogledu `rub-trijem-1` trava se vidi između betona i donje stube. Nakon popravka snimi isti kadar i provjeri dodiruje li opločenje cijeli rub stube.
+Tako sljedeća osoba može agentu reći „Nastavi prema bilješkama i najprije popravi prilaz do prve stube.” [Kako pripremiti objavu](objava.md)

@@ -2,6 +2,10 @@
 
 [Početak](../README.md) · [Nova ulica](ulice.md) · [Tehnička izvedba](tehnika.md)
 
+**Želite li provjeriti jednu zgradu?** Recite agentu koja vas zanima. On može pronaći izvore u ovoj bilješci, namjestiti kameru i ponoviti usporedbu. Za pregled su vam dovoljne slike i kratko objašnjenje.
+
+> Usporedi Dom kulture u igri i na dostupnim snimkama ulice iz oba smjera. Posebno provjeri širinu bočnog zida sa zelenim platnom i prolaz uz paketomat. Pokaži mi što se podudara, što treba popraviti i što se sa snimaka ne može zaključiti.
+
 ## Kako je nastala ulica
 
 Prvo smo izradili 24 metra ceste ispred Doma kulture. Na lijevoj slici kuće su jednostavni blokovi. Tako smo iz auta mogli procijeniti širinu ceste i udaljenost zgrada od nogostupa. Desno se već vidi kako se s ulice stubama dolazi do glavnog ulaza, a ispod terase ulazi u galeriju.
@@ -21,6 +25,8 @@ Jedan se propust vidio tek izbliza. Pred dvama trijemovima staza je postojala u 
 - Visine duž trase i na zemljištu uz crkvu interpolirane su iz DGU rastera RH_ELEV_106. Kod Doma kulture os je oko 240,26 m, a kod prijelaza nasuprot crkvi oko 232,05 m. Na početku je nagib približno 4,5%. Širine, presjeci nogostupa, visine kuća, sadnja i pojedinosti prometnih oznaka procijenjeni su iz uličnih snimki. [DGU Geoportal](https://geoportal.dgu.hr/cms/podaci-i-servisi/)
 
 ### Dvostruka provjera ulice
+
+U svakom retku su poveznice na isto mjesto. Možete ih otvoriti iz znatiželje ili cijelu tablicu prepustiti agentu. Upute o položaju kamere i mjerenjima u nastavku služe mu za ponavljanje provjere.
 
 Pregled 1. siječnja 2027. Googleove panorame snimljene su u listopadu 2025. Appleov mrežni prikaz nije pokazao datum snimanja. Appleove točke i smjerovi približni su i ponegdje prikazuju drugi dio istog pročelja. Prije usporedbe poravnajte uglove zgrade, rub nogostupa i najbliži stup. Ako se karte razlikuju, zabilježite vidljivu promjenu i provjerite još jedan kut. Otvorite i povratni pogled. Za snijeg u poveznici igre zamijenite `vrijeme=sunce` s `vrijeme=snijeg`.
 
@@ -69,6 +75,10 @@ Za oba smjera snimite igru pri 1024 × 640 po suncu i snijegu. Najprije poravnaj
 Razriješite sve nalaze za doradu. Nevidljive dijelove označite kao procjene. Provjerite oba grafička prikaza, Fiću i Fergusona, preuzimanje upravljanja, promjenu kamere, dodirne komande i oporavak nakon prekida. Primijenite [granice za fizički telefon](tehnika.md#protokol-za-stvarni-telefon). Bez tih mjerenja vožnja ostaje probna.
 
 ## Kako snimiti Fiću i usporediti pet mjesta
+
+> Prema uputama iz docs/biljeske.md snimi Fiću i pet pogleda iz igre. Za svaki pogled pronađi dostupnu panoramu. Pokaži mi usporedbe jednu uz drugu i upozori me ako se položaji kamera razlikuju.
+
+Agent pri snimanju koristi sljedeće postavke.
 
 1. Na računalu otvorite [Fiću izbliza](https://apps.pregrada.info/lepoglava/?pogled=foto-fico&vrijeme=sunce&sat=14:00&oblaci=10). Za prikaz cijelog vozila upotrijebite vodoravni prozor omjera 3 ∶ 2. Tipkom **H** sakrijte kontrole. Ponovnim pritiskom vraćate ih na zaslon.
 2. Za usporedbu s panoramama iz listopada 2025. koristite vodoravni prozor omjera 16 ∶ 10. Redom otvorite [Dom kulture](https://apps.pregrada.info/lepoglava/?pogled=foto-dom&vrijeme=jesen&sat=12:40&oblaci=10), [kuću s dva zabata](https://apps.pregrada.info/lepoglava/?pogled=foto-trijemovi&vrijeme=jesen&sat=12:40&oblaci=10), [zavoj](https://apps.pregrada.info/lepoglava/?pogled=foto-zavoj&vrijeme=jesen&sat=12:40&oblaci=10), [crkvu](https://apps.pregrada.info/lepoglava/?pogled=foto-crkva&vrijeme=jesen&sat=12:40&oblaci=10) i [pogled od samostana](https://apps.pregrada.info/lepoglava/?pogled=foto-povratak&vrijeme=jesen&sat=12:40&oblaci=10). Svaka poveznica postavlja auto i kameru u samoj igri. Za ponavljanje snimaka na računalu odabrana je postojeća rezolucija **Maks.** pri 2048 × 1280, a za krupni plan 2940 × 1960. Na mobitelu ostavite automatsku postavku.

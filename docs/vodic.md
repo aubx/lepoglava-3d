@@ -2,31 +2,31 @@
 
 [Kako je nastala Lepoglava](../README.md#kako-je-nastala-3d-lepoglava) · [Tehnička izvedba](tehnika.md)
 
-„Od trga uz stari mlin do mosta pa natrag.” Tako možete opisati prvu vožnju. Dodajte ime mjesta i tri detalja po kojima biste ga prepoznali, primjerice strmi prilaz, crveni krov i drvored. U primjerima ispod zamijenite tekst u uglatim zagradama.
+**Ne morate znati programirati, čitati kod ni crtati rutu.** Vaš je dio odabrati kamo želite voziti i reći što prepoznajete, a što izgleda pogrešno. Agent traži izvore, izrađuje igru, vozi, uspoređuje slike i popravlja pogreške.
 
-**Vi opisujete mjesto i birate što želite vidjeti u igri.** AI pronalazi trasu, izrađuje model i provjerava vožnju. Za to odaberite alat koji ima pristup datotekama, može pregledavati slike i pokretati igru. Svaki tekst u citatu možete mu poslati kao poruku.
+## Prva poruka agentu
 
-[Podjela rada i procjena troška](plan.md) · [Primjer za novu ulicu](ulice.md)
+AI agent je pomoćnik koji može raditi na projektu. Odaberite [alat](plan.md#kako-odabrati-ai-model) u kojem može otvarati poveznice, pregledavati slike, mijenjati datoteke i pokretati igru. Kopirajte poruku i zamijenite tekst u uglatim zagradama.
 
-## Prije prve izmjene
+> Želim napraviti 3D vožnju kroz [mjesto], od [polazište] do [cilj]. Važno mi je da se vidi [prepoznatljiv detalj]. Kao osnovu uzmi https://github.com/aubx/lepoglava-3d. Pripremi zasebnu kopiju i slijedi upute iz AGENTS.md i docs/vodic.md. Samostalno obavi sav tehnički posao. Prvo mi pokaži prijedlog na karti, dostupne snimke i procjenu troška. Pričekaj moj odabir dionice. Nakon toga izradi i provjeri igru, popravi propuste i daj mi poveznicu za probu. Ne objavljuj je.
 
-Otvorite [javni projekt Lepoglava](https://github.com/aubx/lepoglava-3d) u tom alatu ili mu dajte poveznicu na projekt. Za probu je dovoljna vlastita kopija.
+Za Lepoglavu bi opis mogao glasiti „U Lepoglavi želim voziti od Doma kulture do crkve. Želim prepoznati stubište uz zeleni paketomat i vidjeti zvonik dok izlazim iz zavoja.”
 
-> Pripremi lokalnu kopiju projekta https://github.com/aubx/lepoglava-3d. Pročitaj AGENTS.md i docs/tehnika.md. Pokreni igru bez izmjena i daj mi poveznicu za probu. Isprobaj Razgledavanje i Preuzmi vožnju. Sačuvaj početne snimke i rezultate provjera za usporedbu. Poštuj ograničenja memorije i trajanja kadrova pri pokretanju i u vožnji. Ako nešto ne možeš izmjeriti, reci što nedostaje.
+Ako vam agent pošalje popis naredbi, recite mu „Pokreni ih u svojoj kopiji i pokaži mi rezultat.” Ako alat može samo razgovarati, otvorite projekt u alatu s pristupom datotekama i mogućnošću pokretanja programa.
+
+Sljedećih pet koraka pokazuje što očekivati. Dodatne poruke možete poslati ako nešto nedostaje.
 
 ## 1. Odaberite dionicu prije izrade
 
-Dovoljna su imena mjesta. Ako postoje dva mosta, poveznicom razjasnite na koji mislite. U Lepoglavi su poslužili [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.2077217&mlon=16.0431252#map=19/46.2077217/16.0431252) i [visinski podaci DGU-a](https://geoportal.dgu.hr/cms/podaci-i-servisi/).
+Agent sam pronalazi povezana raskrižja, zavoje i visine. U Lepoglavi su za to poslužili [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.2077217&mlon=16.0431252#map=19/46.2077217/16.0431252) i [visinski podaci DGU-a](https://geoportal.dgu.hr/cms/podaci-i-servisi/). Ako postoje dva mosta, agent ih može pokazati na karti. Vi samo odaberete pravi.
 
-> Želim vožnju kroz [mjesto] od [polazište] do [cilj] pokraj [orijentir]. Pronađi povezane ulice i prikaži trasu na izvornoj karti. Izračunaj duljinu, provjeri nagibe i označi križanja, prijelaze i krajeve modela. Predloži dvije kratke dionice za prvu probu. Za svaku pokaži dostupne snimke i procijeni vrijeme i trošak. Preporuči jednu i objasni što će igrač prepoznati. Prije izrade pričekaj moj odabir.
-
-Prednost ima mjesto za koje postoje pogledi iz oba smjera. Na kratkoj dionici isprobajte barem jedno skretanje i jedan prilaz. U Lepoglavi smo za planiranje i pregled koristili GPT Astra. Možete krenuti i s Claudeom. [Kako odabrati model, podijeliti posao i procijeniti trošak](plan.md#kako-odabrati-ai-model)
+> Pokaži mi dvije kratke dionice za prvu probu. Za svaku procijeni vrijeme i trošak, pokaži snimke iz oba smjera i reci što nedostaje. Preporuči jednu na kojoj možemo isprobati skretanje i prilaz kući.
 
 ## 2. Zatražite prvu vožnju
 
-> Za [mjesto] pripremi zasebnu privatnu kopiju projekta. Izvornu Lepoglavu ostavi netaknutu. Zadrži vozila, način vožnje, kamere, izbornike, zvuk, raslinje, opremu, učitavanje, štedljivi prikaz i oporavak nakon prekida. Zamijeni kartu, teren i zgrade samo na dogovorenoj dionici. Popiši nazive, slike i podatke koji još pripadaju Lepoglavi. Pokaži gdje vođeni obilazak staje i gdje mogu voziti dalje. Predaj mi poveznicu za probu i provjeri pokretanje iz svježe kopije.
+Nakon odabira agent najprije pokreće izvornu igru, sprema snimke i bilježi početnu potrošnju memorije i glatkoću vožnje. U kopiji zadržava vozila, komande, kamere, zvuk, raslinje i prilagodbe za mobitele. Za vaše mjesto izrađuje teren, cestu i zgrade te mijenja nazive i slike.
 
-> Prođi dionicu u oba smjera. Pokaži mi ulazak u zavoj, preuzimanje upravljanja i nastavak iza kraja obilaska. Provjeri prati li karta vozilo i zaustavlja li zapreka na kraju ulice i Fiću i Ferguson.
+> Odabirem dionicu pokraj mlina. Izradi je i provozaj se u oba smjera Fićom i Fergusonom. Pokaži mi gdje mogu preuzeti upravljanje i koliko dalje mogu voziti. Provjeri prati li me karta. Ispravi što ne radi i ponovi vožnju prije nego što mi pošalješ poveznicu.
 
 | Fićo kod crkve | Ferguson pred Domom kulture |
 | --- | --- |
@@ -36,21 +36,23 @@ Prednost ima mjesto za koje postoje pogledi iz oba smjera. Na kratkoj dionici is
 
 Na oba kadra trebali biste vidjeti isti ugao kuće, rubnik i najbliži stup na približno istim mjestima. U Lepoglavi su Googleove panorame bile iz listopada 2025., a Appleov prikaz nije pokazao datum.
 
-> Za [tri mjesta] pripremi usporedne kadrove iz igre, Google Street Viewa i Apple Look Arounda. Uskladi kut, širinu kadra i orijentire koliko izvori dopuštaju. Sačuvaj položaje kamera i zapiši datume snimanja ako su poznati. Ponovi usporedbu iz suprotnog smjera. U igri ponovi oba kadra po suncu i snijegu. Uz svako odstupanje navedi izvor i označi vidi li se detalj dovoljno dobro za ispravak. Zatraži moju fotografiju samo za novije promjene kojih još nema na panoramama. Predloži laganu izvedbu detalja vidljivih na mobitelu.
+> Pokaži mi tri mjesta iz istog kuta u igri i na dostupnim snimkama iz Google Street Viewa i Apple Look Arounda. Provjeri i suprotni smjer. Označi što se ne vidi i što si procijenio. Nakon popravka ponovi iste kadrove.
+
+Ako se ulaz nedavno promijenio, može pomoći vaša fotografija. Agent prvo traži dostupne snimke i objašnjava koji mu detalj nedostaje.
 
 **Primjer Doma kulture.** Na [nacrtu](biljeske.md#izvori-dionice) su dva jednaka kraka stubišta. Na [Street Viewu](https://www.google.com/maps/@?api=1&map_action=pano&pano=5DI_xvRw3tLXIaKG1zx8xA&heading=119&pitch=-2&fov=90) donji izgleda dulji. U [igri](https://apps.pregrada.info/lepoglava/?vrijeme=sunce&pogled=sv-prilaz) smo zato predvidjeli 12 uspona do podesta i još šest do ulaza. Stvarni broj ostaje nepotvrđen. [Usporedbe iz oba smjera i Appleov pogled](biljeske.md#dvostruka-provjera-ulice)
 
-| Uskladite pročelje, paketomat i stubište | Potražite oba trijema iza živice |
+| Pročelje, paketomat i stubište | Dva trijema iza živice |
 | --- | --- |
-| ![Uskladite pročelje, paketomat i stubište](slike/detalj.webp) | ![Potražite oba trijema iza živice](slike/trijemovi.webp) |
+| ![Pročelje, paketomat i stubište](slike/detalj.webp) | ![Dva trijema iza živice](slike/trijemovi.webp) |
 
 ## 4. Kako opisati što izgleda pogrešno
 
 Prilaz je dobar kad od parkirnog mjesta možete pogledom pratiti neprekinut put do vrata. U Lepoglavi je prva provjera pronašla beton pred trijemom, ali na slici ga je prekrivala viša trava. Na drugom je prilazu trebalo uskladiti stube, ogradu, žardinjeru i prostor oko paketomata.
 
-> Pregledaj [ulaz ili spoj] od parkirališta do vrata, u visini kotača i odozgo. Provjeri da popločenje dodiruje cijelu prvu stubu, da ispod podesta nema rupe i da ograda, grmovi ili paketomat ostavljaju prolaz. Usporedi isti kadar prije i poslije. Prođi s oba vozila uz rubnik i zid, zatim na suncu provjeri sjene dok vozilo stoji, kreće i skreće. Provjeri i štedljivi prikaz. Ako izmjena poveća potrošnju memorije ili uspori prikaz, pojednostavni je i ponovi provjeru.
+> Iz auta vidim velika vrata radionice, ali do njih mogu doći samo preko trave. Provjeri gdje je prilaz i pokaži mi kako izgleda nakon popravka.
 
-Dovoljna je i kratka primjedba iz vožnje, primjerice „Kad krenem od Doma kulture, sjena auta pojavi se tek nakon nekoliko metara. Snimi polazak, popravi sjenu i pokaži mi isti prizor prije i poslije.”
+Agent treba potražiti isti problem i na drugim ulazima. Za pogrešku koja se vidi samo u pokretu pomozite mu kratkim opisom, primjerice „Kad krenem od Doma kulture, sjena auta pojavi se tek nakon nekoliko metara.”
 
 | Rana proba dvorišta bez prilaza | Isti pogled nakon dodavanja prilaza |
 | --- | --- |
@@ -62,7 +64,7 @@ Radionica je imala velika vrata, ali do njih se moglo doći samo preko trave. No
 
 **Na istom stvarnom mobitelu nova inačica mora ostati unutar početnih granica za memoriju i trajanje kadrova.** Pokretanje i vožnja provjeravaju se zasebno. U Lepoglavi su neke izmjene trošile više memorije iako se vožnja činila jednako glatkom.
 
-> Odvezi cijelu vođenu rutu i potvrdi da se auto zaustavlja prije [prijelaz ili cilj]. Ponovi je uz ručno preuzimanje, vožnju unatrag i nastavak iza kraja obilaska. Slijedi protokol iz docs/tehnika.md. Ako imaš pristup uređaju [telefon], isprobaj dodirne kontrole s oba vozila, prvi ulazak, povratak iz druge aplikacije i ponovni pokušaj učitavanja nakon pogreške. Ako nemaš pristup, pošalji mi poveznice na staru i novu inačicu i isti redoslijed koraka za obje. Zabilježi odvojeno vršnu memoriju i trajanje kadrova pri pokretanju i vožnji. Provjeri pojavljuju li se ponovno učitavanje stranice, nestale teksture ili trzaji. Ako mjerenje nedostaje ili je neka granica prijeđena, zadrži oznaku „probni prikaz” i navedi što još treba provjeriti.
+> Provjeri cijelu vožnju, preuzimanje upravljanja, vožnju unatrag i povratak iz druge aplikacije. Usporedi obje inačice prema pravilima za mobitele iz docs/tehnika.md. Pokaži što si popravio, što si stvarno isprobao i što još nije provjereno. Ako mjerenja nedostaju ili su rezultati lošiji, zadrži probnu inačicu.
 
 | Ljeto | Jesen | Zima |
 | --- | --- | --- |
@@ -70,6 +72,6 @@ Radionica je imala velika vrata, ali do njih se moglo doći samo preko trave. No
 
 Na ovim se slikama mijenjaju lišće i snijeg, a auto i kamera ostaju na istome mjestu. U prvoj su verziji svi gumbi prikazivali istu sliku. U drugoj se mijenjala i lokacija, pa je bilo teško vidjeti razliku među godišnjim dobima.
 
-Bez pristupa fizičkom telefonu AI može pripremiti obje inačice i [upute za mjerenje](tehnika.md#protokol-za-stvarni-telefon). Rezultat iz simulatora vodi se zasebno. Za stabilno izdanje potrebna su stvarna mjerenja.
+Ako agent nema pristup stvarnom telefonu, priprema obje inačice i [postupak za osobu koja ima uređaj i alat za mjerenje](tehnika.md#protokol-za-stvarni-telefon). Emulacija pomaže otkriti pogreške, ali za stabilno izdanje potrebna su mjerenja na uređaju.
 
-Na kraju pošaljite probnu poveznicu nekome tko poznaje mjesto. Zamolite tu osobu da bez vaših uputa pronađe most, okrene se i vrati na trg. Zapišite gdje je zastala i zašto. To je dobar početak sljedećeg popravka.
+Poznajete li mjesto, pokušajte pronaći most i vratiti se do škole bez uputa. Ako se izgubite, recite agentu na kojem ste skretanju očekivali vidjeti poznatu zgradu ili znak. [Kako pripremiti objavu](objava.md)

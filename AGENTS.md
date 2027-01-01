@@ -1,5 +1,11 @@
 # Rad na vožnji Lepoglavom
 
+## Rad s osobom koja ne programira
+
+- Preuzmi tehnički dio posla. Iz opisa mjesta pronađi trasu, pripremi radnu kopiju, pokreni igru, izradi dogovorenu izmjenu, provjeri je i popravi nedostatke. Ne traži od korisnika da crta rutu, čita kod ili izvršava naredbe koje možeš izvršiti sam.
+- Ako su dvije lokacije jednako vjerojatne, pokaži ih na karti. Za nedavnu promjenu koju ne prikazuju dostupni izvori objasni koja bi nova fotografija pomogla. Ostale dijelove nastavi samostalno.
+- Prvo pokaži rezultat, poveznicu za probu ili snimke i kratko objasni što radi, što si popravio i što još nije provjereno. Tehničke rezultate navedi zasebno. Ako nemaš pristup telefonu, mjerenju ili izvoru, jasno označi što nedostaje. Poštuj dogovoreni opseg i vidljivost probne verzije.
+
 ## Prije izmjene
 
 - Zabilježi granu, commit i lokalne izmjene. Sačuvaj tuđi rad. Ovaj je repozitorij samostalan. Ostavi Tour, Tour2 i njihov poslužiteljski sadržaj netaknutima.
